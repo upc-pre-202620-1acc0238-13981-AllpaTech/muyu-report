@@ -1078,7 +1078,7 @@ Este segmento está conformado por agricultoras y agricultores que poseen, gesti
 
 **Características demográficas:**
 
-- **Edad:** Entre 20 y 30 años.
+- **Edad:** Adultos de 20 a 60 años que trabajan la parcela; el prototipo inicial se imaginó con jóvenes de 20 a 30 años, pero la validación se hizo con una agricultora de 52 años porque es usuaria real de evidencias en campo y representa las condiciones de conectividad que Muyu debe soportar.
 - **Nivel educativo:** Distintos niveles de formación, desde educación secundaria hasta estudios técnicos o universitarios.
 - **Ocupación:** Agricultores dedicados a la siembra, el cuidado y la cosecha de productos agrícolas.
 - **Ubicación:** Zonas rurales y agrícolas del Perú.
@@ -4839,7 +4839,7 @@ Coordina los flujos de ingreso de capital y las órdenes de desembolso progresiv
 
 * **Command Services:** `EscrowCommandServiceImpl` (actualiza el saldo y el estado de la bóveda en base de datos; no llama a un adquirente).
 * **Query Services:** `EscrowQueryServiceImpl`.
-* **Flujo principal:** Al recibir confirmación del depósito inicial desde la pasarela externa, se actualiza el estado a "FUNDED". Posteriormente, al recibir el evento de un hito aprobado desde el bus de mensajes, el servicio invoca a la pasarela bancaria para realizar la transferencia al agricultor y registra un `PayoutRecord`.
+* **Flujo principal:** Cuando el comerciante confirma el financiamiento en la app, el backend marca la parcela como `funded` y registra el plan de desembolsos. Al aprobar un hito se actualiza el estado y el monto “liberado” en el registro; **no se ordena una transferencia bancaria**. Esta es una simulación de prueba para el curso, no una integración con un proveedor externo.
 
 #### 2.6.3.4. Infrastructure Layer
 Gestiona la persistencia de los registros financieros y la integración con entidades bancarias externas.
@@ -10215,7 +10215,7 @@ La <a href="#figura-219">Figura 219</a> muestra el estado vacío de Payments par
 
 Como apoyo manual se verificó el recorrido desde una cuenta nueva, la publicación de una parcela, los filtros por estado, la persistencia de sesión y el cambio entre cuentas. El resultado de estas pruebas debe actualizarse únicamente con evidencia obtenida en ejecución real.
 
-Como evidencia funcional del trabajo de Gonzalo se verificó también el recorrido del comerciante desde el catálogo hacia el detalle de una parcela, la solicitud de una visita con fecha y hora, la aceptación de la solicitud desde el rol agricultor y la consulta posterior del estado confirmado. Asimismo, se revisaron el financiamiento por etapas, el estado de pago no confirmado, la parcela no disponible, el almacenamiento de fondos en Escrow y la generación del comprobante PDF.
+Como evidencia funcional del trabajo de Gonzalo se verificó también el recorrido del comerciante desde el catálogo hacia el detalle de una parcela, la solicitud de una visita con fecha y hora, la aceptación de la solicitud desde el rol agricultor y la consulta posterior del estado confirmado. Asimismo, se revisaron el financiamiento por etapas, el estado de pago no confirmado, la parcela no disponible, el **registro simulado** de fondos en Escrow (cambio de estado y comprobante PDF, sin transferencia bancaria ni proveedor externo) y la generación del comprobante PDF.
 
 En Flutter, WI-29 y WI-30 están **implementados, cubiertos por pruebas automatizadas (WT2-01 y WT2-02, 88 pruebas aprobadas en `develop`) e integrados** al backend de Railway. El detalle de parcela usa `GET`/`PUT`/`DELETE /api/v1/mobile/plots`; el financiamiento usa `PUT /api/v1/mobile/plots/{id}` más una caché local (`MobilePlotCache`) porque el PUT del propietario no persiste el `status` ni el `fundedByEmail` del comerciante. Los estados de Escrow son simulados (cambio de estado, no un cargo bancario). La evidencia de captura de hitos y revisión del comerciante también está implementada y cubierta por `milestone_evidence_test.dart`. Las capturas de emulador de Kotlin y Flutter se mantienen separadas; las de Flutter se documentan además en las pruebas de widgets y en el video de validación.
 
@@ -10236,10 +10236,10 @@ La <a href="#tabla-98">Tabla 98</a> resume los servicios y contratos relacionado
 | Plot data isolation | User-scoped local requests | Reject local API requests without the authenticated user. | Implemented |
 | Farmer dashboard | Plot list and status-aware cards | Display only plots belonging to the authenticated farmer. | Implemented |
 | Plot filters | Status filters and text search | Return plots matching the selected status and query. | Implemented |
-| Merchant catalog | Local plot loading, text search and catalog filters | Display available plots and open the selected plot detail. | Implemented |
+| Merchant catalog | Kotlin: lista local del dispositivo (WI-18). Flutter: `GET /api/v1/mobile/plots` en Railway. | Display available plots and open the selected plot detail. | Implemented |
 | Merchant plot detail | Dynamic location and farmer contact actions | Display plot, farmer and location data and expose financing and visit actions. | Implemented |
 | Visit workflow | Visit proposal, acceptance and status tracking | Share the proposed date, time and message between merchant and farmer and preserve its status. | Implemented |
-| Financing workflow | Multi-stage funding, payment method and Escrow states | Review and confirm financing while handling unavailable plots and unconfirmed payments. | Implemented |
+| Financing workflow | Multi-stage funding, payment method and **Escrow simulado** (estados `funded` / montos de hito; no hay pasarela de pagos). | Review and confirm financing while handling unavailable plots and unconfirmed payments. | Implemented |
 | Receipt generation | PDF receipt from the funding success screen | Generate a downloadable financing receipt after confirmation. | Implemented |
 | Flutter plot detail | WI-29 en `develop` | Open catalog and owned plot cards, display their details, and update or delete farmer plots through authenticated backend requests. | Implemented / tested / integrated |
 | Flutter financing | WI-30 en `develop` | Select a payment method, register financing in the backend, and distinguish funded plots from payments under verification. | Implemented / tested / integrated |
@@ -10825,7 +10825,7 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 ## Recomendaciones
 
-1. Completar progresivamente la integración de la aplicación móvil con el backend principal, reemplazando los servicios simulados de la Fake API por los endpoints desplegados en Railway.
+1. Flutter ya consume el backend de Railway (`/api/v1/auth/*`, `/api/v1/mobile/plots`). En Kotlin, el catálogo del Sprint 2 todavía carga parcelas **locales**; la recomendación vigente es unificar Kotlin con los mismos endpoints de Railway y retirar la Fake API de cualquier flujo activo. La Fake API permanece solo como evidencia histórica del Sprint 1.
 
 2. Incorporar una base de datos administrada, como PostgreSQL, cuando el sistema pase a un entorno con mayor cantidad de usuarios. SQLite resulta suficiente para el prototipo, pero una base de datos cliente-servidor ofrecerá mejores posibilidades de escalabilidad, concurrencia, respaldo y administración.
 
@@ -10837,7 +10837,7 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 6. Fortalecer la validación de identidad de los usuarios mediante servicios externos oficiales o especializados. Esto permitiría comprobar de manera más confiable el DNI de los agricultores y el RUC de los comerciantes.
 
-7. Implementar mecanismos de recuperación de contraseña mediante correo electrónico y tokens temporales, evitando exponer información sensible y permitiendo que el usuario recupere el acceso de manera segura.
+7. Completar la recuperación de contraseña **con el backend**. En Flutter ya existe el flujo de UI desde el login (commit `06f3181`, 09/11/2026) que restablece la cuenta en el dispositivo; **falta** un endpoint de correo con token temporal en Railway y el mismo flujo completo en Kotlin (hoy hay pantallas de cambio de contraseña/PIN, sin envío de correo).
 
 8. Mantener las claves JWT, credenciales y configuraciones sensibles exclusivamente como variables de entorno. Estos valores no deben almacenarse directamente en el código fuente ni publicarse en GitHub.
 
