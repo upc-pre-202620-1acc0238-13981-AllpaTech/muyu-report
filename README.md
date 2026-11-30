@@ -844,7 +844,7 @@ Con Muyu buscamos simplificar la coordinación del trabajo agrícola y fortalece
   </tr>
 </table>
 </div>
-La [Tabla 1](#tabla-1) presenta perfiles de los integrantes del equipo.
+La <a href="#tabla-1">Tabla 1</a> presenta perfiles de los integrantes del equipo.
 
 <p id="tabla-1"><strong>Tabla 1.</strong> Perfiles de los integrantes del equipo</p>
 
@@ -1018,12 +1018,12 @@ Creemos que mejoraremos la atención de eventos importantes si agricultores y co
 
 La siguiente figura presenta el Lean UX Canvas elaborado para Muyu.
 
-La [Figura 1](#figura-1) muestra lean ux canvas de muyu.
+La <a href="#figura-1">Figura 1</a> muestra lean ux canvas de muyu.
 
 <p id="figura-1"><strong>Figura 1.</strong> Lean UX Canvas de Muyu</p>
 
 ![Lean UX Canvas de Muyu](assets/images/Chapter%201/Canvas/Lean%20UX%20Canvas.png)
-La [Figura 2](#figura-2) presenta lean ux canvas de muyu.
+La <a href="#figura-2">Figura 2</a> presenta lean ux canvas de muyu.
 
 <p id="figura-2"><strong>Figura 2.</strong> Lean UX Canvas de Muyu</p>
 
@@ -1082,7 +1082,7 @@ Este segmento comprende comerciantes, distribuidores, propietarios de restaurant
 ## 2.1. Competidores
 
 
-La [Tabla 2](#tabla-2) organiza la información correspondiente a competidores.
+La <a href="#tabla-2">Tabla 2</a> organiza la información correspondiente a competidores.
 
 <p id="tabla-2"><strong>Tabla 2.</strong> Competidores</p>
 
@@ -1094,7 +1094,7 @@ La [Tabla 2](#tabla-2) organiza la información correspondiente a competidores.
 | Indirecto | <img alt="acretrader" src="assets/images/chapter02/logos/acretrader.png" width="90"><br> (EE. UU.) | Plataforma fintech que fracciona la propiedad de terrenos agrícolas para que inversionistas financien tierra de cultivo a cambio de una renta anual pagada por el operador agrícola arrendatario. | Due diligence documental de tierras; retorno de renta anual fija; sin seguimiento operativo del cultivo ni app móvil; el retorno no depende de la cosecha. | [acretrader.com](https://www.acretrader.com) |
 | Indirecto | <img alt="traive" src="assets/images/chapter02/logos/traive.png" width="90"><br>**Traive** (Brasil / EE. UU.) | Plataforma agrofintech B2B2C que usa inteligencia artificial para generar scoring crediticio y conectar a prestamistas/distribuidores de insumos con agricultores, agilizando la aprobación de crédito agrícola. | Modelo B2B2C (cliente es el prestamista, no el agricultor ni el comerciante); evaluación de riesgo con datos alternativos; sin evidencia de campo ni app móvil. | [traivefinance.com](https://traivefinance.com) |
 | Indirecto | <img alt="kilimo" src="assets/images/chapter02/logos/kilimo.png" width="90"><br>**Kilimo** (Argentina, con presencia en Perú) | Plataforma SaaS climática que usa IA, satélites y datos meteorológicos para optimizar el riego y monetizar el ahorro de agua como créditos ambientales vendidos a empresas. | Recomendaciones diarias de riego sin hardware; alianzas corporativas de sostenibilidad; no financia parcelas ni conecta al agricultor con un comprador. | [kilimo.com](https://www.kilimo.com) |
-La [Tabla 3](#tabla-3) presenta competidores — tipo, competidor, descripción.
+La <a href="#tabla-3">Tabla 3</a> presenta competidores — tipo, competidor, descripción.
 
 <p id="tabla-3"><strong>Tabla 3.</strong> Competidores — Tipo, Competidor, Descripción</p>
 
@@ -1107,7 +1107,7 @@ La [Tabla 3](#tabla-3) presenta competidores — tipo, competidor, descripción.
 **¿Por qué llevar a cabo este análisis?**
 ¿Cómo debe posicionarse Muyu frente a plataformas de alquiler de parcela y crowdfunding agrícola ya validadas (Farmizen, Cropital, CrowdFarming) para maximizar la confianza del comerciante comprador, y qué brechas de transparencia y trazabilidad debemos priorizar frente a ellas?
  
-La [Tabla 4](#tabla-4) organiza la información correspondiente a ¿por qué llevar a cabo este análisis?.
+La <a href="#tabla-4">Tabla 4</a> organiza la información correspondiente a ¿por qué llevar a cabo este análisis?.
 
 <p id="tabla-4"><strong>Tabla 4.</strong> ¿Por qué llevar a cabo este análisis?</p>
 
@@ -1125,7 +1125,7 @@ La [Tabla 4](#tabla-4) organiza la información correspondiente a ¿por qué lle
 | | Debilidades | Marca nueva sin comunidad ni historial de transacciones que genere confianza inicial. | No ofrece custodia de fondos por hitos ni verificación georreferenciada automática; reseñas de usuarios señalan quejas de calidad del producto entregado. | Verificación de campo manual (visitas/entrevistas) sin evidencia fotográfica automatizada ni app móvil, lo que limita su velocidad de aprobación y escala geográfica. | No ofrece custodia de fondos por hitos ni verificación automatizada; modelo orientado al consumidor final, no al comerciante B2B. |
 | | Oportunidades | Mercado local (Perú) sin un competidor directo consolidado; alianzas con cooperativas agrarias. | Incorporar verificación de evidencia tipo Escrow para recuperar confianza. | Digitalizar su proceso de verificación de campo con evidencia fotográfica automatizada. | Expansión a mercados latinoamericanos. |
 | | Amenazas | Ingreso de un competidor internacional (como Cropital o CrowdFarming) al mercado local; resistencia tecnológica de agricultores de mayor edad. | Plataformas con mayor transparencia erosionando su ventaja de confianza. | Plataformas con verificación automatizada y app móvil nativa que ofrecen mayor trazabilidad al mismo costo operativo. | Plataformas locales con menor costo operativo y mejor conocimiento del mercado regional, como Muyu. |
-La [Tabla 5](#tabla-5) presenta matriz de análisis competitivo entre muyu y competidores directos.
+La <a href="#tabla-5">Tabla 5</a> presenta matriz de análisis competitivo entre muyu y competidores directos.
 
 <p id="tabla-5"><strong>Tabla 5.</strong> Matriz de análisis competitivo entre Muyu y competidores directos</p>
  
@@ -1137,7 +1137,7 @@ La [Tabla 5](#tabla-5) presenta matriz de análisis competitivo entre muyu y com
 
 ¿Qué alternativas de financiamiento agrícola indirectas? ¿Como la inversión fraccionada en tierra? ¿Podrían captar al mismo comerciante/inversionista objetivo de Muyu?, y ¿Cómo debemos diferenciarnos para no ser percibidos como un simple vehículo financiero pasivo?
  
-La [Tabla 6](#tabla-6) organiza la información correspondiente a ¿por qué llevar a cabo este análisis?.
+La <a href="#tabla-6">Tabla 6</a> organiza la información correspondiente a ¿por qué llevar a cabo este análisis?.
 
 <p id="tabla-6"><strong>Tabla 6.</strong> ¿Por qué llevar a cabo este análisis?</p>
 
@@ -1155,7 +1155,7 @@ La [Tabla 6](#tabla-6) organiza la información correspondiente a ¿por qué lle
 | | Debilidades | Marca nueva sin comunidad ni historial de transacciones. | Enfocado en el inversionista de tierra; no resuelve la necesidad operativa diaria del agricultor ni el abastecimiento del comerciante. | No brinda visibilidad operativa del cultivo ni evidencia verificable; el agricultor no es su cliente directo. | No resuelve el financiamiento del ciclo de cultivo ni conecta al agricultor con un comprador; su alcance se limita al riego. |
 | | Oportunidades | Mercado local sin competidor directo consolidado. | Integrar servicios de seguimiento de cultivo a su oferta actual. | Integrar evidencia de campo geolocalizada a su scoring de riesgo. | Integrar un módulo de financiamiento o marketplace de cosecha a su base ya instalada de agricultores. |
 | | Amenazas | Ingreso de un competidor internacional al mercado local. | Modelos operativos como Muyu, orientados a la operación diaria y no solo al financiamiento de tierra, pueden captar al segmento de comerciantes que AcreTrader no atiende. | Plataformas como Muyu, que ofrecen visibilidad operativa y pago estructurado por hitos, podrían atraer comerciantes que buscan control directo sin depender de un prestamista intermediario. | Plataformas como Muyu podrían incorporar alertas de riego similares aprovechando su misma integración de datos climáticos, reduciendo la necesidad de un servicio separado. |
-La [Tabla 7](#tabla-7) presenta matriz de análisis competitivo entre muyu y competidores indirectos.
+La <a href="#tabla-7">Tabla 7</a> presenta matriz de análisis competitivo entre muyu y competidores indirectos.
 
 <p id="tabla-7"><strong>Tabla 7.</strong> Matriz de análisis competitivo entre Muyu y competidores indirectos</p>
 
@@ -1169,7 +1169,7 @@ La [Tabla 7](#tabla-7) presenta matriz de análisis competitivo entre muyu y com
 | <br><img alt="acretrader" src="assets/images/chapter02/logos/acretrader.png" width="90"> | Diferenciarse de un vehículo de inversión pasiva incorporando herramientas de seguimiento diario del cultivo (evidencia, alertas climáticas) que ningún inversionista de tierra necesita, pero todo comerciante comprador sí. | Solidez financiera y modelo de inversión fraccionada ya validado en Estados Unidos. | No atiende la necesidad operativa de abastecimiento del comerciante ni brinda visibilidad del avance del cultivo; solo ofrece retorno financiero pasivo. |
 | <br><img alt="traive" src="assets/images/chapter02/logos/traive.png" width="90"> | Ofrecer al comerciante control directo del pago y visibilidad del cultivo, sin depender de un tercero prestamista que evalúa el riesgo del agricultor a distancia y sin visibilidad de campo. | Modelo de riesgo crediticio con IA validado, con fondeo internacional (Serie A) y adopción por bancos y distribuidores de insumos. | No brinda visibilidad operativa del cultivo ni evidencia verificable del avance; el agricultor no es su cliente directo, sino el prestamista. |
 | <br><img alt="kilimo" src="assets/images/chapter02/logos/kilimo.png" width="90"> | Posicionar las alertas climáticas de Muyu como parte de un servicio integral de financiamiento y trazabilidad, cubriendo la necesidad de pago y evidencia que Kilimo no atiende, en vez de competir solo en optimización de riego. | Presencia validada en 7 países y alianzas corporativas de sostenibilidad de alto perfil (Coca-Cola, Microsoft, Google). | No conecta al agricultor con un comprador ni resuelve el financiamiento del ciclo de cultivo; su alcance se limita a la gestión del riego. |
-La [Tabla 8](#tabla-8) presenta estrategias y tácticas frente a competidores — competidor, táctica diferenciadora, fortaleza del rival que enfrentamos.
+La <a href="#tabla-8">Tabla 8</a> presenta estrategias y tácticas frente a competidores — competidor, táctica diferenciadora, fortaleza del rival que enfrentamos.
 
 <p id="tabla-8"><strong>Tabla 8.</strong> Estrategias y tácticas frente a competidores — Competidor, Táctica diferenciadora, Fortaleza del rival que enfrentamos</p>
 
@@ -1180,7 +1180,7 @@ A partir del análisis competitivo desarrollado, se consolidan las Fortalezas, O
 | Matriz F.O.D.A. y C.A.M.E.<br><img alt="muyu" src="assets/images/chapter02/logos/muyu.jpeg" width="160"> | O1. Mercado peruano/LatAm sin un competidor directo consolidado que combine Escrow + evidencia georreferenciada.<br>O2. Alianzas con cooperativas y asociaciones agrarias ya constituidas (AGRO RURAL, municipios).<br>O3. Vacío dejado por competidores indirectos: Kilimo no financia, Traive no da visibilidad de campo.<br>O4. Penetración creciente de celulares en zonas rurales. | A1. Ingreso de un competidor internacional directo (Cropital, CrowdFarming o Farmizen) al mercado peruano.<br>A2. Resistencia a la adopción tecnológica de agricultores de mayor edad.<br>A3. Que un competidor indirecto (Kilimo o Traive) integre las funciones que hoy diferencian a Muyu.<br>A4. Variabilidad de conectividad y dispositivos antiguos en zonas rurales. |
 | **Fortalezas (F)**<br>F1. Escrow con liberación de fondos por hitos verificables (foto + GPS + timestamp), único frente a los 6 competidores analizados.<br>F2. Funcionamiento offline-first adaptado a la conectividad limitada del campo.<br>F3. Resuelve simultáneamente financiamiento y trazabilidad operativa; ningún competidor lo hace a la vez. | **Estrategia Ofensiva (FO)**<br>FO1. Usar el Escrow verificable (F1) como argumento central en alianzas con cooperativas (O2), ofreciendo garantía de pago transparente como gancho de adopción.<br>FO2. Aprovechar el offline-first (F2) para posicionarse en zonas rurales de conectividad limitada (O4) antes que competidores internacionales dependientes de conexión constante.<br>FO3. Capitalizar la propuesta única de financiamiento + trazabilidad (F3) para captar al comerciante que hoy usa soluciones parciales como Kilimo o Traive (O3). | **Estrategia Defensiva (FA)**<br>FA1. Comunicar el Escrow verificable (F1) como sello de confianza ante la eventual llegada de un competidor internacional (A1), acelerando el efecto de red local antes de que aterricen.<br>FA2. Diseñar la app para dispositivos de gama baja y modo offline robusto (F2), mitigando el riesgo de exclusión por conectividad o hardware antiguo (A4).<br>FA3. Mantener el foco en un problema resuelto de punta a punta (F3) para que, si un competidor indirecto agrega una función aislada (A3), no logre igualar la propuesta integral de Muyu. |
 | **Debilidades (D)**<br>D1. Marca nueva sin comunidad de usuarios ni historial de transacciones.<br>D2. Dependencia de un solo canal de captación inicial (alianzas con cooperativas) mientras se consolida un flujo propio de adquisición.<br>D3. Sin integraciones con actores financieros externos (a diferencia de Traive) que amplíen el acceso a crédito de los agricultores. | **Estrategia de Reorientación (DO)**<br>DO1. Usar las alianzas con cooperativas (O2) como fuente de validación social que compense la falta de historial de transacciones (D1).<br>DO2. Explorar en una fase posterior una integración ligera con actores de crédito agrícola (O3) para cerrar la brecha de D3 sin construir un motor de scoring propio desde cero.<br>DO3. Diversificar canales de adquisición más allá de cooperativas (mitigando D2), replicando el gancho de alertas climáticas gratuitas con promotores locales y municipios. | **Estrategia de Supervivencia (DA)**<br>DA1. Priorizar el lanzamiento en un solo valle agrícola (foco de nicho) antes de expandirse, para no exponer la debilidad de marca nueva (D1) frente a un competidor internacional en múltiples frentes (A1).<br>DA2. Mantener llamada telefónica como respaldo de las notificaciones push, para que la dependencia de un solo canal (D2) no se agrave si falla la conectividad (A4).<br>DA3. Documentar y resguardar internamente el motor de reglas del Escrow para reducir el riesgo de réplica por un competidor indirecto (A3) mientras la marca aún no tiene defensa reputacional (D1). |
-La [Tabla 9](#tabla-9) presenta estrategias y tácticas frente a competidores — oportunidades (o), amenazas (a).
+La <a href="#tabla-9">Tabla 9</a> presenta estrategias y tácticas frente a competidores — oportunidades (o), amenazas (a).
 
 <p id="tabla-9"><strong>Tabla 9.</strong> Estrategias y tácticas frente a competidores — Oportunidades (O), Amenazas (A)</p>
 
@@ -1296,7 +1296,7 @@ Se busca comprender los desafíos actuales del agricultor en el campo relacionad
 </tr>
 
 </table>
-La [Tabla 10](#tabla-10) presenta segmento: comerciante / comprador — entrevista 1 a comerciante comprador.
+La <a href="#tabla-10">Tabla 10</a> presenta segmento: comerciante / comprador — entrevista 1 a comerciante comprador.
 
 <p id="tabla-10"><strong>Tabla 10.</strong> Segmento: Comerciante / Comprador — Entrevista 1 a comerciante comprador</p>
 
@@ -1345,7 +1345,7 @@ La [Tabla 10](#tabla-10) presenta segmento: comerciante / comprador — entrevis
 </tr>
 
 </table>
-La [Tabla 11](#tabla-11) presenta segmento: comerciante / comprador — entrevista 2 a comerciante comprador.
+La <a href="#tabla-11">Tabla 11</a> presenta segmento: comerciante / comprador — entrevista 2 a comerciante comprador.
 
 <p id="tabla-11"><strong>Tabla 11.</strong> Segmento: Comerciante / Comprador — Entrevista 2 a comerciante comprador</p>
 
@@ -1397,7 +1397,7 @@ La [Tabla 11](#tabla-11) presenta segmento: comerciante / comprador — entrevis
 </tr>
 
 </table>
-La [Tabla 12](#tabla-12) presenta segmento: agricultor — entrevista 3 a agricultora.
+La <a href="#tabla-12">Tabla 12</a> presenta segmento: agricultor — entrevista 3 a agricultora.
 
 <p id="tabla-12"><strong>Tabla 12.</strong> Segmento: Agricultor — Entrevista 3 a agricultora</p>
 
@@ -1445,7 +1445,7 @@ La [Tabla 12](#tabla-12) presenta segmento: agricultor — entrevista 3 a agricu
 </tr>
 
 </table>
-La [Tabla 13](#tabla-13) presenta segmento: agricultor — entrevista 4 a trabajador agrícola.
+La <a href="#tabla-13">Tabla 13</a> presenta segmento: agricultor — entrevista 4 a trabajador agrícola.
 
 <p id="tabla-13"><strong>Tabla 13.</strong> Segmento: Agricultor — Entrevista 4 a trabajador agrícola</p>
 
@@ -1455,12 +1455,12 @@ A continuación les mostraremos detalles de las entrevistas:
 
 #### Distribución de entrevistas por segmento
 
-La [Figura 3](#figura-3) muestra distribución de entrevistas por segmento.
+La <a href="#figura-3">Figura 3</a> muestra distribución de entrevistas por segmento.
 
 <p id="figura-3"><strong>Figura 3.</strong> Distribución de entrevistas por segmento</p>
 
 ![Distribución de entrevistas por segmento](assets/images/chapter02/analysis/interviews-by-segment.png)
-La [Figura 4](#figura-4) presenta distribución de entrevistas por segmento.
+La <a href="#figura-4">Figura 4</a> presenta distribución de entrevistas por segmento.
 
 <p id="figura-4"><strong>Figura 4.</strong> Distribución de entrevistas por segmento</p>
 
@@ -1470,12 +1470,12 @@ La [Figura 4](#figura-4) presenta distribución de entrevistas por segmento.
 
 #### Distribución de entrevistados por entorno de trabajo
 
-La [Figura 5](#figura-5) muestra distribución de entrevistados por entorno de trabajo.
+La <a href="#figura-5">Figura 5</a> muestra distribución de entrevistados por entorno de trabajo.
 
 <p id="figura-5"><strong>Figura 5.</strong> Distribución de entrevistados por entorno de trabajo</p>
 
 ![Distribución de entrevistados por entorno de trabajo](assets/images/chapter02/analysis/interviews-by-environment.png)
-La [Figura 6](#figura-6) presenta distribución de entrevistados por entorno de trabajo.
+La <a href="#figura-6">Figura 6</a> presenta distribución de entrevistados por entorno de trabajo.
 
 <p id="figura-6"><strong>Figura 6.</strong> Distribución de entrevistados por entorno de trabajo</p>
 
@@ -1485,12 +1485,12 @@ La [Figura 6](#figura-6) presenta distribución de entrevistados por entorno de 
 
 #### Hallazgos del segmento Comerciante / Comprador
 
-La [Figura 7](#figura-7) muestra hallazgos del segmento comerciante / comprador.
+La <a href="#figura-7">Figura 7</a> muestra hallazgos del segmento comerciante / comprador.
 
 <p id="figura-7"><strong>Figura 7.</strong> Hallazgos del segmento Comerciante / Comprador</p>
 
 ![Hallazgos del segmento Comerciante / Comprador](assets/images/chapter02/analysis/commercial-segment-findings.png)
-La [Figura 8](#figura-8) presenta hallazgos del segmento comerciante / comprador.
+La <a href="#figura-8">Figura 8</a> presenta hallazgos del segmento comerciante / comprador.
 
 <p id="figura-8"><strong>Figura 8.</strong> Hallazgos del segmento Comerciante / Comprador</p>
 
@@ -1502,12 +1502,12 @@ El riesgo asociado a los pagos anticipados también estuvo presente en ambas ent
 
 #### Hallazgos del segmento Agricultor
 
-La [Figura 9](#figura-9) muestra hallazgos del segmento agricultor.
+La <a href="#figura-9">Figura 9</a> muestra hallazgos del segmento agricultor.
 
 <p id="figura-9"><strong>Figura 9.</strong> Hallazgos del segmento Agricultor</p>
 
 ![Hallazgos del segmento Agricultor](assets/images/chapter02/analysis/agricultural-segment-findings.png)
-La [Figura 10](#figura-10) presenta hallazgos del segmento agricultor.
+La <a href="#figura-10">Figura 10</a> presenta hallazgos del segmento agricultor.
 
 <p id="figura-10"><strong>Figura 10.</strong> Hallazgos del segmento Agricultor</p>
 
@@ -1526,7 +1526,7 @@ Para consultar los materiales complementarios de entrevistas y Needfinding, véa
 
 A partir de las entrevistas realizadas se identificaron los dispositivos móviles empleados por los participantes de ambos segmentos.
 
-La [Tabla 14](#tabla-14) organiza la información correspondiente a análisis de dispositivos móviles y sistemas operativos.
+La <a href="#tabla-14">Tabla 14</a> organiza la información correspondiente a análisis de dispositivos móviles y sistemas operativos.
 
 <p id="tabla-14"><strong>Tabla 14.</strong> Análisis de Dispositivos Móviles y Sistemas Operativos</p>
 
@@ -1536,7 +1536,7 @@ La [Tabla 14](#tabla-14) organiza la información correspondiente a análisis de
 | **Entorno** | Rural | **Modelo de celular** | **iPhone 17** |
 | **Sistema operativo** | iOS | **Dispositivo** | <img alt="iphone 17" src="assets/images/chapter02/devices/iphone-17.jpg" width="140"> |
 
-La [Tabla 15](#tabla-15) presenta dispositivo móvil de la entrevista 1 (segmento agricultor).
+La <a href="#tabla-15">Tabla 15</a> presenta dispositivo móvil de la entrevista 1 (segmento agricultor).
 
 <p id="tabla-15"><strong>Tabla 15.</strong> Dispositivo móvil de la Entrevista 1 (segmento Agricultor)</p>
 
@@ -1548,7 +1548,7 @@ La [Tabla 15](#tabla-15) presenta dispositivo móvil de la entrevista 1 (segment
 | **Entorno** | Urbano | **Modelo de celular** | **iPhone 15** |
 | **Sistema operativo** | iOS | **Dispositivo** | <img alt="iphone 15" src="assets/images/chapter02/devices/iphone-15.jpg" width="140"> |
 
-La [Tabla 16](#tabla-16) presenta dispositivo móvil de la entrevista 2 (segmento comerciante / comprador).
+La <a href="#tabla-16">Tabla 16</a> presenta dispositivo móvil de la entrevista 2 (segmento comerciante / comprador).
 
 <p id="tabla-16"><strong>Tabla 16.</strong> Dispositivo móvil de la Entrevista 2 (segmento Comerciante / Comprador)</p>
 
@@ -1560,7 +1560,7 @@ La [Tabla 16](#tabla-16) presenta dispositivo móvil de la entrevista 2 (segment
 | **Entorno** | Rural | **Modelo de celular** | **Motorola Fusion H50** |
 | **Sistema operativo** | Android | **Dispositivo** | <img alt="motorola fusion h50" src="assets/images/chapter02/devices/motorola-fusion-h50.jpg" width="140"> |
 
-La [Tabla 17](#tabla-17) presenta dispositivo móvil de la entrevista 3 (segmento agricultor).
+La <a href="#tabla-17">Tabla 17</a> presenta dispositivo móvil de la entrevista 3 (segmento agricultor).
 
 <p id="tabla-17"><strong>Tabla 17.</strong> Dispositivo móvil de la Entrevista 3 (segmento Agricultor)</p>
 
@@ -1572,7 +1572,7 @@ La [Tabla 17](#tabla-17) presenta dispositivo móvil de la entrevista 3 (segment
 | **Entorno** | Urbano | **Modelo de celular** | **iPhone 17** |
 | **Sistema operativo** | iOS | **Imagen** |  <img alt="iphone 17" src="assets/images/chapter02/devices/iphone-17.jpg" width="140"> |
 
-La [Tabla 18](#tabla-18) presenta dispositivo móvil de la entrevista 4 (segmento comerciante / comprador).
+La <a href="#tabla-18">Tabla 18</a> presenta dispositivo móvil de la entrevista 4 (segmento comerciante / comprador).
 
 <p id="tabla-18"><strong>Tabla 18.</strong> Dispositivo móvil de la Entrevista 4 (segmento Comerciante / Comprador)</p>
 
@@ -1581,12 +1581,12 @@ La [Tabla 18](#tabla-18) presenta dispositivo móvil de la entrevista 4 (segment
 
 El análisis realizado en Power BI muestra la distribución de los sistemas operativos y dispositivos identificados durante las entrevistas.
 
-La [Figura 11](#figura-11) muestra análisis de dispositivos móviles y sistemas operativos.
+La <a href="#figura-11">Figura 11</a> muestra análisis de dispositivos móviles y sistemas operativos.
 
 <p id="figura-11"><strong>Figura 11.</strong> Análisis de dispositivos móviles y sistemas operativos</p>
 
 ![Análisis de dispositivos móviles y sistemas operativos](assets/images/chapter02/analysis/mobile-devices-operating-systems.png)
-La [Figura 12](#figura-12) presenta análisis de dispositivos móviles y sistemas operativos.
+La <a href="#figura-12">Figura 12</a> presenta análisis de dispositivos móviles y sistemas operativos.
 
 <p id="figura-12"><strong>Figura 12.</strong> Análisis de dispositivos móviles y sistemas operativos</p>
 
@@ -1600,7 +1600,7 @@ A partir de la información obtenida durante las entrevistas y del análisis de 
 <div align="center">
   <img alt="User Persona del segmento Agricultor" src="assets/images/chapter02/uxpressia/miguel-quispe-user-persona.png" width="524" style="width: 100%; max-width: 524px; height: auto; display: block; margin: 0 auto;" />
 </div>
-La [Figura 13](#figura-13) presenta user persona del segmento agricultor.
+La <a href="#figura-13">Figura 13</a> presenta user persona del segmento agricultor.
 
 <p id="figura-13"><strong>Figura 13.</strong> User Persona del segmento Agricultor</p>
 
@@ -1610,7 +1610,7 @@ La [Figura 13](#figura-13) presenta user persona del segmento agricultor.
 <div align="center">
   <img alt="User Persona del segmento Comerciante / Comprador" src="assets/images/chapter02/uxpressia/valeria-user-persona.png" width="524" style="width: 100%; max-width: 524px; height: auto; display: block; margin: 0 auto;" />
 </div>
-La [Figura 14](#figura-14) presenta user persona del segmento comerciante / comprador.
+La <a href="#figura-14">Figura 14</a> presenta user persona del segmento comerciante / comprador.
 
 <p id="figura-14"><strong>Figura 14.</strong> User Persona del segmento Comerciante / Comprador</p>
 
@@ -1688,7 +1688,7 @@ Para la elaboración de la User Task Matrix se consideran las tareas relacionada
   <td>Rara vez</td>
 </tr>
 </table>
-La [Tabla 19](#tabla-19) presenta matriz de tareas de usuario para los segmentos agricultor y comerciante / comprador.
+La <a href="#tabla-19">Tabla 19</a> presenta matriz de tareas de usuario para los segmentos agricultor y comerciante / comprador.
 
 <p id="tabla-19"><strong>Tabla 19.</strong> Matriz de tareas de usuario para los segmentos Agricultor y Comerciante / Comprador</p>
 
@@ -1697,19 +1697,19 @@ El recorrido que se describe es un viaje de cinco fases que generalmente va de l
 #### User Journey Map: Segmento Agricultor
 
 
-La [Figura 15](#figura-15) muestra user journey map - segmento agricultor.
+La <a href="#figura-15">Figura 15</a> muestra user journey map - segmento agricultor.
 
 <p id="figura-15"><strong>Figura 15.</strong> User Journey Map - Segmento Agricultor</p>
 
 ![User Journey Map - Segmento Agricultor](assets/images/chapter02/uxpressia/miguel-quispe-user-journey.png)
-La [Figura 16](#figura-16) presenta user journey map - segmento agricultor.
+La <a href="#figura-16">Figura 16</a> presenta user journey map - segmento agricultor.
 
 <p id="figura-16"><strong>Figura 16.</strong> User Journey Map - Segmento Agricultor</p>
 
 #### User Journey Map: Segmento Comerciante / Comprador
 
 ![User Journey Map - Segmento Comerciante / Comprador](assets/images/chapter02/uxpressia/valeria-mendoza-user-journey.png)
-La [Figura 17](#figura-17) presenta user journey map - segmento comerciante / comprador.
+La <a href="#figura-17">Figura 17</a> presenta user journey map - segmento comerciante / comprador.
 
 <p id="figura-17"><strong>Figura 17.</strong> User Journey Map - Segmento Comerciante / Comprador</p>
 
@@ -1720,7 +1720,7 @@ La [Figura 17](#figura-17) presenta user journey map - segmento comerciante / co
 <div align="center" style="border: 1px solid #d9d9d9; padding: 10px; margin: 15px 0;">
   <img alt="Empathy Map: Segmento Agricultor — miguel quispe empathy map" src="assets/images/chapter02/uxpressia/miguel-quispe-empathy-map.png" width="500" style="width: 100%; max-width: 500px; height: auto; display: block; margin: 0 auto;" />
 </div>
-La [Figura 18](#figura-18) presenta mapa de empatía del segmento agricultor (miguel quispe).
+La <a href="#figura-18">Figura 18</a> presenta mapa de empatía del segmento agricultor (miguel quispe).
 
 <p id="figura-18"><strong>Figura 18.</strong> Mapa de empatía del segmento Agricultor (Miguel Quispe)</p>
 
@@ -1729,7 +1729,7 @@ La [Figura 18](#figura-18) presenta mapa de empatía del segmento agricultor (mi
 <div align="center" style="border: 1px solid #d9d9d9; padding: 10px; margin: 15px 0;">
   <img alt="Empathy Map: Segmento Comerciante / Comprador — valeria mendoza empathy map" src="assets/images/chapter02/uxpressia/valeria-mendoza-empathy-map.png" width="500" style="width: 100%; max-width: 500px; height: auto; display: block; margin: 0 auto;" />
 </div>
-La [Figura 19](#figura-19) presenta mapa de empatía del segmento comerciante / comprador (valeria mendoza).
+La <a href="#figura-19">Figura 19</a> presenta mapa de empatía del segmento comerciante / comprador (valeria mendoza).
 
 <p id="figura-19"><strong>Figura 19.</strong> Mapa de empatía del segmento Comerciante / Comprador (Valeria Mendoza)</p>
 
@@ -1741,26 +1741,26 @@ El equipo realizó una sesión de Big Picture Event Storming con el objetivo de 
 
 En esta etapa se identificaron los eventos principales del dominio, expresados en pasado, sin enfocarse aún en su orden definitivo. El objetivo fue recopilar los hechos más relevantes que ocurren dentro del negocio.
 
-La [Figura 20](#figura-20) muestra step 1 - collect domain events.
+La <a href="#figura-20">Figura 20</a> muestra step 1 - collect domain events.
 
 <p id="figura-20"><strong>Figura 20.</strong> Step 1 - Collect Domain Events</p>
 
 ![Step 1 - Collect Domain Events](assets/images/chapter02/event-storming/step-1-collect-domain-events.png)
-La [Figura 21](#figura-21) presenta step 1 - collect domain events.
+La <a href="#figura-21">Figura 21</a> presenta step 1 - collect domain events.
 
 <p id="figura-21"><strong>Figura 21.</strong> Step 1 - Collect Domain Events</p>
 
 #### Step 2: Refine Domain Events
 
 ![Step 2 - Refine Domain Events](assets/images/chapter02/event-storming/step-2-refine-domain-events.png)
-La [Figura 22](#figura-22) presenta step 2 - refine domain events.
+La <a href="#figura-22">Figura 22</a> presenta step 2 - refine domain events.
 
 <p id="figura-22"><strong>Figura 22.</strong> Step 2 - Refine Domain Events</p>
 
 #### Step 3: Track Causes
 
 ![Step 3 - Track Causes](assets/images/chapter02/event-storming/step-3-track-causes.png)
-La [Figura 23](#figura-23) presenta step 3 - track causes.
+La <a href="#figura-23">Figura 23</a> presenta step 3 - track causes.
 
 <p id="figura-23"><strong>Figura 23.</strong> Step 3 - Track Causes</p>
 
@@ -1774,7 +1774,7 @@ El Ubiquitous Language de AgroFlow establece un vocabulario común para los conc
 
 El lenguaje se mantendrá actualizado conforme el equipo obtenga un mayor conocimiento del dominio y valide los conceptos con los stakeholders.
 
-La [Tabla 20](#tabla-20) organiza la información correspondiente a ubiquitous language.
+La <a href="#tabla-20">Tabla 20</a> organiza la información correspondiente a ubiquitous language.
 
 <p id="tabla-20"><strong>Tabla 20.</strong> Ubiquitous Language</p>
 
@@ -1797,7 +1797,7 @@ La [Tabla 20](#tabla-20) organiza la información correspondiente a ubiquitous l
 | **Correction Request** | Solicitud de corrección | Solicitud realizada después del rechazo de un hito para que el agricultor corrija o complete la evidencia requerida. |
 | **Payment Release** | Liberación de pago | Liberación de los fondos correspondientes después de que un hito cumple las condiciones establecidas. |
 | **Climate Alert** | Alerta climática | Aviso relacionado con una condición climática que puede afectar las labores agrícolas o el estado del cultivo. |
-La [Tabla 21](#tabla-21) presenta ubiquitous language — term, spanish equivalent, definition.
+La <a href="#tabla-21">Tabla 21</a> presenta ubiquitous language — term, spanish equivalent, definition.
 
 <p id="tabla-21"><strong>Tabla 21.</strong> 2.3.6. Ubiquitous Language — Term, Spanish equivalent, Definition</p>
 
@@ -1811,7 +1811,7 @@ La [Tabla 21](#tabla-21) presenta ubiquitous language — term, spanish equivale
 | **EPIC-03** | Ejecución Agrícola y Evidencias | Registro de las labores de cultivo en el campo, presentación de reportes y almacenamiento de evidencias fotográficas. |
 | **EPIC-04** | Revisión y Flujo de Pagos | Motor de decisiones del comerciante para aprobar hitos o solicitar correcciones, y la consecuente liberación de pagos. |
 | **EPIC-05** | Proceso Climático | Recepción de datos meteorológicos externos y emisión de alertas de riesgo para proteger las labores agrícolas. |
-La [Tabla 22](#tabla-22) presenta user stories — epic id, título de la epic, descripción.
+La <a href="#tabla-22">Tabla 22</a> presenta user stories — epic id, título de la epic, descripción.
 
 <p id="tabla-22"><strong>Tabla 22.</strong> User Stories — Epic ID, Título de la Epic, Descripción</p>
 
@@ -1862,7 +1862,7 @@ La [Tabla 22](#tabla-22) presenta user stories — epic id, título de la epic, 
     </tr>
   </tbody>
 </table>
-La [Tabla 23](#tabla-23) presenta user stories — us01 — registro inicial de usuario.
+La <a href="#tabla-23">Tabla 23</a> presenta user stories — us01 — registro inicial de usuario.
 
 <p id="tabla-23"><strong>Tabla 23.</strong> User Stories — US01 — Registro inicial de usuario</p>
 
@@ -1915,7 +1915,7 @@ La [Tabla 23](#tabla-23) presenta user stories — us01 — registro inicial de 
     </tr>
   </tbody>
 </table>
-La [Tabla 24](#tabla-24) presenta user stories — us02 — registro de datos bancarios.
+La <a href="#tabla-24">Tabla 24</a> presenta user stories — us02 — registro de datos bancarios.
 
 <p id="tabla-24"><strong>Tabla 24.</strong> User Stories — US02 — Registro de datos bancarios</p>
 
@@ -1968,7 +1968,7 @@ La [Tabla 24](#tabla-24) presenta user stories — us02 — registro de datos ba
     </tr>
   </tbody>
 </table>
-La [Tabla 25](#tabla-25) presenta user stories — us03 — publicación de nueva parcela.
+La <a href="#tabla-25">Tabla 25</a> presenta user stories — us03 — publicación de nueva parcela.
 
 <p id="tabla-25"><strong>Tabla 25.</strong> User Stories — US03 — Publicación de nueva parcela</p>
 
@@ -2021,7 +2021,7 @@ La [Tabla 25](#tabla-25) presenta user stories — us03 — publicación de nuev
     </tr>
   </tbody>
 </table>
-La [Tabla 26](#tabla-26) presenta user stories — us04 — búsqueda y filtrado de parcelas.
+La <a href="#tabla-26">Tabla 26</a> presenta user stories — us04 — búsqueda y filtrado de parcelas.
 
 <p id="tabla-26"><strong>Tabla 26.</strong> User Stories — US04 — Búsqueda y filtrado de parcelas</p>
 
@@ -2074,7 +2074,7 @@ La [Tabla 26](#tabla-26) presenta user stories — us04 — búsqueda y filtrado
     </tr>
   </tbody>
 </table>
-La [Tabla 27](#tabla-27) presenta user stories — us05 — financiamiento directo de parcela.
+La <a href="#tabla-27">Tabla 27</a> presenta user stories — us05 — financiamiento directo de parcela.
 
 <p id="tabla-27"><strong>Tabla 27.</strong> User Stories — US05 — Financiamiento directo de parcela</p>
 
@@ -2128,7 +2128,7 @@ La [Tabla 27](#tabla-27) presenta user stories — us05 — financiamiento direc
     </tr>
   </tbody>
 </table>
-La [Tabla 28](#tabla-28) presenta user stories — us06 — solicitud de visita presencial a la parcela.
+La <a href="#tabla-28">Tabla 28</a> presenta user stories — us06 — solicitud de visita presencial a la parcela.
 
 <p id="tabla-28"><strong>Tabla 28.</strong> User Stories — US06 — Solicitud de visita presencial a la parcela</p>
 
@@ -2181,7 +2181,7 @@ La [Tabla 28](#tabla-28) presenta user stories — us06 — solicitud de visita 
     </tr>
   </tbody>
 </table>
-La [Tabla 29](#tabla-29) presenta user stories — us07 — confirmación de acuerdo y fijación de precio tras visita presencial.
+La <a href="#tabla-29">Tabla 29</a> presenta user stories — us07 — confirmación de acuerdo y fijación de precio tras visita presencial.
 
 <p id="tabla-29"><strong>Tabla 29.</strong> User Stories — US07 — Confirmación de acuerdo y fijación de precio tras visita presencial</p>
 
@@ -2234,7 +2234,7 @@ La [Tabla 29](#tabla-29) presenta user stories — us07 — confirmación de acu
     </tr>
   </tbody>
 </table>
-La [Tabla 30](#tabla-30) presenta user stories — us08 — registro fotográfico de evidencia.
+La <a href="#tabla-30">Tabla 30</a> presenta user stories — us08 — registro fotográfico de evidencia.
 
 <p id="tabla-30"><strong>Tabla 30.</strong> User Stories — US08 — Registro fotográfico de evidencia</p>
 
@@ -2287,7 +2287,7 @@ La [Tabla 30](#tabla-30) presenta user stories — us08 — registro fotográfic
     </tr>
   </tbody>
 </table>
-La [Tabla 31](#tabla-31) presenta user stories — us09 — reenvío de evidencia corregida.
+La <a href="#tabla-31">Tabla 31</a> presenta user stories — us09 — reenvío de evidencia corregida.
 
 <p id="tabla-31"><strong>Tabla 31.</strong> User Stories — US09 — Reenvío de evidencia corregida</p>
 
@@ -2340,7 +2340,7 @@ La [Tabla 31](#tabla-31) presenta user stories — us09 — reenvío de evidenci
     </tr>
   </tbody>
 </table>
-La [Tabla 32](#tabla-32) presenta user stories — us10 — aprobación de evidencia y orden de liberación de pago.
+La <a href="#tabla-32">Tabla 32</a> presenta user stories — us10 — aprobación de evidencia y orden de liberación de pago.
 
 <p id="tabla-32"><strong>Tabla 32.</strong> User Stories — US10 — Aprobación de evidencia y orden de liberación de pago</p>
 
@@ -2393,7 +2393,7 @@ La [Tabla 32](#tabla-32) presenta user stories — us10 — aprobación de evide
     </tr>
   </tbody>
 </table>
-La [Tabla 33](#tabla-33) presenta user stories — us11 — solicitud de corrección técnica.
+La <a href="#tabla-33">Tabla 33</a> presenta user stories — us11 — solicitud de corrección técnica.
 
 <p id="tabla-33"><strong>Tabla 33.</strong> User Stories — US11 — Solicitud de corrección técnica</p>
 
@@ -2446,7 +2446,7 @@ La [Tabla 33](#tabla-33) presenta user stories — us11 — solicitud de correcc
     </tr>
   </tbody>
 </table>
-La [Tabla 34](#tabla-34) presenta user stories — us12 — visualización de historial de pagos.
+La <a href="#tabla-34">Tabla 34</a> presenta user stories — us12 — visualización de historial de pagos.
 
 <p id="tabla-34"><strong>Tabla 34.</strong> User Stories — US12 — Visualización de historial de pagos</p>
 
@@ -2499,7 +2499,7 @@ La [Tabla 34](#tabla-34) presenta user stories — us12 — visualización de hi
     </tr>
   </tbody>
 </table>
-La [Tabla 35](#tabla-35) presenta user stories — us13 — solicitud de prórroga por contingencia agrícola.
+La <a href="#tabla-35">Tabla 35</a> presenta user stories — us13 — solicitud de prórroga por contingencia agrícola.
 
 <p id="tabla-35"><strong>Tabla 35.</strong> User Stories — US13 — Solicitud de prórroga por contingencia agrícola</p>
 
@@ -2552,7 +2552,7 @@ La [Tabla 35](#tabla-35) presenta user stories — us13 — solicitud de prórro
     </tr>
   </tbody>
 </table>
-La [Tabla 36](#tabla-36) presenta user stories — us14 — recepción de alertas climáticas de riesgo.
+La <a href="#tabla-36">Tabla 36</a> presenta user stories — us14 — recepción de alertas climáticas de riesgo.
 
 <p id="tabla-36"><strong>Tabla 36.</strong> User Stories — US14 — Recepción de alertas climáticas de riesgo</p>
 
@@ -2605,7 +2605,7 @@ La [Tabla 36](#tabla-36) presenta user stories — us14 — recepción de alerta
     </tr>
   </tbody>
 </table>
-La [Tabla 37](#tabla-37) presenta user stories — us15 — seguimiento de cronograma y avance de hitos en parcelas activas.
+La <a href="#tabla-37">Tabla 37</a> presenta user stories — us15 — seguimiento de cronograma y avance de hitos en parcelas activas.
 
 <p id="tabla-37"><strong>Tabla 37.</strong> User Stories — US15 — Seguimiento de cronograma y avance de hitos en parcelas activas</p>
 
@@ -2658,7 +2658,7 @@ La [Tabla 37](#tabla-37) presenta user stories — us15 — seguimiento de crono
     </tr>
   </tbody>
 </table>
-La [Tabla 38](#tabla-38) presenta user stories — us16 — inicio de sesión y acceso según rol.
+La <a href="#tabla-38">Tabla 38</a> presenta user stories — us16 — inicio de sesión y acceso según rol.
 
 <p id="tabla-38"><strong>Tabla 38.</strong> User Stories — US16 — Inicio de sesión y acceso según rol</p>
 
@@ -2711,7 +2711,7 @@ La [Tabla 38](#tabla-38) presenta user stories — us16 — inicio de sesión y 
     </tr>
   </tbody>
 </table>
-La [Tabla 39](#tabla-39) presenta user stories — us17 — recuperación segura de contraseña.
+La <a href="#tabla-39">Tabla 39</a> presenta user stories — us17 — recuperación segura de contraseña.
 
 <p id="tabla-39"><strong>Tabla 39.</strong> User Stories — US17 — Recuperación segura de contraseña</p>
 
@@ -2764,7 +2764,7 @@ La [Tabla 39](#tabla-39) presenta user stories — us17 — recuperación segura
     </tr>
   </tbody>
 </table>
-La [Tabla 40](#tabla-40) presenta user stories — us18 — recorrido de bienvenida según el rol.
+La <a href="#tabla-40">Tabla 40</a> presenta user stories — us18 — recorrido de bienvenida según el rol.
 
 <p id="tabla-40"><strong>Tabla 40.</strong> User Stories — US18 — Recorrido de bienvenida según el rol</p>
 
@@ -2817,7 +2817,7 @@ La [Tabla 40](#tabla-40) presenta user stories — us18 — recorrido de bienven
     </tr>
   </tbody>
 </table>
-La [Tabla 41](#tabla-41) presenta user stories — us19 — consulta y actualización del perfil y preferencias.
+La <a href="#tabla-41">Tabla 41</a> presenta user stories — us19 — consulta y actualización del perfil y preferencias.
 
 <p id="tabla-41"><strong>Tabla 41.</strong> User Stories — US19 — Consulta y actualización del perfil y preferencias</p>
 
@@ -2870,7 +2870,7 @@ La [Tabla 41](#tabla-41) presenta user stories — us19 — consulta y actualiza
     </tr>
   </tbody>
 </table>
-La [Tabla 42](#tabla-42) presenta user stories — us20 — panel resumen de parcelas del agricultor.
+La <a href="#tabla-42">Tabla 42</a> presenta user stories — us20 — panel resumen de parcelas del agricultor.
 
 <p id="tabla-42"><strong>Tabla 42.</strong> User Stories — US20 — Panel resumen de parcelas del agricultor</p>
 
@@ -2923,7 +2923,7 @@ La [Tabla 42](#tabla-42) presenta user stories — us20 — panel resumen de par
     </tr>
   </tbody>
 </table>
-La [Tabla 43](#tabla-43) presenta user stories — us21 — definición de financiamiento y plan de desembolsos de una parcela.
+La <a href="#tabla-43">Tabla 43</a> presenta user stories — us21 — definición de financiamiento y plan de desembolsos de una parcela.
 
 <p id="tabla-43"><strong>Tabla 43.</strong> User Stories — US21 — Definición de financiamiento y plan de desembolsos de una parcela</p>
 
@@ -2976,7 +2976,7 @@ La [Tabla 43](#tabla-43) presenta user stories — us21 — definición de finan
     </tr>
   </tbody>
 </table>
-La [Tabla 44](#tabla-44) presenta user stories — us22 — consulta detallada y contacto con el agricultor.
+La <a href="#tabla-44">Tabla 44</a> presenta user stories — us22 — consulta detallada y contacto con el agricultor.
 
 <p id="tabla-44"><strong>Tabla 44.</strong> User Stories — US22 — Consulta detallada y contacto con el agricultor</p>
 
@@ -3029,7 +3029,7 @@ La [Tabla 44](#tabla-44) presenta user stories — us22 — consulta detallada y
     </tr>
   </tbody>
 </table>
-La [Tabla 45](#tabla-45) presenta user stories — us23 — recuperación de un pago de financiamiento rechazado.
+La <a href="#tabla-45">Tabla 45</a> presenta user stories — us23 — recuperación de un pago de financiamiento rechazado.
 
 <p id="tabla-45"><strong>Tabla 45.</strong> User Stories — US23 — Recuperación de un pago de financiamiento rechazado</p>
 
@@ -3082,7 +3082,7 @@ La [Tabla 45](#tabla-45) presenta user stories — us23 — recuperación de un 
     </tr>
   </tbody>
 </table>
-La [Tabla 46](#tabla-46) presenta user stories — us24 — registro de datos técnicos y validación de ubicación de la labor.
+La <a href="#tabla-46">Tabla 46</a> presenta user stories — us24 — registro de datos técnicos y validación de ubicación de la labor.
 
 <p id="tabla-46"><strong>Tabla 46.</strong> User Stories — US24 — Registro de datos técnicos y validación de ubicación de la labor</p>
 
@@ -3135,7 +3135,7 @@ La [Tabla 46](#tabla-46) presenta user stories — us24 — registro de datos t�
     </tr>
   </tbody>
 </table>
-La [Tabla 47](#tabla-47) presenta user stories — us25 — gestión de la cola de sincronización de evidencias.
+La <a href="#tabla-47">Tabla 47</a> presenta user stories — us25 — gestión de la cola de sincronización de evidencias.
 
 <p id="tabla-47"><strong>Tabla 47.</strong> User Stories — US25 — Gestión de la cola de sincronización de evidencias</p>
 
@@ -3241,7 +3241,7 @@ La [Tabla 48](#tabla-48) presenta user stories — us26 — recepción de alerta
     </tr>
   </tbody>
 </table>
-La [Tabla 49](#tabla-49) presenta user stories — us27 — consulta del detalle y comprobante de un pago recibido.
+La <a href="#tabla-49">Tabla 49</a> presenta user stories — us27 — consulta del detalle y comprobante de un pago recibido.
 
 <p id="tabla-49"><strong>Tabla 49.</strong> User Stories — US27 — Consulta del detalle y comprobante de un pago recibido</p>
 
@@ -3294,7 +3294,7 @@ La [Tabla 49](#tabla-49) presenta user stories — us27 — consulta del detalle
     </tr>
   </tbody>
 </table>
-La [Tabla 50](#tabla-50) presenta user stories — us28 — historial de financiamientos del comerciante.
+La <a href="#tabla-50">Tabla 50</a> presenta user stories — us28 — historial de financiamientos del comerciante.
 
 <p id="tabla-50"><strong>Tabla 50.</strong> User Stories — US28 — Historial de financiamientos del comerciante</p>
 
@@ -3347,7 +3347,7 @@ La [Tabla 50](#tabla-50) presenta user stories — us28 — historial de financi
     </tr>
   </tbody>
 </table>
-La [Tabla 51](#tabla-51) presenta user stories — us29 — centro de notificaciones del comerciante.
+La <a href="#tabla-51">Tabla 51</a> presenta user stories — us29 — centro de notificaciones del comerciante.
 
 <p id="tabla-51"><strong>Tabla 51.</strong> User Stories — US29 — Centro de notificaciones del comerciante</p>
 
@@ -3400,7 +3400,7 @@ La [Tabla 51](#tabla-51) presenta user stories — us29 — centro de notificaci
     </tr>
   </tbody>
 </table>
-La [Tabla 52](#tabla-52) presenta user stories — us30 — confirmación de recepción de la cosecha.
+La <a href="#tabla-52">Tabla 52</a> presenta user stories — us30 — confirmación de recepción de la cosecha.
 
 <p id="tabla-52"><strong>Tabla 52.</strong> User Stories — US30 — Confirmación de recepción de la cosecha</p>
 
@@ -3453,7 +3453,7 @@ La [Tabla 52](#tabla-52) presenta user stories — us30 — confirmación de rec
     </tr>
   </tbody>
 </table>
-La [Tabla 53](#tabla-53) presenta user stories — us31 — registro de una incidencia en la entrega de cosecha.
+La <a href="#tabla-53">Tabla 53</a> presenta user stories — us31 — registro de una incidencia en la entrega de cosecha.
 
 <p id="tabla-53"><strong>Tabla 53.</strong> User Stories — US31 — Registro de una incidencia en la entrega de cosecha</p>
 
@@ -3510,7 +3510,7 @@ La [Tabla 53](#tabla-53) presenta user stories — us31 — registro de una inci
     </tr>
   </tbody>
 </table>
-La [Tabla 54](#tabla-54) presenta user stories — us32 — respuesta del agricultor a una solicitud de visita.
+La <a href="#tabla-54">Tabla 54</a> presenta user stories — us32 — respuesta del agricultor a una solicitud de visita.
 
 <p id="tabla-54"><strong>Tabla 54.</strong> User Stories — US32 — Respuesta del agricultor a una solicitud de visita</p>
 
@@ -3563,7 +3563,7 @@ La [Tabla 54](#tabla-54) presenta user stories — us32 — respuesta del agricu
     </tr>
   </tbody>
 </table>
-La [Tabla 55](#tabla-55) presenta user stories — us33 — registro de medidas tomadas ante una alerta climática.
+La <a href="#tabla-55">Tabla 55</a> presenta user stories — us33 — registro de medidas tomadas ante una alerta climática.
 
 <p id="tabla-55"><strong>Tabla 55.</strong> User Stories — US33 — Registro de medidas tomadas ante una alerta climática</p>
 
@@ -3616,7 +3616,7 @@ La [Tabla 55](#tabla-55) presenta user stories — us33 — registro de medidas 
     </tr>
   </tbody>
 </table>
-La [Tabla 56](#tabla-56) presenta user stories — us34 — calificación del comerciante al finalizar el acuerdo.
+La <a href="#tabla-56">Tabla 56</a> presenta user stories — us34 — calificación del comerciante al finalizar el acuerdo.
 
 <p id="tabla-56"><strong>Tabla 56.</strong> User Stories — US34 — Calificación del comerciante al finalizar el acuerdo</p>
 
@@ -3673,7 +3673,7 @@ La [Tabla 56](#tabla-56) presenta user stories — us34 — calificación del co
     </tr>
   </tbody>
 </table>
-La [Tabla 57](#tabla-57) presenta user stories — us35 — seguimiento de un pago de financiamiento en verificación.
+La <a href="#tabla-57">Tabla 57</a> presenta user stories — us35 — seguimiento de un pago de financiamiento en verificación.
 
 <p id="tabla-57"><strong>Tabla 57.</strong> User Stories — US35 — Seguimiento de un pago de financiamiento en verificación</p>
 <br>
@@ -3725,7 +3725,7 @@ La [Tabla 57](#tabla-57) presenta user stories — us35 — seguimiento de un pa
     </tr>
   </tbody>
 </table>
-La [Tabla 58](#tabla-58) presenta user stories — ts01 — api de autenticación y jwt.
+La <a href="#tabla-58">Tabla 58</a> presenta user stories — ts01 — api de autenticación y jwt.
 
 <p id="tabla-58"><strong>Tabla 58.</strong> User Stories — TS01 — API de Autenticación y JWT</p>
 
@@ -3778,7 +3778,7 @@ La [Tabla 58](#tabla-58) presenta user stories — ts01 — api de autenticació
     </tr>
   </tbody>
 </table>
-La [Tabla 59](#tabla-59) presenta user stories — ts02 — middleware de autorización (rbac).
+La <a href="#tabla-59">Tabla 59</a> presenta user stories — ts02 — middleware de autorización (rbac).
 
 <p id="tabla-59"><strong>Tabla 59.</strong> User Stories — TS02 — Middleware de autorización (RBAC)</p>
 
@@ -3831,7 +3831,7 @@ La [Tabla 59](#tabla-59) presenta user stories — ts02 — middleware de autori
     </tr>
   </tbody>
 </table>
-La [Tabla 60](#tabla-60) presenta user stories — ts03 — servicio de retención en escrow.
+La <a href="#tabla-60">Tabla 60</a> presenta user stories — ts03 — servicio de retención en escrow.
 
 <p id="tabla-60"><strong>Tabla 60.</strong> User Stories — TS03 — Servicio de retención en Escrow</p>
 
@@ -3884,7 +3884,7 @@ La [Tabla 60](#tabla-60) presenta user stories — ts03 — servicio de retenci�
     </tr>
   </tbody>
 </table>
-La [Tabla 61](#tabla-61) presenta user stories — ts04 — api de almacenamiento de archivos.
+La <a href="#tabla-61">Tabla 61</a> presenta user stories — ts04 — api de almacenamiento de archivos.
 
 <p id="tabla-61"><strong>Tabla 61.</strong> User Stories — TS04 — API de almacenamiento de archivos</p>
 
@@ -3937,7 +3937,7 @@ La [Tabla 61](#tabla-61) presenta user stories — ts04 — api de almacenamient
     </tr>
   </tbody>
 </table>
-La [Tabla 62](#tabla-62) presenta user stories — ts05 — motor de liberación de pagos.
+La <a href="#tabla-62">Tabla 62</a> presenta user stories — ts05 — motor de liberación de pagos.
 
 <p id="tabla-62"><strong>Tabla 62.</strong> User Stories — TS05 — Motor de liberación de pagos</p>
 
@@ -3990,7 +3990,7 @@ La [Tabla 62](#tabla-62) presenta user stories — ts05 — motor de liberación
     </tr>
   </tbody>
 </table>
-La [Tabla 63](#tabla-63) presenta user stories — ts06 — generador de comprobantes pdf.
+La <a href="#tabla-63">Tabla 63</a> presenta user stories — ts06 — generador de comprobantes pdf.
 
 <p id="tabla-63"><strong>Tabla 63.</strong> User Stories — TS06 — Generador de comprobantes PDF</p>
 
@@ -4043,7 +4043,7 @@ La [Tabla 63](#tabla-63) presenta user stories — ts06 — generador de comprob
     </tr>
   </tbody>
 </table>
-La [Tabla 64](#tabla-64) presenta user stories — ts07 — webhook de riesgos climáticos.
+La <a href="#tabla-64">Tabla 64</a> presenta user stories — ts07 — webhook de riesgos climáticos.
 
 <p id="tabla-64"><strong>Tabla 64.</strong> User Stories — TS07 — Webhook de riesgos climáticos</p>
 
@@ -4096,7 +4096,7 @@ La [Tabla 64](#tabla-64) presenta user stories — ts07 — webhook de riesgos c
     </tr>
   </tbody>
 </table>
-La [Tabla 65](#tabla-65) presenta user stories — ts08 — motor de alertas meteorológicas.
+La <a href="#tabla-65">Tabla 65</a> presenta user stories — ts08 — motor de alertas meteorológicas.
 
 <p id="tabla-65"><strong>Tabla 65.</strong> User Stories — TS08 — Motor de alertas meteorológicas</p>
 
@@ -4149,7 +4149,7 @@ La [Tabla 65](#tabla-65) presenta user stories — ts08 — motor de alertas met
     </tr>
   </tbody>
 </table>
-La [Tabla 66](#tabla-66) presenta user stories — sp01 — evaluación de almacenamiento y sincronización offline de fotografías.
+La <a href="#tabla-66">Tabla 66</a> presenta user stories — sp01 — evaluación de almacenamiento y sincronización offline de fotografías.
 
 <p id="tabla-66"><strong>Tabla 66.</strong> User Stories — SP01 — Evaluación de almacenamiento y sincronización offline de fotografías</p>
 
@@ -4157,14 +4157,14 @@ La [Tabla 66](#tabla-66) presenta user stories — sp01 — evaluación de almac
 
 #### Impact Mapping - Agricultor
 
-La [Figura 24](#figura-24) muestra impact mapping - agricultor — impact map agricultor.
+La <a href="#figura-24">Figura 24</a> muestra impact mapping - agricultor — impact map agricultor.
 
 <p id="figura-24"><strong>Figura 24.</strong> Impact Mapping - Agricultor — Impact map agricultor</p>
 
 <p align="center">
   <img src="assets/images/chapter02/uxpressia/ImpactMap-Agricultor.png" alt="Impact Mapping - Agricultor — Impact map agricultor" width="800"/>
 </p>
-La [Figura 25](#figura-25) presenta impact mapping agricultor.
+La <a href="#figura-25">Figura 25</a> presenta impact mapping agricultor.
 
 <p id="figura-25"><strong>Figura 25.</strong> Impact Mapping agricultor</p>
 
@@ -4173,7 +4173,7 @@ La [Figura 25](#figura-25) presenta impact mapping agricultor.
 <p align="center">
   <img src="assets/images/chapter02/uxpressia/ImpactMap-Comerciante.png" alt="Impact Mapping - Comerciante — impact map comerciante" width="800"/>
 </p>
-La [Figura 26](#figura-26) presenta impact map comerciante.
+La <a href="#figura-26">Figura 26</a> presenta impact map comerciante.
 
 <p id="figura-26"><strong>Figura 26.</strong> Impact map comerciante</p>
 
@@ -4182,7 +4182,7 @@ La [Figura 26](#figura-26) presenta impact map comerciante.
 
 El Product Backlog de ALLPATEK reúne y prioriza todas las historias de usuario y tareas técnicas del proyecto. Siguiendo Scrum, los elementos se ordenan strictly por su valor de negocio para agricultores y comercializadores. Por ello, el Sprint 1 se enfoca en la Landing Page y en los módulos clave de búsqueda y negociación de parcelas, dejando la seguridad y autenticación para Sprints posteriores.
 
-La [Tabla 67](#tabla-67) organiza la información correspondiente a product backlog.
+La <a href="#tabla-67">Tabla 67</a> organiza la información correspondiente a product backlog.
 
 <p id="tabla-67"><strong>Tabla 67.</strong> Product Backlog</p>
 
@@ -4233,11 +4233,11 @@ La [Tabla 67](#tabla-67) organiza la información correspondiente a product back
 | 43 | **US31** | Registro de una incidencia en la entrega de cosecha | 5 | Sprint 7 |
 | 44 | **US34** | Calificación del comerciante al finalizar el acuerdo | 2 | Sprint 7 |
 
-La [Tabla 68](#tabla-68) presenta product backlog — orden, user story id, título.
+La <a href="#tabla-68">Tabla 68</a> presenta product backlog — orden, user story id, título.
 
 <p id="tabla-68"><strong>Tabla 68.</strong> Product Backlog — Orden, User Story Id, Título</p>
 
-La [Figura 27](#figura-27) muestra product backlog.
+La <a href="#figura-27">Figura 27</a> muestra product backlog.
 
 <p id="figura-27"><strong>Figura 27.</strong> Product Backlog</p>
 
@@ -4266,14 +4266,14 @@ A continuación, se detalla la evolución progresiva del dominio a través de la
 
 En la primera etapa se organizó la línea de tiempo del proceso de negocio, dividiendo las acciones, comandos, agregados y sistemas externos en 7 bloques secuenciales:
 
-La [Figura 28](#figura-28) muestra paso 1: mapeo y descomposición del timeline de procesos — discovery 01.
+La <a href="#figura-28">Figura 28</a> muestra paso 1: mapeo y descomposición del timeline de procesos — discovery 01.
 
 <p id="figura-28"><strong>Figura 28.</strong> Paso 1: Mapeo y Descomposición del Timeline de Procesos — discovery 01</p>
 
 <p align="center">
   <img alt="Paso 1: Mapeo y Descomposición del Timeline de Procesos — discovery 01" src="assets/images/chapter02/event-storming/discovery-01.png" width="800" />
 </p>
-La [Figura 29](#figura-29) presenta mapeo y descomposición del timeline de procesos.
+La <a href="#figura-29">Figura 29</a> presenta mapeo y descomposición del timeline de procesos.
 
 <p id="figura-29"><strong>Figura 29.</strong> Mapeo y Descomposición del Timeline de Procesos</p>
 
@@ -4291,14 +4291,14 @@ La [Figura 29](#figura-29) presenta mapeo y descomposición del timeline de proc
 
 En esta fase se trazaron los primeros límites candidateando agrupaciones de subprocesos donde se detectaron eventos pivote (cambios significativos de estado o de responsabilidad operativa).
 
-La [Figura 30](#figura-30) muestra paso 2: delimitación preliminar e identificación de eventos pivote — discovery 02.
+La <a href="#figura-30">Figura 30</a> muestra paso 2: delimitación preliminar e identificación de eventos pivote — discovery 02.
 
 <p id="figura-30"><strong>Figura 30.</strong> Paso 2: Delimitación Preliminar e Identificación de Eventos Pivote — discovery 02</p>
 
 <p align="center">
   <img alt="Paso 2: Delimitación Preliminar e Identificación de Eventos Pivote — discovery 02" src="assets/images/chapter02/event-storming/discovery-02.png" width="800" />
 </p>
-La [Figura 31](#figura-31) presenta delimitación preliminar e identificación de eventos pivote.
+La <a href="#figura-31">Figura 31</a> presenta delimitación preliminar e identificación de eventos pivote.
 
 <p id="figura-31"><strong>Figura 31.</strong> Delimitación Preliminar e Identificación de Eventos Pivote</p>
 
@@ -4310,14 +4310,14 @@ Se identificó de manera temprana la frontera que separa la administración y va
 
 En la etapa final, el equipo refinó las agrupaciones hasta definir los **5 Bounded Contexts principales** de la plataforma, modelando los flujos de comunicación e intercambio de eventos de dominio entre ellos:
 
-La [Figura 32](#figura-32) muestra paso 3: consolidación e interconexión de bounded contexts — discovery 03.
+La <a href="#figura-32">Figura 32</a> muestra paso 3: consolidación e interconexión de bounded contexts — discovery 03.
 
 <p id="figura-32"><strong>Figura 32.</strong> Paso 3: Consolidación e Interconexión de Bounded Contexts — discovery 03</p>
 
 <p align="center">
   <img alt="Paso 3: Consolidación e Interconexión de Bounded Contexts — discovery 03" src="assets/images/chapter02/boundedContext.png" width="800" />
 </p>
-La [Figura 33](#figura-33) presenta consolidación e interconexión de bounded contexts.
+La <a href="#figura-33">Figura 33</a> presenta consolidación e interconexión de bounded contexts.
 
 <p id="figura-33"><strong>Figura 33.</strong> Consolidación e Interconexión de Bounded Contexts</p>
 
@@ -4341,14 +4341,14 @@ A continuación, se documenta la colaboración distribuida en tres vistas clave 
 
 Modela el proceso desde el alta del terreno hasta la solicitud del contrato comercial:
 
-La [Figura 34](#figura-34) muestra vista 1: registro, catálogo y contratación — flows 01.
+La <a href="#figura-34">Figura 34</a> muestra vista 1: registro, catálogo y contratación — flows 01.
 
 <p id="figura-34"><strong>Figura 34.</strong> Vista 1: Registro, Catálogo y Contratación — flows 01</p>
 
 <p align="center">
   <img alt="Vista 1: Registro, Catálogo y Contratación — flows 01" src="assets/images/chapter02/event-storming/flows-01.png" width="800" />
 </p>
-La [Figura 35](#figura-35) presenta vista 1: registro, catálogo y contratación — flows 01.
+La <a href="#figura-35">Figura 35</a> presenta vista 1: registro, catálogo y contratación — flows 01.
 
 <p id="figura-35"><strong>Figura 35.</strong> Vista 1: Registro, Catálogo y Contratación — flows 01</p>
 
@@ -4366,14 +4366,14 @@ La [Figura 35](#figura-35) presenta vista 1: registro, catálogo y contratación
 
 Modela la retención del capital en garantía y el registro de evidencias en el campo:
 
-La [Figura 36](#figura-36) muestra vista 2: custodia escrow y trabajo de campo — flows 02.
+La <a href="#figura-36">Figura 36</a> muestra vista 2: custodia escrow y trabajo de campo — flows 02.
 
 <p id="figura-36"><strong>Figura 36.</strong> Vista 2: Custodia Escrow y Trabajo de Campo — flows 02</p>
 
 <p align="center">
   <img alt="Vista 2: Custodia Escrow y Trabajo de Campo — flows 02" src="assets/images/chapter02/event-storming/flows-02.png" width="800" />
 </p>
-La [Figura 37](#figura-37) presenta vista 2: custodia escrow y trabajo de campo — flows 02.
+La <a href="#figura-37">Figura 37</a> presenta vista 2: custodia escrow y trabajo de campo — flows 02.
 
 <p id="figura-37"><strong>Figura 37.</strong> Vista 2: Custodia Escrow y Trabajo de Campo — flows 02</p>
 
@@ -4389,14 +4389,14 @@ La [Figura 37](#figura-37) presenta vista 2: custodia escrow y trabajo de campo 
 
 Modela la aprobación de entregables, la liberación de pagos y la notificación preventiva de alertas meteorológicas:
 
-La [Figura 38](#figura-38) muestra vista 3: auditoría, desembolso y clima — flows 03.
+La <a href="#figura-38">Figura 38</a> muestra vista 3: auditoría, desembolso y clima — flows 03.
 
 <p id="figura-38"><strong>Figura 38.</strong> Vista 3: Auditoría, Desembolso y Clima — flows 03</p>
 
 <p align="center">
   <img alt="Vista 3: Auditoría, Desembolso y Clima — flows 03" src="assets/images/chapter02/event-storming/flows-03.png" width="800" />
 </p>
-La [Figura 39](#figura-39) presenta vista 3: auditoría, desembolso y clima — flows 03.
+La <a href="#figura-39">Figura 39</a> presenta vista 3: auditoría, desembolso y clima — flows 03.
 
 <p id="figura-39"><strong>Figura 39.</strong> Vista 3: Auditoría, Desembolso y Clima — flows 03</p>
 
@@ -4418,14 +4418,14 @@ En esta sección, el equipo diseña sus *candidate bounded contexts*, detallando
 #### 1. Custodia de Fondos en Escrow (*Core Domain*)
 
 
-La [Figura 40](#figura-40) muestra custodia de fondos en escrow (core domain) — bounded 03.
+La <a href="#figura-40">Figura 40</a> muestra custodia de fondos en escrow (core domain) — bounded 03.
 
 <p id="figura-40"><strong>Figura 40.</strong> Custodia de Fondos en Escrow (Core Domain) — bounded 03</p>
 
 <p align="center">
   <img alt="1. Custodia de Fondos en Escrow (*Core Domain*) — bounded 03" src="assets/images/chapter02/event-storming/bounded-03.png" width="700" />
 </p>
-La [Figura 41](#figura-41) presenta custodia de fondos en escrow (core domain) — bounded 03.
+La <a href="#figura-41">Figura 41</a> presenta custodia de fondos en escrow (core domain) — bounded 03.
 
 <p id="figura-41"><strong>Figura 41.</strong> Custodia de Fondos en Escrow (*Core Domain*) — bounded 03</p>
 
@@ -4440,14 +4440,14 @@ La [Figura 41](#figura-41) presenta custodia de fondos en escrow (core domain) �
 
 
 
-La [Figura 42](#figura-42) muestra ejecución agrícola y evidencias (core domain) — bounded 04.
+La <a href="#figura-42">Figura 42</a> muestra ejecución agrícola y evidencias (core domain) — bounded 04.
 
 <p id="figura-42"><strong>Figura 42.</strong> Ejecución Agrícola y Evidencias (Core Domain) — bounded 04</p>
 
 <p align="center">
   <img alt="2. Ejecución Agrícola y Evidencias (*Core Domain*) — bounded 04" src="assets/images/chapter02/event-storming/bounded-04.png" width="700" />
 </p>
-La [Figura 43](#figura-43) presenta ejecución agrícola y evidencias (core domain) — bounded 04.
+La <a href="#figura-43">Figura 43</a> presenta ejecución agrícola y evidencias (core domain) — bounded 04.
 
 <p id="figura-43"><strong>Figura 43.</strong> Ejecución Agrícola y Evidencias (*Core Domain*) — bounded 04</p>
 
@@ -4461,14 +4461,14 @@ La [Figura 43](#figura-43) presenta ejecución agrícola y evidencias (core doma
 #### 3. Financiamiento y Contratación (*Supporting Domain*)
 
 
-La [Figura 44](#figura-44) muestra financiamiento y contratación (supporting domain) — bounded 02.
+La <a href="#figura-44">Figura 44</a> muestra financiamiento y contratación (supporting domain) — bounded 02.
 
 <p id="figura-44"><strong>Figura 44.</strong> Financiamiento y Contratación (Supporting Domain) — bounded 02</p>
 
 <p align="center">
   <img alt="3. Financiamiento y Contratación (*Supporting Domain*) — bounded 02" src="assets/images/chapter02/event-storming/bounded-02.png" width="700" />
 </p>
-La [Figura 45](#figura-45) presenta financiamiento y contratación (supporting domain) — bounded 02.
+La <a href="#figura-45">Figura 45</a> presenta financiamiento y contratación (supporting domain) — bounded 02.
 
 <p id="figura-45"><strong>Figura 45.</strong> Financiamiento y Contratación (*Supporting Domain*) — bounded 02</p>
 
@@ -4481,14 +4481,14 @@ La [Figura 45](#figura-45) presenta financiamiento y contratación (supporting d
 #### 4. Gestión y Aprobación de Parcelas (*Supporting Domain*)
 
 
-La [Figura 46](#figura-46) muestra gestión y aprobación de parcelas (supporting domain) — bounded 01.
+La <a href="#figura-46">Figura 46</a> muestra gestión y aprobación de parcelas (supporting domain) — bounded 01.
 
 <p id="figura-46"><strong>Figura 46.</strong> Gestión y Aprobación de Parcelas (Supporting Domain) — bounded 01</p>
 
 <p align="center">
   <img alt="4. Gestión y Aprobación de Parcelas (*Supporting Domain*) — bounded 01" src="assets/images/chapter02/event-storming/bounded-01.png" width="700" />
 </p>
-La [Figura 47](#figura-47) presenta gestión y aprobación de parcelas (supporting domain) — bounded 01.
+La <a href="#figura-47">Figura 47</a> presenta gestión y aprobación de parcelas (supporting domain) — bounded 01.
 
 <p id="figura-47"><strong>Figura 47.</strong> Gestión y Aprobación de Parcelas (*Supporting Domain*) — bounded 01</p>
 
@@ -4500,14 +4500,14 @@ La [Figura 47](#figura-47) presenta gestión y aprobación de parcelas (supporti
 
 #### 5. Monitoreo Climático y Riesgos (*Generic Domain*)
 
-La [Figura 48](#figura-48) muestra monitoreo climático y riesgos (generic domain) — bounded 05.
+La <a href="#figura-48">Figura 48</a> muestra monitoreo climático y riesgos (generic domain) — bounded 05.
 
 <p id="figura-48"><strong>Figura 48.</strong> Monitoreo Climático y Riesgos (Generic Domain) — bounded 05</p>
 
 <p align="center">
   <img alt="5. Monitoreo Climático y Riesgos (*Generic Domain*) — bounded 05" src="assets/images/chapter02/event-storming/bounded-05.png" width="700" />
 </p>
-La [Figura 49](#figura-49) presenta monitoreo climático y riesgos (generic domain) — bounded 05.
+La <a href="#figura-49">Figura 49</a> presenta monitoreo climático y riesgos (generic domain) — bounded 05.
 
 <p id="figura-49"><strong>Figura 49.</strong> Monitoreo Climático y Riesgos (*Generic Domain*) — bounded 05</p>
 
@@ -4519,14 +4519,14 @@ La [Figura 49](#figura-49) presenta monitoreo climático y riesgos (generic doma
 
 #### 6. Gestión de Usuarios (Generic Domain)
 
-La [Figura 50](#figura-50) muestra gestión de usuarios (generic domain) — bounded 06.
+La <a href="#figura-50">Figura 50</a> muestra gestión de usuarios (generic domain) — bounded 06.
 
 <p id="figura-50"><strong>Figura 50.</strong> Gestión de Usuarios (Generic Domain) — bounded 06</p>
 
 <p align="center">
   <img alt="6. Gestión de Usuarios (*Generic Domain*) — bounded 06" src="assets/images/chapter02/gestionUsuarios.png" width="700" />
 </p>
-La [Figura 51](#figura-51) presenta gestión de usuarios (generic domain) — bounded 06.
+La <a href="#figura-51">Figura 51</a> presenta gestión de usuarios (generic domain) — bounded 06.
 
 <p id="figura-51"><strong>Figura 51.</strong> Gestión de Usuarios (*Generic Domain*) — bounded 06</p>
 
@@ -4587,7 +4587,7 @@ El equipo analizó múltiples alternativas de diseño respondiendo a preguntas c
 * **Análisis:** La plataforma requiere alertas meteorológicas en tiempo real para alertar al agricultor. Se decidió consumir una API externa de clima (como OpenWeather API). Para evitar que los esquemas JSON de terceros contaminen nuestro dominio, se implementa una capa de traducción.
 
 
-La [Figura 52](#figura-52) muestra context mapping — context.
+La <a href="#figura-52">Figura 52</a> muestra context mapping — context.
 
 <p id="figura-52"><strong>Figura 52.</strong> Context Mapping — context</p>
 
@@ -4605,7 +4605,7 @@ Para entender cómo se relaciona la aplicación móvil MUYU con su entorno, el d
 Este diagrama de contexto ilustra cómo la aplicación móvil MUYU interactúa de forma general con los usuarios en campo y los servicios externos del sistema.
 
   <img alt="2.5.3.1. Software Architecture Context Level Diagrams — context level" src="assets/images/chapter02/C4_Context.png" width="1000"/>
-La [Figura 53](#figura-53) presenta software architecture context level diagrams — context level.
+La <a href="#figura-53">Figura 53</a> presenta software architecture context level diagrams — context level.
 
 <p id="figura-53"><strong>Figura 53.</strong> Software Architecture Context Level Diagrams — context level</p>
 
@@ -4614,7 +4614,7 @@ La [Figura 53](#figura-53) presenta software architecture context level diagrams
 Este diagrama de contenedores muestra los bloques tecnológicos internos de MUYU, destacando la aplicación cliente, su base de datos local para modo offline y los microservicios backend.
 
  <img alt="2.5.3.2. Software Architecture Container Level Diagrams — container level" src="assets/images/chapter02/C4_Container.png" width="1000"/>
-La [Figura 54](#figura-54) presenta software architecture container level diagrams — container level.
+La <a href="#figura-54">Figura 54</a> presenta software architecture container level diagrams — container level.
 
 <p id="figura-54"><strong>Figura 54.</strong> Software Architecture Container Level Diagrams — container level</p>
 
@@ -4623,7 +4623,7 @@ La [Figura 54](#figura-54) presenta software architecture container level diagra
 Este diagrama de despliegue representa la infraestructura física y en la nube donde se ejecuta la aplicación móvil y se conectan sus servidores.
 
  <img alt="2.5.3.3. Software Architecture Deployment Level Diagrams — deployment level" src="assets/images/chapter02/C4_Deployment.png" width="1000"/>
-La [Figura 55](#figura-55) presenta software architecture deployment diagrams — deployment level.
+La <a href="#figura-55">Figura 55</a> presenta software architecture deployment diagrams — deployment level.
 
 <p id="figura-55"><strong>Figura 55.</strong> Software Architecture Deployment Diagrams — deployment level</p>
 
@@ -4675,7 +4675,7 @@ Este diagrama detalla la arquitectura interna a nivel de componentes para el con
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/level_diagrams_contract_parcel.png" alt="2.6.1.5. Bounded Context Software Architecture Component Level Diagrams — level diagrams contract parcel" width="800" />
 </div>
-La [Figura 56](#figura-56) presenta bounded context software architecture component level diagrams — level diagrams contract parcel.
+La <a href="#figura-56">Figura 56</a> presenta bounded context software architecture component level diagrams — level diagrams contract parcel.
 
 <p id="figura-56"><strong>Figura 56.</strong> Bounded Context Software Architecture Component Level Diagrams — level diagrams contract parcel</p>
 
@@ -4686,7 +4686,7 @@ Este diagrama muestra el modelo de clases de la capa de dominio, destacando el A
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/class_diagram_contract_parcel.png" alt="2.6.1.6.1. Bounded Context Domain Layer Class Diagrams — class diagram contract parcel" width="800" />
 </div>
-La [Figura 57](#figura-57) presenta bounded context domain layer class diagrams — class diagram contract parcel.
+La <a href="#figura-57">Figura 57</a> presenta bounded context domain layer class diagrams — class diagram contract parcel.
 
 <p id="figura-57"><strong>Figura 57.</strong> Bounded Context Domain Layer Class Diagrams — class diagram contract parcel</p>
 
@@ -4696,7 +4696,7 @@ Este diagrama relacional conectando `parcels` y `parcel_boundaries`, donde cada 
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/db_diagram_contract_parcel.png" alt="2.6.1.6.2. Bounded Context Database Design Diagram — db diagram contract parcel" width="800" />
 </div>
-La [Figura 58](#figura-58) presenta bounded context database design diagram — db diagram contract parcel.
+La <a href="#figura-58">Figura 58</a> presenta bounded context database design diagram — db diagram contract parcel.
 
 <p id="figura-58"><strong>Figura 58.</strong> Bounded Context Database Design Diagram — db diagram contract parcel</p>
 
@@ -4743,7 +4743,7 @@ Este diagrama detalla la arquitectura interna a nivel de componentes para el con
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/level_diagrams_contract_financiamiento.png" alt="2.6.2.5. Bounded Context Software Architecture Component Level Diagrams — level diagrams contract financiamiento" width="800" />
 </div>
-La [Figura 59](#figura-59) presenta bounded context software architecture component level diagrams — level diagrams contract financiamiento.
+La <a href="#figura-59">Figura 59</a> presenta bounded context software architecture component level diagrams — level diagrams contract financiamiento.
 
 <p id="figura-59"><strong>Figura 59.</strong> Bounded Context Software Architecture Component Level Diagrams — level diagrams contract financiamiento</p>
 
@@ -4754,7 +4754,7 @@ Este diagrama muestra el modelo de clases de la capa de dominio, destacando el A
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/class_diagram_contract_financiamiento.png" alt="2.6.2.6.1. Bounded Context Domain Layer Class Diagrams — class diagram contract financiamiento" width="800" />
 </div>
-La [Figura 60](#figura-60) presenta bounded context domain layer class diagrams — class diagram contract financiamiento.
+La <a href="#figura-60">Figura 60</a> presenta bounded context domain layer class diagrams — class diagram contract financiamiento.
 
 <p id="figura-60"><strong>Figura 60.</strong> Bounded Context Domain Layer Class Diagrams — class diagram contract financiamiento</p>
 
@@ -4764,7 +4764,7 @@ Este diagrama relacional conectando `agreements` y `disbursement_plans`, donde c
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/db_diagram_contract_financiamiento.png" alt="2.6.2.6.2. Bounded Context Database Design Diagram — db diagram contract financiamiento" width="800" />
 </div>
-La [Figura 61](#figura-61) presenta bounded context database design diagram — db diagram contract financiamiento.
+La <a href="#figura-61">Figura 61</a> presenta bounded context database design diagram — db diagram contract financiamiento.
 
 <p id="figura-61"><strong>Figura 61.</strong> Bounded Context Database Design Diagram — db diagram contract financiamiento</p>
 
@@ -4811,7 +4811,7 @@ Este diagrama detalla la arquitectura interna a nivel de componentes para el con
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/level_diagrams_contract_escrow.png" alt="2.6.3.5. Bounded Context Software Architecture Component Level Diagrams — level diagrams contract escrow" width="800" />
 </div>
-La [Figura 62](#figura-62) presenta bounded context software architecture component level diagrams — level diagrams contract escrow.
+La <a href="#figura-62">Figura 62</a> presenta bounded context software architecture component level diagrams — level diagrams contract escrow.
 
 <p id="figura-62"><strong>Figura 62.</strong> Bounded Context Software Architecture Component Level Diagrams — level diagrams contract escrow</p>
 
@@ -4821,7 +4821,7 @@ Este diagrama muestra el modelo de clases de la capa de dominio, destacando el A
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/class_diagram_contract_escrow.png" alt="2.6.3.6.1. Bounded Context Domain Layer Class Diagrams — class diagram contract escrow" width="800" />
 </div>
-La [Figura 63](#figura-63) presenta bounded context domain layer class diagrams — class diagram contract escrow.
+La <a href="#figura-63">Figura 63</a> presenta bounded context domain layer class diagrams — class diagram contract escrow.
 
 <p id="figura-63"><strong>Figura 63.</strong> Bounded Context Domain Layer Class Diagrams — class diagram contract escrow</p>
 
@@ -4830,7 +4830,7 @@ Este diagrama relacional conectando `escrow_accounts` y `payout_records`, donde 
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/db_diagram_contract_escrow.png" alt="2.6.3.6.2. Bounded Context Database Design Diagram — db diagram contract escrow" width="800" />
 </div>
-La [Figura 64](#figura-64) presenta bounded context database design diagram — db diagram contract escrow.
+La <a href="#figura-64">Figura 64</a> presenta bounded context database design diagram — db diagram contract escrow.
 
 <p id="figura-64"><strong>Figura 64.</strong> Bounded Context Database Design Diagram — db diagram contract escrow</p>
 
@@ -4876,7 +4876,7 @@ Este diagrama detalla la arquitectura interna a nivel de componentes para el con
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/level_diagrams_contract_milestones.png" alt="2.6.4.5. Bounded Context Software Architecture Component Level Diagrams" width="800" />
 </div>
-La [Figura 65](#figura-65) presenta bounded context software architecture component level diagrams — level diagrams contract milestones.
+La <a href="#figura-65">Figura 65</a> presenta bounded context software architecture component level diagrams — level diagrams contract milestones.
 
 <p id="figura-65"><strong>Figura 65.</strong> Bounded Context Software Architecture Component Level Diagrams — level diagrams contract milestones</p>
 
@@ -4887,7 +4887,7 @@ Este diagrama muestra el modelo de clases de la capa de dominio, destacando el A
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/class_diagram_contract_milestones.png" alt="2.6.4.6.1. Bounded Context Domain Layer Class Diagrams" width="800" />
 </div>
-La [Figura 66](#figura-66) presenta bounded context domain layer class diagrams.
+La <a href="#figura-66">Figura 66</a> presenta bounded context domain layer class diagrams.
 
 <p id="figura-66"><strong>Figura 66.</strong> Bounded Context Domain Layer Class Diagrams</p>
 
@@ -4896,7 +4896,7 @@ Este diagrama relacional conecta `milestones` y `evidences`, donde cada evidenci
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/db_diagram_contract_milestones.png" alt="2.6.4.6.2. Bounded Context Database Design Diagram — db diagram contract milestones" width="800" />
 </div>
-La [Figura 67](#figura-67) presenta bounded context database design diagram.
+La <a href="#figura-67">Figura 67</a> presenta bounded context database design diagram.
 
 <p id="figura-67"><strong>Figura 67.</strong> Bounded Context Database Design Diagram</p>
 
@@ -4941,7 +4941,7 @@ Este diagrama detalla la arquitectura interna a nivel de componentes para el con
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/level_diagrams_contract_climate.png" alt="2.6.5.5. Bounded Context Software Architecture Component Level Diagrams — level diagrams contract climate" width="800" />
 </div>
-La [Figura 68](#figura-68) presenta bounded context software architecture component level diagrams — level diagrams contract climate.
+La <a href="#figura-68">Figura 68</a> presenta bounded context software architecture component level diagrams — level diagrams contract climate.
 
 <p id="figura-68"><strong>Figura 68.</strong> Bounded Context Software Architecture Component Level Diagrams — level diagrams contract climate</p>
 
@@ -4952,7 +4952,7 @@ Este diagrama muestra el modelo de clases de la capa de dominio, destacando el A
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/class_diagram_contract_climate.png" alt="2.6.5.6.1. Bounded Context Domain Layer Class Diagrams — class diagram contract climate" width="800" />
 </div>
-La [Figura 69](#figura-69) presenta bounded context domain layer class diagrams.
+La <a href="#figura-69">Figura 69</a> presenta bounded context domain layer class diagrams.
 
 <p id="figura-69"><strong>Figura 69.</strong> Bounded Context Domain Layer Class Diagrams</p>
 
@@ -4962,7 +4962,7 @@ Este diagrama detalla la tabla que soporta el historial de alertas detectadas pa
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/db_diagram_contract_climate.png" alt="2.6.5.6.2. Bounded Context Database Design Diagram" width="800" />
 </div>
-La [Figura 70](#figura-70) presenta bounded context database design diagram — db diagram contract climate.
+La <a href="#figura-70">Figura 70</a> presenta bounded context database design diagram — db diagram contract climate.
 
 <p id="figura-70"><strong>Figura 70.</strong> Bounded Context Database Design Diagram — db diagram contract climate</p>
 
@@ -5009,7 +5009,7 @@ Este diagrama detalla la arquitectura interna a nivel de componentes para el con
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/level_diagrams_iam.png" alt="2.6.6.5. Bounded Context Software Architecture Component Level Diagrams — level diagrams iam" width="800" />
 </div>
-La [Figura 71](#figura-71) presenta bounded context software architecture component level diagrams — level diagrams iam.
+La <a href="#figura-71">Figura 71</a> presenta bounded context software architecture component level diagrams — level diagrams iam.
 
 <p id="figura-71"><strong>Figura 71.</strong> Bounded Context Software Architecture Component Level Diagrams — level diagrams iam</p>
 
@@ -5020,7 +5020,7 @@ Este diagrama muestra el modelo de clases de la capa de dominio, destacando el A
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/class_diagram_iam.png" alt="2.6.6.6.1. Bounded Context Domain Layer Class Diagrams — class diagram iam" width="800" />
 </div>
-La [Figura 72](#figura-72) presenta bounded context domain layer class diagrams.
+La <a href="#figura-72">Figura 72</a> presenta bounded context domain layer class diagrams.
 
 <p id="figura-72"><strong>Figura 72.</strong> Bounded Context Domain Layer Class Diagrams</p>
 
@@ -5030,7 +5030,7 @@ Este diagrama relacional conecta `users` y `roles`, estructurando el almacenamie
 <div align="center">
   <img src="assets/images/chapter02/Sprint2/db_diagram_iam.png" alt="2.6.6.6.2. Bounded Context Database Design Diagram" width="800" />
 </div>
-La [Figura 73](#figura-73) presenta bounded context database design diagram.
+La <a href="#figura-73">Figura 73</a> presenta bounded context database design diagram.
 
 <p id="figura-73"><strong>Figura 73.</strong> Bounded Context Database Design Diagram</p>
 
@@ -5056,7 +5056,7 @@ La identidad visual de Muyu se compone de un isotipo inspirado en el crecimiento
 
 #### Logo e isotipo
 
-La [Figura 74](#figura-74) muestra logo horizontal de muyu.
+La <a href="#figura-74">Figura 74</a> muestra logo horizontal de muyu.
 
 <p id="figura-74"><strong>Figura 74.</strong> Logo horizontal de Muyu</p>
 
@@ -5070,7 +5070,7 @@ El logotipo horizontal combina el isotipo y el nombre **MUYU**. Para el ícono d
 
 #### Asistente visual de la aplicación
 
-La [Figura 75](#figura-75) muestra asistente visual de muyu.
+La <a href="#figura-75">Figura 75</a> muestra asistente visual de muyu.
 
 <p id="figura-75"><strong>Figura 75.</strong> Asistente visual de Muyu</p>
 
@@ -5084,7 +5084,7 @@ El asistente visual se utiliza dentro de la aplicación para acompañar al usuar
 
 #### Asistente de autenticación y orientación
 
-La [Figura 76](#figura-76) muestra asistente de autenticación de muyu.
+La <a href="#figura-76">Figura 76</a> muestra asistente de autenticación de muyu.
 
 <p id="figura-76"><strong>Figura 76.</strong> Asistente de autenticación de Muyu</p>
 
@@ -5098,7 +5098,7 @@ El segundo recurso ilustrativo cumple una función explicativa en procesos como 
 
 **Colors**
 
-La [Figura 77](#figura-77) muestra colors.
+La <a href="#figura-77">Figura 77</a> muestra colors.
 
 <p id="figura-77"><strong>Figura 77.</strong> Colors</p>
 
@@ -5110,7 +5110,7 @@ La [Figura 77](#figura-77) muestra colors.
 
 La paleta se organiza en tres grupos: marca (verdes), estados y neutros. Cada color se define como token con nombre por función, por ejemplo `color/primary` o `color/warning`, de modo que un cambio de verde de marca se propaga a todas las pantallas.
  
-La [Tabla 69](#tabla-69) organiza la información correspondiente a colors.
+La <a href="#tabla-69">Tabla 69</a> organiza la información correspondiente a colors.
 
 <p id="tabla-69"><strong>Tabla 69.</strong> Colors</p>
 
@@ -5129,7 +5129,7 @@ Sustento: los nombres semánticos separan el propósito de la apariencia. El est
 
 **Iconographies**
 
-La [Figura 78](#figura-78) muestra iconographies.
+La <a href="#figura-78">Figura 78</a> muestra iconographies.
 
 <p id="figura-78"><strong>Figura 78.</strong> Iconographies</p>
 
@@ -5141,7 +5141,7 @@ La [Figura 78](#figura-78) muestra iconographies.
 
 **Typography**
 
-La [Figura 79](#figura-79) muestra typography.
+La <a href="#figura-79">Figura 79</a> muestra typography.
 
 <p id="figura-79"><strong>Figura 79.</strong> Typography</p>
 
@@ -5153,7 +5153,7 @@ La [Figura 79](#figura-79) muestra typography.
 
 Urbanist es la familia de trabajo. Es geométrica, abierta y legible en tamaños pequeños a la intemperie. Fredoka SemiBold se reserva para el logotipo y las pantallas de autenticación, donde la mascota marca el tono. La escala tipográfica se limita a los tamaños 12, 16, 20, 24 y 32 px.
  
-La [Tabla 70](#tabla-70) organiza la información correspondiente a typography.
+La <a href="#tabla-70">Tabla 70</a> organiza la información correspondiente a typography.
 
 <p id="tabla-70"><strong>Tabla 70.</strong> Typography</p>
 
@@ -5170,7 +5170,7 @@ Sustento: una jerarquía corta facilita la exploración y la comprensión, y los
 
 **Spacing and shape**
 
-La [Figura 80](#figura-80) muestra spacing and shape.
+La <a href="#figura-80">Figura 80</a> muestra spacing and shape.
 
 <p id="figura-80"><strong>Figura 80.</strong> Spacing and shape</p>
 
@@ -5186,7 +5186,7 @@ Sustento: los principios de proximidad y región común de Gestalt agrupan la in
 
 **Core components**
 
-La [Figura 81](#figura-81) muestra core components.
+La <a href="#figura-81">Figura 81</a> muestra core components.
 
 <p id="figura-81"><strong>Figura 81.</strong> Core components</p>
 
@@ -5200,7 +5200,7 @@ Los componentes base son los badges de estado, los botones (primario, secundario
 
 **Tone of Communication**
 
-La [Figura 82](#figura-82) muestra tone of communication.
+La <a href="#figura-82">Figura 82</a> muestra tone of communication.
 
 <p id="figura-82"><strong>Figura 82.</strong> Tone of Communication</p>
 
@@ -5214,7 +5214,7 @@ Muyu se ubica así en las cuatro dimensiones: serio con una envoltura amistosa, 
 
 **Accessibility: contrast**
 
-La [Figura 83](#figura-83) muestra accessibility: contrast.
+La <a href="#figura-83">Figura 83</a> muestra accessibility: contrast.
 
 <p id="figura-83"><strong>Figura 83.</strong> Accessibility: contrast</p>
 
@@ -5226,7 +5226,7 @@ La [Figura 83](#figura-83) muestra accessibility: contrast.
 
 El contraste se verifica contra WCAG AA: 4,5:1 para texto normal y 3:1 para texto grande. En los primeros borradores cinco combinaciones no cumplían y se corrigieron conservando el aspecto original:
  
-La [Tabla 71](#tabla-71) organiza la información correspondiente a accessibility: contrast.
+La <a href="#tabla-71">Tabla 71</a> organiza la información correspondiente a accessibility: contrast.
 
 <p id="tabla-71"><strong>Tabla 71.</strong> Accessibility: contrast</p>
 
@@ -5250,7 +5250,7 @@ Muyu emplea una cuadrícula responsive para mantener la alineación y la jerarqu
 
 La versión desktop utiliza una estructura de columnas que organiza el contenido principal, la navegación y las secciones informativas. Los textos e imágenes se alinean con estas columnas para mantener una lectura clara y una separación uniforme entre bloques.
 
-La [Figura 84](#figura-84) muestra layout grid de la landing page de muyu.
+La <a href="#figura-84">Figura 84</a> muestra layout grid de la landing page de muyu.
 
 <p id="figura-84"><strong>Figura 84.</strong> Layout grid de la Landing Page de Muyu</p>
 
@@ -5264,7 +5264,7 @@ La [Figura 84](#figura-84) muestra layout grid de la landing page de muyu.
 
 La aplicación móvil utiliza una grilla adaptada al ancho del dispositivo. Los componentes principales respetan los márgenes laterales y las columnas definidas, mientras que elementos como tarjetas, formularios y botones se expanden dentro del área disponible.
 
-La [Figura 85](#figura-85) muestra layout grid de la aplicación móvil de muyu.
+La <a href="#figura-85">Figura 85</a> muestra layout grid de la aplicación móvil de muyu.
 
 <p id="figura-85"><strong>Figura 85.</strong> Layout grid de la aplicación móvil de Muyu</p>
 
@@ -5284,7 +5284,7 @@ Las decisiones responden a los hallazgos obtenidos durante las entrevistas. El A
 
 **Sistemas de organización visual**
 
-La [Tabla 72](#tabla-72) organiza la información correspondiente a sistemas de organización visual.
+La <a href="#tabla-72">Tabla 72</a> organiza la información correspondiente a sistemas de organización visual.
 
 <p id="tabla-72"><strong>Tabla 72.</strong> Sistemas de organización visual</p>
 
@@ -5296,7 +5296,7 @@ La [Tabla 72](#tabla-72) organiza la información correspondiente a sistemas de 
 
 **Esquemas de categorización del contenido**
 
-La [Tabla 73](#tabla-73) organiza la información correspondiente a esquemas de categorización del contenido.
+La <a href="#tabla-73">Tabla 73</a> organiza la información correspondiente a esquemas de categorización del contenido.
 
 <p id="tabla-73"><strong>Tabla 73.</strong> Esquemas de categorización del contenido</p>
 
@@ -5317,7 +5317,7 @@ Las etiquetas buscan anticipar claramente el contenido o la acción asociada. Po
 
 **Navegación inferior**
 
-La [Tabla 74](#tabla-74) organiza la información correspondiente a navegación inferior.
+La <a href="#tabla-74">Tabla 74</a> organiza la información correspondiente a navegación inferior.
 
 <p id="tabla-74"><strong>Tabla 74.</strong> Navegación inferior</p>
 
@@ -5327,7 +5327,7 @@ La [Tabla 74](#tabla-74) organiza la información correspondiente a navegación 
 | Comerciante | Catalog, My plots, Alerts, Payments, Profile | Catálogo, Mis parcelas, Alertas, Pagos, Perfil |
 
 **Farmer**
-La [Figura 86](#figura-86) muestra navbar farmers.
+La <a href="#figura-86">Figura 86</a> muestra navbar farmers.
 
 <p id="figura-86"><strong>Figura 86.</strong> Navbar farmers</p>
 
@@ -5339,7 +5339,7 @@ La [Figura 86](#figura-86) muestra navbar farmers.
 
 **Merchant**
 
-La [Figura 87](#figura-87) muestra navbar merchants.
+La <a href="#figura-87">Figura 87</a> muestra navbar merchants.
 
 <p id="figura-87"><strong>Figura 87.</strong> Navbar merchants</p>
 
@@ -5353,7 +5353,7 @@ Las diferencias entre ambas barras de navegación responden a los objetivos de c
 
 **Acciones principales**
 
-La [Tabla 75](#tabla-75) organiza la información correspondiente a acciones principales.
+La <a href="#tabla-75">Tabla 75</a> organiza la información correspondiente a acciones principales.
 
 <p id="tabla-75"><strong>Tabla 75.</strong> Acciones principales</p>
 
@@ -5373,7 +5373,7 @@ El uso de etiquetas como Approve and release payment comunica directamente la co
 
 **Estados**
 
-La [Tabla 76](#tabla-76) organiza la información correspondiente a estados.
+La <a href="#tabla-76">Tabla 76</a> organiza la información correspondiente a estados.
 
 <p id="tabla-76"><strong>Tabla 76.</strong> Estados</p>
 
@@ -5393,7 +5393,7 @@ Los nombres extensos utilizados en la documentación se reducen en los badges pa
 
 Debido a que Muyu corresponde a una aplicación móvil, se consideran elementos de App Store Optimization (ASO) para describir y facilitar la identificación de la aplicación en una tienda de aplicaciones. Los elementos SEO correspondientes al sitio web público se documentan dentro de la Landing Page.
 
-La [Tabla 77](#tabla-77) organiza la información correspondiente a seo tags and meta tags.
+La <a href="#tabla-77">Tabla 77</a> organiza la información correspondiente a seo tags and meta tags.
 
 <p id="tabla-77"><strong>Tabla 77.</strong> SEO Tags and Meta Tags</p>
 
@@ -5416,7 +5416,7 @@ Muyu conecta a agricultores y comerciantes mediante planes de producción agríc
 
 Los sistemas de búsqueda de Muyu se adaptan al contexto de cada sección y evitan presentar una cantidad excesiva de filtros en pantallas móviles.
 
-La [Tabla 78](#tabla-78) organiza la información correspondiente a searching systems.
+La <a href="#tabla-78">Tabla 78</a> organiza la información correspondiente a searching systems.
 
 <p id="tabla-78"><strong>Tabla 78.</strong> Searching Systems</p>
 
@@ -5434,7 +5434,7 @@ Cuando una búsqueda no obtiene resultados, el sistema muestra un estado vacío 
 
 Muyu combina distintos sistemas de navegación para mantener disponibles las secciones principales y, al mismo tiempo, permitir acciones relacionadas con el contexto actual.
 
-La [Tabla 79](#tabla-79) organiza la información correspondiente a navigation systems.
+La <a href="#tabla-79">Tabla 79</a> organiza la información correspondiente a navigation systems.
 
 <p id="tabla-79"><strong>Tabla 79.</strong> Navigation Systems</p>
 
@@ -5449,7 +5449,7 @@ La [Tabla 79](#tabla-79) organiza la información correspondiente a navigation s
 **Rutas principales**
 
 - **Agricultor, registrar evidencia:**  
-La [Figura 88](#figura-88) muestra registrar evidencia.
+La <a href="#figura-88">Figura 88</a> muestra registrar evidencia.
 
 <p id="figura-88"><strong>Figura 88.</strong> Registrar evidencia</p>
 
@@ -5460,7 +5460,7 @@ La [Figura 88](#figura-88) muestra registrar evidencia.
   </p>
 
 - **Agricultor, publicar una parcela:**  
-La [Figura 89](#figura-89) muestra publicar parcela.
+La <a href="#figura-89">Figura 89</a> muestra publicar parcela.
 
 <p id="figura-89"><strong>Figura 89.</strong> Publicar parcela</p>
 
@@ -5471,7 +5471,7 @@ La [Figura 89](#figura-89) muestra publicar parcela.
   </p>
 
 - **Comerciante, financiar una parcela:**  
-La [Figura 90](#figura-90) muestra financiar parcela.
+La <a href="#figura-90">Figura 90</a> muestra financiar parcela.
 
 <p id="figura-90"><strong>Figura 90.</strong> Financiar parcela</p>
 
@@ -5482,7 +5482,7 @@ La [Figura 90](#figura-90) muestra financiar parcela.
   </p>
 
 - **Comerciante, revisar un hito:**  
-La [Figura 91](#figura-91) muestra revisar-hito.
+La <a href="#figura-91">Figura 91</a> muestra revisar-hito.
 
 <p id="figura-91"><strong>Figura 91.</strong> Revisar-hito</p>
 
@@ -5493,7 +5493,7 @@ La [Figura 91](#figura-91) muestra revisar-hito.
   </p>
 
 - **Comerciante, solicitar una visita:**  
-La [Figura 92](#figura-92) muestra solicitar visita.
+La <a href="#figura-92">Figura 92</a> muestra solicitar visita.
 
 <p id="figura-92"><strong>Figura 92.</strong> Solicitar visita</p>
 
@@ -5512,7 +5512,7 @@ La navegación inferior se limita a cinco opciones por rol y combina iconos con 
 
 ##### Hero
   
-La [Figura 93](#figura-93) muestra hero.
+La <a href="#figura-93">Figura 93</a> muestra hero.
 
 <p id="figura-93"><strong>Figura 93.</strong> Hero</p>
 
@@ -5524,7 +5524,7 @@ La [Figura 93](#figura-93) muestra hero.
 
 ##### About Muyu
 
-La [Figura 94](#figura-94) muestra about muyu.
+La <a href="#figura-94">Figura 94</a> muestra about muyu.
 
 <p id="figura-94"><strong>Figura 94.</strong> About Muyu</p>
 
@@ -5536,7 +5536,7 @@ La [Figura 94](#figura-94) muestra about muyu.
 
 ##### Core Features
  
-La [Figura 95](#figura-95) muestra core features.
+La <a href="#figura-95">Figura 95</a> muestra core features.
 
 <p id="figura-95"><strong>Figura 95.</strong> Core Features</p>
 
@@ -5548,7 +5548,7 @@ La [Figura 95](#figura-95) muestra core features.
 
 ##### Production Plans
 
-La [Figura 96](#figura-96) muestra production plans.
+La <a href="#figura-96">Figura 96</a> muestra production plans.
 
 <p id="figura-96"><strong>Figura 96.</strong> Production Plans</p>
 
@@ -5560,7 +5560,7 @@ La [Figura 96](#figura-96) muestra production plans.
 
 ##### How It Works
 
-La [Figura 97](#figura-97) muestra how it works.
+La <a href="#figura-97">Figura 97</a> muestra how it works.
 
 <p id="figura-97"><strong>Figura 97.</strong> How It Works</p>
 
@@ -5572,7 +5572,7 @@ La [Figura 97](#figura-97) muestra how it works.
 
 ##### Payments
 
-La [Figura 98](#figura-98) muestra payments.
+La <a href="#figura-98">Figura 98</a> muestra payments.
 
 <p id="figura-98"><strong>Figura 98.</strong> Payments</p>
 
@@ -5584,7 +5584,7 @@ La [Figura 98](#figura-98) muestra payments.
 
 ##### For Farmers and Merchants
 
-La [Figura 99](#figura-99) muestra for farmers and merchants.
+La <a href="#figura-99">Figura 99</a> muestra for farmers and merchants.
 
 <p id="figura-99"><strong>Figura 99.</strong> For Farmers and Merchants</p>
 
@@ -5596,7 +5596,7 @@ La [Figura 99](#figura-99) muestra for farmers and merchants.
 
 ##### Frequently Asked Questions
 
-La [Figura 100](#figura-100) muestra frequently asked questions.
+La <a href="#figura-100">Figura 100</a> muestra frequently asked questions.
 
 <p id="figura-100"><strong>Figura 100.</strong> Frequently Asked Questions</p>
 
@@ -5608,7 +5608,7 @@ La [Figura 100](#figura-100) muestra frequently asked questions.
 
 ##### Testimonials
 
-La [Figura 101](#figura-101) muestra testimonials.
+La <a href="#figura-101">Figura 101</a> muestra testimonials.
 
 <p id="figura-101"><strong>Figura 101.</strong> Testimonials</p>
 
@@ -5620,7 +5620,7 @@ La [Figura 101](#figura-101) muestra testimonials.
 
 ##### Call to Action
 
-La [Figura 102](#figura-102) muestra call to action.
+La <a href="#figura-102">Figura 102</a> muestra call to action.
 
 <p id="figura-102"><strong>Figura 102.</strong> Call to Action</p>
 
@@ -5632,7 +5632,7 @@ La [Figura 102](#figura-102) muestra call to action.
 
 ##### Contact
 
-La [Figura 103](#figura-103) muestra contact.
+La <a href="#figura-103">Figura 103</a> muestra contact.
 
 <p id="figura-103"><strong>Figura 103.</strong> Contact</p>
 
@@ -5644,7 +5644,7 @@ La [Figura 103](#figura-103) muestra contact.
 
 ##### Footer
 
-La [Figura 104](#figura-104) muestra footer.
+La <a href="#figura-104">Figura 104</a> muestra footer.
 
 <p id="figura-104"><strong>Figura 104.</strong> Footer</p>
 
@@ -5656,7 +5656,7 @@ La [Figura 104](#figura-104) muestra footer.
 
 - Mobile Web Browser
 
-La [Figura 105](#figura-105) muestra footer.
+La <a href="#figura-105">Figura 105</a> muestra footer.
 
 <p id="figura-105"><strong>Figura 105.</strong> Footer</p>
 
@@ -5665,7 +5665,7 @@ La [Figura 105](#figura-105) muestra footer.
        width="100"/>
   </p>
 
-La [Figura 106](#figura-106) muestra footer.
+La <a href="#figura-106">Figura 106</a> muestra footer.
 
 <p id="figura-106"><strong>Figura 106.</strong> Footer</p>
 
@@ -5674,7 +5674,7 @@ La [Figura 106](#figura-106) muestra footer.
        width="100"/>
   </p>
 
-La [Figura 107](#figura-107) muestra footer.
+La <a href="#figura-107">Figura 107</a> muestra footer.
 
 <p id="figura-107"><strong>Figura 107.</strong> Footer</p>
 
@@ -5683,7 +5683,7 @@ La [Figura 107](#figura-107) muestra footer.
        width="100"/>
   </p>
 
-La [Figura 108](#figura-108) muestra footer.
+La <a href="#figura-108">Figura 108</a> muestra footer.
 
 <p id="figura-108"><strong>Figura 108.</strong> Footer</p>
 
@@ -5692,7 +5692,7 @@ La [Figura 108](#figura-108) muestra footer.
        width="100"/>
   </p>
 
-La [Figura 109](#figura-109) muestra footer.
+La <a href="#figura-109">Figura 109</a> muestra footer.
 
 <p id="figura-109"><strong>Figura 109.</strong> Footer</p>
 
@@ -5701,7 +5701,7 @@ La [Figura 109](#figura-109) muestra footer.
        width="100"/>
   </p>
 
-La [Figura 110](#figura-110) muestra footer.
+La <a href="#figura-110">Figura 110</a> muestra footer.
 
 <p id="figura-110"><strong>Figura 110.</strong> Footer</p>
 
@@ -5710,7 +5710,7 @@ La [Figura 110](#figura-110) muestra footer.
        width="100"/>
   </p>
 
-La [Figura 111](#figura-111) muestra footer.
+La <a href="#figura-111">Figura 111</a> muestra footer.
 
 <p id="figura-111"><strong>Figura 111.</strong> Footer</p>
 
@@ -5719,7 +5719,7 @@ La [Figura 111](#figura-111) muestra footer.
        width="100"/>
   </p>
 
-La [Figura 112](#figura-112) muestra footer.
+La <a href="#figura-112">Figura 112</a> muestra footer.
 
 <p id="figura-112"><strong>Figura 112.</strong> Footer</p>
 
@@ -5728,7 +5728,7 @@ La [Figura 112](#figura-112) muestra footer.
        width="100"/>
   </p>
 
-La [Figura 113](#figura-113) muestra footer.
+La <a href="#figura-113">Figura 113</a> muestra footer.
 
 <p id="figura-113"><strong>Figura 113.</strong> Footer</p>
 
@@ -5737,7 +5737,7 @@ La [Figura 113](#figura-113) muestra footer.
        width="100"/>
   </p>
 
-La [Figura 114](#figura-114) muestra footer.
+La <a href="#figura-114">Figura 114</a> muestra footer.
 
 <p id="figura-114"><strong>Figura 114.</strong> Footer</p>
 
@@ -5746,7 +5746,7 @@ La [Figura 114](#figura-114) muestra footer.
        width="100"/>
   </p>
 
-La [Figura 115](#figura-115) muestra footer.
+La <a href="#figura-115">Figura 115</a> muestra footer.
 
 <p id="figura-115"><strong>Figura 115.</strong> Footer</p>
 
@@ -5769,7 +5769,7 @@ La navegación mantiene una estructura de desplazamiento vertical entre seccione
 
 La versión desktop distribuye el contenido mediante una cuadrícula de 12 columnas. Esta estructura permite mantener alineados títulos, textos, imágenes, tarjetas y llamadas a la acción a lo largo de la página.
 
-La [Figura 116](#figura-116) muestra mock-up completo de la landing page de muyu en versión desktop.
+La <a href="#figura-116">Figura 116</a> muestra mock-up completo de la landing page de muyu en versión desktop.
 
 <p id="figura-116"><strong>Figura 116.</strong> Mock-up completo de la Landing Page de Muyu en versión desktop</p>
 
@@ -5787,7 +5787,7 @@ El mensaje introduce tres elementos del producto: acuerdos de producción organi
 
 Los términos Escrow, GPS Evidence, Offline Mode, Milestones, Climate Alerts y Field Progress funcionan como una síntesis visual de las capacidades principales.
 
-La [Figura 117](#figura-117) muestra mock-up desktop del hero de muyu.
+La <a href="#figura-117">Figura 117</a> muestra mock-up desktop del hero de muyu.
 
 <p id="figura-117"><strong>Figura 117.</strong> Mock-up desktop del Hero de Muyu</p>
 
@@ -5803,7 +5803,7 @@ Esta sección introduce el modelo de funcionamiento de Muyu antes de presentar s
 
 Las imágenes muestran el contexto de uso del producto y refuerzan su relación con actividades realizadas directamente en campo.
 
-La [Figura 118](#figura-118) muestra mock-up desktop de la introducción al funcionamiento de muyu.
+La <a href="#figura-118">Figura 118</a> muestra mock-up desktop de la introducción al funcionamiento de muyu.
 
 <p id="figura-118"><strong>Figura 118.</strong> Mock-up desktop de la introducción al funcionamiento de Muyu</p>
 
@@ -5819,7 +5819,7 @@ La sección Core Features presenta las capacidades principales de la plataforma 
 
 Las funciones consideradas son Escrow por hitos, evidencia con GPS y fecha, funcionamiento sin conexión, alertas climáticas y seguimiento de hitos. Al desplegar una función se muestra una descripción y un recurso visual asociado al contexto de uso.
 
-La [Figura 119](#figura-119) muestra mock-up desktop de las funciones principales de muyu.
+La <a href="#figura-119">Figura 119</a> muestra mock-up desktop de las funciones principales de muyu.
 
 <p id="figura-119"><strong>Figura 119.</strong> Mock-up desktop de las funciones principales de Muyu</p>
 
@@ -5835,7 +5835,7 @@ La franja de atributos resume cuatro conceptos centrales del producto: protecci�
 
 Este bloque funciona como transición entre las capacidades generales y los planes de producción.
 
-La [Figura 120](#figura-120) muestra principios principales del funcionamiento de muyu.
+La <a href="#figura-120">Figura 120</a> muestra principios principales del funcionamiento de muyu.
 
 <p id="figura-120"><strong>Figura 120.</strong> Principios principales del funcionamiento de Muyu</p>
 
@@ -5851,7 +5851,7 @@ La sección Production Plans muestra ejemplos de ciclos productivos disponibles 
 
 Los ejemplos representados corresponden a papa Huayro, maíz amarillo y quinua. La información permite comunicar que los planes se adaptan a diferentes cultivos y que cada uno puede contener una estructura distinta de actividades y evidencias.
 
-La [Figura 121](#figura-121) muestra mock-up desktop de los planes de producción de muyu.
+La <a href="#figura-121">Figura 121</a> muestra mock-up desktop de los planes de producción de muyu.
 
 <p id="figura-121"><strong>Figura 121.</strong> Mock-up desktop de los planes de producción de Muyu</p>
 
@@ -5875,7 +5875,7 @@ El proceso se presenta mediante cinco etapas:
 
 La disposición numerada facilita comprender la relación entre ambos segmentos y el flujo general del producto antes de ingresar a la aplicación.
 
-La [Figura 122](#figura-122) muestra mock-up desktop del proceso general de muyu.
+La <a href="#figura-122">Figura 122</a> muestra mock-up desktop del proceso general de muyu.
 
 <p id="figura-122"><strong>Figura 122.</strong> Mock-up desktop del proceso general de Muyu</p>
 
@@ -5891,7 +5891,7 @@ La sección Payments explica la relación entre el avance de la producción y la
 
 Esta representación busca aclarar que el financiamiento no se entrega en una única operación, sino que se encuentra asociado al cumplimiento y revisión de los hitos definidos en el plan de producción.
 
-La [Figura 123](#figura-123) muestra mock-up desktop del funcionamiento de los pagos por hitos en muyu.
+La <a href="#figura-123">Figura 123</a> muestra mock-up desktop del funcionamiento de los pagos por hitos en muyu.
 
 <p id="figura-123"><strong>Figura 123.</strong> Mock-up desktop del funcionamiento de los pagos por hitos en Muyu</p>
 
@@ -5911,7 +5911,7 @@ Para el Comerciante / Comprador se muestran la exploración de parcelas y planes
 
 La presentación en dos columnas permite comparar las responsabilidades y beneficios de ambos perfiles sin separarlos del mismo proceso productivo.
 
-La [Figura 124](#figura-124) muestra mock-up desktop de las capacidades de muyu para agricultores y comerciantes.
+La <a href="#figura-124">Figura 124</a> muestra mock-up desktop de las capacidades de muyu para agricultores y comerciantes.
 
 <p id="figura-124"><strong>Figura 124.</strong> Mock-up desktop de las capacidades de Muyu para agricultores y comerciantes</p>
 
@@ -5927,7 +5927,7 @@ La sección FAQ concentra preguntas relacionadas con el funcionamiento de Muyu, 
 
 Las preguntas utilizan un componente de acordeón para mostrar una respuesta a la vez, reduciendo la cantidad de información visible y facilitando la exploración del contenido.
 
-La [Figura 125](#figura-125) muestra mock-up desktop de la sección de preguntas frecuentes de muyu.
+La <a href="#figura-125">Figura 125</a> muestra mock-up desktop de la sección de preguntas frecuentes de muyu.
 
 <p id="figura-125"><strong>Figura 125.</strong> Mock-up desktop de la sección de preguntas frecuentes de Muyu</p>
 
@@ -5939,7 +5939,7 @@ La [Figura 125](#figura-125) muestra mock-up desktop de la sección de preguntas
 
 **FAQ**
 
-La [Figura 126](#figura-126) muestra mock-up desktop: sección de preguntas frecuentes.
+La <a href="#figura-126">Figura 126</a> muestra mock-up desktop: sección de preguntas frecuentes.
 
 <p id="figura-126"><strong>Figura 126.</strong> Mock-up desktop: sección de preguntas frecuentes</p>
 
@@ -5955,7 +5955,7 @@ La sección Testimonials plantea el espacio visual destinado a incorporar experi
 
 En esta etapa, el contenido presentado funciona como referencia visual del componente y no representa testimonios validados del producto.
 
-La [Figura 127](#figura-127) muestra mock-up desktop del componente destinado a testimonios.
+La <a href="#figura-127">Figura 127</a> muestra mock-up desktop del componente destinado a testimonios.
 
 <p id="figura-127"><strong>Figura 127.</strong> Mock-up desktop del componente destinado a testimonios</p>
 
@@ -5971,7 +5971,7 @@ La llamada a la acción final busca dirigir al visitante hacia la aplicación m�
 
 El bloque utiliza una imagen agrícola de fondo y un mensaje breve que conecta la aplicación con el trabajo realizado en campo.
 
-La [Figura 128](#figura-128) muestra mock-up desktop de la llamada a la acción de muyu.
+La <a href="#figura-128">Figura 128</a> muestra mock-up desktop de la llamada a la acción de muyu.
 
 <p id="figura-128"><strong>Figura 128.</strong> Mock-up desktop de la llamada a la acción de Muyu</p>
 
@@ -5987,7 +5987,7 @@ La sección Contact ofrece un canal directo de comunicación con el equipo de Al
 
 El bloque complementa el formulario con una descripción breve y los datos de contacto del equipo.
 
-La [Figura 129](#figura-129) muestra mock-up desktop del formulario de contacto de muyu.
+La <a href="#figura-129">Figura 129</a> muestra mock-up desktop del formulario de contacto de muyu.
 
 <p id="figura-129"><strong>Figura 129.</strong> Mock-up desktop del formulario de contacto de Muyu</p>
 
@@ -6003,7 +6003,7 @@ El Footer cierra la experiencia mediante una síntesis de la propuesta de Muyu y
 
 También reúne los accesos legales a Terms and Conditions y Privacy Policy, junto con el selector de idioma EN / ES. La identidad de AllpaTech se mantiene como organización responsable del desarrollo de Muyu.
 
-La [Figura 130](#figura-130) muestra mock-up desktop del footer de muyu.
+La <a href="#figura-130">Figura 130</a> muestra mock-up desktop del footer de muyu.
 
 <p id="figura-130"><strong>Figura 130.</strong> Mock-up desktop del Footer de Muyu</p>
 
@@ -6017,7 +6017,7 @@ La [Figura 130](#figura-130) muestra mock-up desktop del footer de muyu.
 
 ##### Hero
   
-La [Figura 131](#figura-131) muestra hero.
+La <a href="#figura-131">Figura 131</a> muestra hero.
 
 <p id="figura-131"><strong>Figura 131.</strong> Hero</p>
 
@@ -6029,7 +6029,7 @@ La [Figura 131](#figura-131) muestra hero.
 
 ##### About Muyu
 
-La [Figura 132](#figura-132) muestra about muyu.
+La <a href="#figura-132">Figura 132</a> muestra about muyu.
 
 <p id="figura-132"><strong>Figura 132.</strong> About Muyu</p>
 
@@ -6041,7 +6041,7 @@ La [Figura 132](#figura-132) muestra about muyu.
 
 ##### Core Features
  
-La [Figura 133](#figura-133) muestra core features.
+La <a href="#figura-133">Figura 133</a> muestra core features.
 
 <p id="figura-133"><strong>Figura 133.</strong> Core Features</p>
 
@@ -6053,7 +6053,7 @@ La [Figura 133](#figura-133) muestra core features.
 
 ##### Production Plans
 
-La [Figura 134](#figura-134) muestra production plans.
+La <a href="#figura-134">Figura 134</a> muestra production plans.
 
 <p id="figura-134"><strong>Figura 134.</strong> Production Plans</p>
 
@@ -6065,7 +6065,7 @@ La [Figura 134](#figura-134) muestra production plans.
 
 ##### How It Works
 
-La [Figura 135](#figura-135) muestra how it works.
+La <a href="#figura-135">Figura 135</a> muestra how it works.
 
 <p id="figura-135"><strong>Figura 135.</strong> How It Works</p>
 
@@ -6077,7 +6077,7 @@ La [Figura 135](#figura-135) muestra how it works.
 
 ##### Payments
 
-La [Figura 136](#figura-136) muestra payments.
+La <a href="#figura-136">Figura 136</a> muestra payments.
 
 <p id="figura-136"><strong>Figura 136.</strong> Payments</p>
 
@@ -6089,7 +6089,7 @@ La [Figura 136](#figura-136) muestra payments.
 
 ##### For Farmers and Merchants
 
-La [Figura 137](#figura-137) muestra for farmers and merchants.
+La <a href="#figura-137">Figura 137</a> muestra for farmers and merchants.
 
 <p id="figura-137"><strong>Figura 137.</strong> For Farmers and Merchants</p>
 
@@ -6101,7 +6101,7 @@ La [Figura 137](#figura-137) muestra for farmers and merchants.
 
 ##### Frequently Asked Questions
 
-La [Figura 138](#figura-138) muestra frequently asked questions.
+La <a href="#figura-138">Figura 138</a> muestra frequently asked questions.
 
 <p id="figura-138"><strong>Figura 138.</strong> Frequently Asked Questions</p>
 
@@ -6113,7 +6113,7 @@ La [Figura 138](#figura-138) muestra frequently asked questions.
 
 ##### Testimonials
 
-La [Figura 139](#figura-139) muestra testimonials.
+La <a href="#figura-139">Figura 139</a> muestra testimonials.
 
 <p id="figura-139"><strong>Figura 139.</strong> Testimonials</p>
 
@@ -6125,7 +6125,7 @@ La [Figura 139](#figura-139) muestra testimonials.
 
 ##### Call to Action
 
-La [Figura 140](#figura-140) muestra call to action.
+La <a href="#figura-140">Figura 140</a> muestra call to action.
 
 <p id="figura-140"><strong>Figura 140.</strong> Call to Action</p>
 
@@ -6137,7 +6137,7 @@ La [Figura 140](#figura-140) muestra call to action.
 
 ##### Contact
 
-La [Figura 141](#figura-141) muestra contact.
+La <a href="#figura-141">Figura 141</a> muestra contact.
 
 <p id="figura-141"><strong>Figura 141.</strong> Contact</p>
 
@@ -6149,7 +6149,7 @@ La [Figura 141](#figura-141) muestra contact.
 
 ##### Footer
 
-La [Figura 142](#figura-142) muestra footer.
+La <a href="#figura-142">Figura 142</a> muestra footer.
 
 <p id="figura-142"><strong>Figura 142.</strong> Footer</p>
 
@@ -6172,7 +6172,7 @@ En esta sección se presentan los wireframes diseñados para la aplicación móv
 
 **Pantalla Principal (Home)**
 Vista central (Dashboard) donde el agricultor puede ver un resumen rápido de sus actividades, tareas pendientes y accesos directos a sus cultivos.
-La [Figura 143](#figura-143) muestra wireframe agricultor home.
+La <a href="#figura-143">Figura 143</a> muestra wireframe agricultor home.
 
 <p id="figura-143"><strong>Figura 143.</strong> Wireframe Agricultor Home</p>
 
@@ -6182,7 +6182,7 @@ La [Figura 143](#figura-143) muestra wireframe agricultor home.
 
 **Gestión de Parcelas (Plot)**
 Interfaz para visualizar, registrar y administrar los detalles específicos de las parcelas agrícolas.
-La [Figura 144](#figura-144) muestra wireframe agricultor plot.
+La <a href="#figura-144">Figura 144</a> muestra wireframe agricultor plot.
 
 <p id="figura-144"><strong>Figura 144.</strong> Wireframe Agricultor Plot</p>
 
@@ -6192,7 +6192,7 @@ La [Figura 144](#figura-144) muestra wireframe agricultor plot.
 
 **Sincronización Offline (Sync)**
 Pantalla fundamental para zonas rurales con baja conectividad, permitiendo al agricultor sincronizar sus datos de campo cuando recupere la conexión a internet.
-La [Figura 145](#figura-145) muestra wireframe agricultor sync.
+La <a href="#figura-145">Figura 145</a> muestra wireframe agricultor sync.
 
 <p id="figura-145"><strong>Figura 145.</strong> Wireframe Agricultor Sync</p>
 
@@ -6202,7 +6202,7 @@ La [Figura 145](#figura-145) muestra wireframe agricultor sync.
 
 **Gestión de Pagos (Payment)**
 Vista de la billetera o sección financiera para solicitar, recibir y gestionar los desembolsos por parte de los comerciantes.
-La [Figura 146](#figura-146) muestra wireframe agricultor payment.
+La <a href="#figura-146">Figura 146</a> muestra wireframe agricultor payment.
 
 <p id="figura-146"><strong>Figura 146.</strong> Wireframe Agricultor Payment</p>
 
@@ -6212,7 +6212,7 @@ La [Figura 146](#figura-146) muestra wireframe agricultor payment.
 
 **Perfil de Usuario (Profile)**
 Configuración de la cuenta del agricultor, datos personales y preferencias de la aplicación.
-La [Figura 147](#figura-147) muestra wireframe agricultor profile.
+La <a href="#figura-147">Figura 147</a> muestra wireframe agricultor profile.
 
 <p id="figura-147"><strong>Figura 147.</strong> Wireframe Agricultor Profile</p>
 
@@ -6222,7 +6222,7 @@ La [Figura 147](#figura-147) muestra wireframe agricultor profile.
 
 **Estado y Seguimiento (Estado)**
 Pantalla dedicada al seguimiento del estado de los cultivos, avance de los hitos y condiciones actuales.
-La [Figura 148](#figura-148) muestra wireframe agricultor estado.
+La <a href="#figura-148">Figura 148</a> muestra wireframe agricultor estado.
 
 <p id="figura-148"><strong>Figura 148.</strong> Wireframe Agricultor Estado</p>
 
@@ -6236,7 +6236,7 @@ La [Figura 148](#figura-148) muestra wireframe agricultor estado.
 
 **Exploración de Catálogo (Catálogo)**
 Interfaz que permite al comerciante buscar, filtrar y explorar las diferentes parcelas y cultivos disponibles para financiamiento o compra.
-La [Figura 149](#figura-149) muestra wireframe comerciante catalogo.
+La <a href="#figura-149">Figura 149</a> muestra wireframe comerciante catalogo.
 
 <p id="figura-149"><strong>Figura 149.</strong> Wireframe Comerciante Catalogo</p>
 
@@ -6246,7 +6246,7 @@ La [Figura 149](#figura-149) muestra wireframe comerciante catalogo.
 
 **Detalle de Parcela (Plot)**
 Vista detallada de una parcela seleccionada desde el catálogo, mostrando información técnica y métricas para la toma de decisiones.
-La [Figura 150](#figura-150) muestra wireframe comerciante plot.
+La <a href="#figura-150">Figura 150</a> muestra wireframe comerciante plot.
 
 <p id="figura-150"><strong>Figura 150.</strong> Wireframe Comerciante Plot</p>
 
@@ -6256,7 +6256,7 @@ La [Figura 150](#figura-150) muestra wireframe comerciante plot.
 
 **Pagos y Financiamiento (Payment)**
 Pasarela y gestión de transacciones para que el comerciante pueda realizar los pagos de las cuotas o desembolsos de los contratos de escrow.
-La [Figura 151](#figura-151) muestra wireframe comerciante payment.
+La <a href="#figura-151">Figura 151</a> muestra wireframe comerciante payment.
 
 <p id="figura-151"><strong>Figura 151.</strong> Wireframe Comerciante Payment</p>
 
@@ -6266,7 +6266,7 @@ La [Figura 151](#figura-151) muestra wireframe comerciante payment.
 
 **Notificaciones (Notifications)**
 Centro de alertas sobre actualizaciones de hitos, cambios climáticos severos o confirmaciones de transacciones.
-La [Figura 152](#figura-152) muestra wireframe comerciante notifications.
+La <a href="#figura-152">Figura 152</a> muestra wireframe comerciante notifications.
 
 <p id="figura-152"><strong>Figura 152.</strong> Wireframe Comerciante Notifications</p>
 
@@ -6276,7 +6276,7 @@ La [Figura 152](#figura-152) muestra wireframe comerciante notifications.
 
 **Perfil de Usuario (Profile)**
 Gestión del perfil del comerciante, historial de inversiones, reputación y ajustes de la cuenta.
-La [Figura 153](#figura-153) muestra wireframe comerciante profile.
+La <a href="#figura-153">Figura 153</a> muestra wireframe comerciante profile.
 
 <p id="figura-153"><strong>Figura 153.</strong> Wireframe Comerciante Profile</p>
 
@@ -6286,7 +6286,7 @@ La [Figura 153](#figura-153) muestra wireframe comerciante profile.
 
 **Estado de Inversión (Estado)**
 Pantalla para el monitoreo de los contratos activos, permitiendo ver el progreso de las parcelas financiadas y la validación de sus hitos.
-La [Figura 154](#figura-154) muestra wireframe comerciante estado.
+La <a href="#figura-154">Figura 154</a> muestra wireframe comerciante estado.
 
 <p id="figura-154"><strong>Figura 154.</strong> Wireframe Comerciante Estado</p>
 
@@ -6908,7 +6908,7 @@ También puede:
 - Consultar alertas climáticas, el nivel de riesgo, recomendaciones preventivas y el pronóstico.
 El flujo termina dejando registrada la decisión correspondiente y notificando a la otra parte. Las visitas solo coordinan el encuentro: no reservan la parcela ni generan movimientos de dinero.
 
-La [Figura 155](#figura-155) muestra agricultor / gestión de parcelas, visitas, prórrogas y alertas.
+La <a href="#figura-155">Figura 155</a> muestra agricultor / gestión de parcelas, visitas, prórrogas y alertas.
 
 <p id="figura-155"><strong>Figura 155.</strong> AGRICULTOR / Gestión de parcelas, visitas, prórrogas y alertas</p>
 
@@ -6917,7 +6917,7 @@ La [Figura 155](#figura-155) muestra agricultor / gestión de parcelas, visitas,
        width="600"/>
 </p>
 
-La [Figura 156](#figura-156) muestra agricultor / gestión de parcelas, visitas, prórrogas y alertas.
+La <a href="#figura-156">Figura 156</a> muestra agricultor / gestión de parcelas, visitas, prórrogas y alertas.
 
 <p id="figura-156"><strong>Figura 156.</strong> AGRICULTOR / Gestión de parcelas, visitas, prórrogas y alertas</p>
 
@@ -6926,7 +6926,7 @@ La [Figura 156](#figura-156) muestra agricultor / gestión de parcelas, visitas,
        width="600"/>
 </p>
 
-La [Figura 157](#figura-157) muestra agricultor / gestión de parcelas, visitas, prórrogas y alertas.
+La <a href="#figura-157">Figura 157</a> muestra agricultor / gestión de parcelas, visitas, prórrogas y alertas.
 
 <p id="figura-157"><strong>Figura 157.</strong> AGRICULTOR / Gestión de parcelas, visitas, prórrogas y alertas</p>
 
@@ -6935,7 +6935,7 @@ La [Figura 157](#figura-157) muestra agricultor / gestión de parcelas, visitas,
        width="600"/>
 </p>
 
-La [Figura 158](#figura-158) muestra agricultor / gestión de parcelas, visitas, prórrogas y alertas.
+La <a href="#figura-158">Figura 158</a> muestra agricultor / gestión de parcelas, visitas, prórrogas y alertas.
 
 <p id="figura-158"><strong>Figura 158.</strong> AGRICULTOR / Gestión de parcelas, visitas, prórrogas y alertas</p>
 
@@ -6955,7 +6955,7 @@ Antes de publicar, debe aceptar el acuerdo de financiamiento mediante Escrow. La
 Una vez financiada la parcela, el agricultor selecciona un hito, toma o carga fotografías, registra los insumos y cantidades utilizadas y valida el GPS. La evidencia puede guardarse sin conexión, corregirse si la ubicación es incorrecta y enviarse cuando haya Internet. Después del envío queda “en espera de revisión”; esto todavía no significa que el pago haya sido aprobado.
 
 
-La [Figura 159](#figura-159) muestra agricultor / publicación de parcelas y registro de evidencias.
+La <a href="#figura-159">Figura 159</a> muestra agricultor / publicación de parcelas y registro de evidencias.
 
 <p id="figura-159"><strong>Figura 159.</strong> AGRICULTOR / Publicación de parcelas y registro de evidencias</p>
 
@@ -6964,7 +6964,7 @@ La [Figura 159](#figura-159) muestra agricultor / publicación de parcelas y reg
        width="600"/>
 </p>
 
-La [Figura 160](#figura-160) muestra agricultor / publicación de parcelas y registro de evidencias.
+La <a href="#figura-160">Figura 160</a> muestra agricultor / publicación de parcelas y registro de evidencias.
 
 <p id="figura-160"><strong>Figura 160.</strong> AGRICULTOR / Publicación de parcelas y registro de evidencias</p>
 
@@ -6973,7 +6973,7 @@ La [Figura 160](#figura-160) muestra agricultor / publicación de parcelas y reg
        width="600"/>
 </p>
 
-La [Figura 161](#figura-161) muestra agricultor / publicación de parcelas y registro de evidencias.
+La <a href="#figura-161">Figura 161</a> muestra agricultor / publicación de parcelas y registro de evidencias.
 
 <p id="figura-161"><strong>Figura 161.</strong> AGRICULTOR / Publicación de parcelas y registro de evidencias</p>
 
@@ -6982,7 +6982,7 @@ La [Figura 161](#figura-161) muestra agricultor / publicación de parcelas y reg
        width="600"/>
 </p>
 
-La [Figura 162](#figura-162) muestra agricultor / publicación de parcelas y registro de evidencias.
+La <a href="#figura-162">Figura 162</a> muestra agricultor / publicación de parcelas y registro de evidencias.
 
 <p id="figura-162"><strong>Figura 162.</strong> AGRICULTOR / Publicación de parcelas y registro de evidencias</p>
 
@@ -6991,7 +6991,7 @@ La [Figura 162](#figura-162) muestra agricultor / publicación de parcelas y reg
        width="600"/>
 </p>
 
-La [Figura 163](#figura-163) muestra agricultor / publicación de parcelas y registro de evidencias.
+La <a href="#figura-163">Figura 163</a> muestra agricultor / publicación de parcelas y registro de evidencias.
 
 <p id="figura-163"><strong>Figura 163.</strong> AGRICULTOR / Publicación de parcelas y registro de evidencias</p>
 
@@ -7000,7 +7000,7 @@ La [Figura 163](#figura-163) muestra agricultor / publicación de parcelas y reg
        width="600"/>
 </p>
 
-La [Figura 164](#figura-164) muestra agricultor / publicación de parcelas y registro de evidencias.
+La <a href="#figura-164">Figura 164</a> muestra agricultor / publicación de parcelas y registro de evidencias.
 
 <p id="figura-164"><strong>Figura 164.</strong> AGRICULTOR / Publicación de parcelas y registro de evidencias</p>
 
@@ -7021,7 +7021,7 @@ El flujo contempla:
 - Reintentar únicamente los elementos que presentaron error.
 Al finalizar, la pantalla informa cuántas evidencias se enviaron y cuántas continúan pendientes. La sincronización no equivale a la aprobación del hito.
 
-La [Figura 165](#figura-165) muestra agricultor / sincronización de evidencias sin conexión.
+La <a href="#figura-165">Figura 165</a> muestra agricultor / sincronización de evidencias sin conexión.
 
 <p id="figura-165"><strong>Figura 165.</strong> AGRICULTOR / Sincronización de evidencias sin conexión</p>
 
@@ -7042,7 +7042,7 @@ El detalle presenta:
 - Secuencia del proceso Escrow: evidencia aprobada, fondos liberados y pago recibido.
 También puede descargar el comprobante en PDF. Si aún no tiene pagos, se muestra un estado vacío que explica que primero debe existir un financiamiento y una evidencia aprobada.
 
-La [Figura 166](#figura-166) muestra agricultor / historial y detalle de pagos.
+La <a href="#figura-166">Figura 166</a> muestra agricultor / historial y detalle de pagos.
 
 <p id="figura-166"><strong>Figura 166.</strong> AGRICULTOR / Historial y detalle de pagos</p>
 
@@ -7064,7 +7064,7 @@ Además, puede:
 - Calificar al comerciante cuando termina el contrato.
 El flujo de calificación permite seleccionar estrellas, escribir un comentario opcional y consultar la confirmación junto con el contrato finalizado.
 
-La [Figura 167](#figura-167) muestra agricultor / perfil, soporte, seguridad y cierre del contrato.
+La <a href="#figura-167">Figura 167</a> muestra agricultor / perfil, soporte, seguridad y cierre del contrato.
 
 <p id="figura-167"><strong>Figura 167.</strong> AGRICULTOR / Perfil, soporte, seguridad y cierre del contrato</p>
 
@@ -7073,7 +7073,7 @@ La [Figura 167](#figura-167) muestra agricultor / perfil, soporte, seguridad y c
        width="600"/>
 </p>
 
-La [Figura 168](#figura-168) muestra agricultor / perfil, soporte, seguridad y cierre del contrato.
+La <a href="#figura-168">Figura 168</a> muestra agricultor / perfil, soporte, seguridad y cierre del contrato.
 
 <p id="figura-168"><strong>Figura 168.</strong> AGRICULTOR / Perfil, soporte, seguridad y cierre del contrato</p>
 
@@ -7082,7 +7082,7 @@ La [Figura 168](#figura-168) muestra agricultor / perfil, soporte, seguridad y c
        width="600"/>
 </p>
 
-La [Figura 169](#figura-169) muestra agricultor / perfil, soporte, seguridad y cierre del contrato.
+La <a href="#figura-169">Figura 169</a> muestra agricultor / perfil, soporte, seguridad y cierre del contrato.
 
 <p id="figura-169"><strong>Figura 169.</strong> AGRICULTOR / Perfil, soporte, seguridad y cierre del contrato</p>
 
@@ -7104,7 +7104,7 @@ Al abrir una parcela puede revisar:
 Para financiarla, revisa el monto, acepta las condiciones de Escrow, selecciona un medio de pago y confirma la operación. El sistema contempla financiamiento exitoso, pago no confirmado y parcela financiada previamente por otra persona, evitando duplicidades.
 También puede solicitar una visita antes del financiamiento, indicando fecha, hora y mensaje. La solicitud queda pendiente hasta que el agricultor la acepte, rechace o proponga otra fecha. Cuando se confirma, aparecen el punto de encuentro y los datos de contacto.
 
-La [Figura 170](#figura-170) muestra comerciante / búsqueda, financiamiento y visita a parcelas.
+La <a href="#figura-170">Figura 170</a> muestra comerciante / búsqueda, financiamiento y visita a parcelas.
 
 <p id="figura-170"><strong>Figura 170.</strong> COMERCIANTE / Búsqueda, financiamiento y visita a parcelas</p>
 
@@ -7113,7 +7113,7 @@ La [Figura 170](#figura-170) muestra comerciante / búsqueda, financiamiento y v
        width="600"/>
 </p>
 
-La [Figura 171](#figura-171) muestra comerciante / búsqueda, financiamiento y visita a parcelas.
+La <a href="#figura-171">Figura 171</a> muestra comerciante / búsqueda, financiamiento y visita a parcelas.
 
 <p id="figura-171"><strong>Figura 171.</strong> COMERCIANTE / Búsqueda, financiamiento y visita a parcelas</p>
 
@@ -7122,7 +7122,7 @@ La [Figura 171](#figura-171) muestra comerciante / búsqueda, financiamiento y v
        width="600"/>
 </p>
 
-La [Figura 172](#figura-172) muestra comerciante / búsqueda, financiamiento y visita a parcelas.
+La <a href="#figura-172">Figura 172</a> muestra comerciante / búsqueda, financiamiento y visita a parcelas.
 
 <p id="figura-172"><strong>Figura 172.</strong> COMERCIANTE / Búsqueda, financiamiento y visita a parcelas</p>
 
@@ -7131,7 +7131,7 @@ La [Figura 172](#figura-172) muestra comerciante / búsqueda, financiamiento y v
        width="600"/>
 </p>
 
-La [Figura 173](#figura-173) muestra comerciante / búsqueda, financiamiento y visita a parcelas.
+La <a href="#figura-173">Figura 173</a> muestra comerciante / búsqueda, financiamiento y visita a parcelas.
 
 <p id="figura-173"><strong>Figura 173.</strong> COMERCIANTE / Búsqueda, financiamiento y visita a parcelas</p>
 
@@ -7156,7 +7156,7 @@ Después decide entre:
 - Rechazar: mantiene el dinero retenido y exige seleccionar y explicar el motivo.
 Si la evidencia es rechazada, el agricultor conserva el registro original, adjunta una nueva fotografía o corrige los datos y vuelve a enviarla. El comerciante recibe la nueva versión para repetir la evaluación.
 
-La [Figura 174](#figura-174) muestra comerciante / riesgo climático y revisión de evidencias.
+La <a href="#figura-174">Figura 174</a> muestra comerciante / riesgo climático y revisión de evidencias.
 
 <p id="figura-174"><strong>Figura 174.</strong> COMERCIANTE / Riesgo climático y revisión de evidencias</p>
 
@@ -7165,7 +7165,7 @@ La [Figura 174](#figura-174) muestra comerciante / riesgo climático y revisión
        width="600"/>
 </p>
 
-La [Figura 175](#figura-175) muestra comerciante / riesgo climático y revisión de evidencias.
+La <a href="#figura-175">Figura 175</a> muestra comerciante / riesgo climático y revisión de evidencias.
 
 <p id="figura-175"><strong>Figura 175.</strong> COMERCIANTE / Riesgo climático y revisión de evidencias</p>
 
@@ -7174,7 +7174,7 @@ La [Figura 175](#figura-175) muestra comerciante / riesgo climático y revisión
        width="600"/>
 </p>
 
-La [Figura 176](#figura-176) muestra comerciante / riesgo climático y revisión de evidencias.
+La <a href="#figura-176">Figura 176</a> muestra comerciante / riesgo climático y revisión de evidencias.
 
 <p id="figura-176"><strong>Figura 176.</strong> COMERCIANTE / Riesgo climático y revisión de evidencias</p>
 
@@ -7183,7 +7183,7 @@ La [Figura 176](#figura-176) muestra comerciante / riesgo climático y revisión
        width="600"/>
 </p>
 
-La [Figura 177](#figura-177) muestra comerciante / riesgo climático y revisión de evidencias.
+La <a href="#figura-177">Figura 177</a> muestra comerciante / riesgo climático y revisión de evidencias.
 
 <p id="figura-177"><strong>Figura 177.</strong> COMERCIANTE / Riesgo climático y revisión de evidencias</p>
 
@@ -7192,7 +7192,7 @@ La [Figura 177](#figura-177) muestra comerciante / riesgo climático y revisión
        width="600"/>
 </p>
 
-La [Figura 178](#figura-178) muestra comerciante / riesgo climático y revisión de evidencias.
+La <a href="#figura-178">Figura 178</a> muestra comerciante / riesgo climático y revisión de evidencias.
 
 <p id="figura-178"><strong>Figura 178.</strong> COMERCIANTE / Riesgo climático y revisión de evidencias</p>
 
@@ -7214,7 +7214,7 @@ Cuando llega la fecha de entrega, el comerciante consulta:
 Si todo es correcto, confirma la recepción, aprueba el hito de cosecha y autoriza la liberación del último desembolso. Con ello se completan todos los hitos y se cierra el ciclo.
 Si la cosecha no llegó o la cantidad es incompleta, puede contactar al agricultor o registrar una incidencia con tipo, descripción y fotografías. Mientras el problema no se resuelva, la aprobación final y el dinero permanecen bloqueados.
 
-La [Figura 179](#figura-179) muestra comerciante / notificaciones, entrega de cosecha e incidencias.
+La <a href="#figura-179">Figura 179</a> muestra comerciante / notificaciones, entrega de cosecha e incidencias.
 
 <p id="figura-179"><strong>Figura 179.</strong> COMERCIANTE / Notificaciones, entrega de cosecha e incidencias</p>
 
@@ -7223,7 +7223,7 @@ La [Figura 179](#figura-179) muestra comerciante / notificaciones, entrega de co
        width="600"/>
 </p>
 
-La [Figura 180](#figura-180) muestra comerciante / notificaciones, entrega de cosecha e incidencias.
+La <a href="#figura-180">Figura 180</a> muestra comerciante / notificaciones, entrega de cosecha e incidencias.
 
 <p id="figura-180"><strong>Figura 180.</strong> COMERCIANTE / Notificaciones, entrega de cosecha e incidencias</p>
 
@@ -7242,7 +7242,7 @@ Desde una solicitud de prórroga puede comparar:
 - Hito afectado.
 El comerciante decide si aprueba o rechaza la nueva fecha. Aprobar modifica únicamente el plazo del hito: no libera dinero ni cambia el monto total del contrato.
 
-La [Figura 181](#figura-181) muestra comerciante / historial de desembolsos y solicitudes de prórroga.
+La <a href="#figura-181">Figura 181</a> muestra comerciante / historial de desembolsos y solicitudes de prórroga.
 
 <p id="figura-181"><strong>Figura 181.</strong> COMERCIANTE / Historial de desembolsos y solicitudes de prórroga</p>
 
@@ -7262,7 +7262,7 @@ El flujo de recuperación de contraseña funciona así:
 - Recibe la confirmación del cambio.
 - Regresa al inicio de sesión con sus nuevas credenciales.
 
-La [Figura 182](#figura-182) muestra comerciante / perfil, preferencias y recuperación de contraseña.
+La <a href="#figura-182">Figura 182</a> muestra comerciante / perfil, preferencias y recuperación de contraseña.
 
 <p id="figura-182"><strong>Figura 182.</strong> COMERCIANTE / Perfil, preferencias y recuperación de contraseña</p>
 
@@ -7271,7 +7271,7 @@ La [Figura 182](#figura-182) muestra comerciante / perfil, preferencias y recupe
        width="600"/>
 </p>
 
-La [Figura 183](#figura-183) muestra comerciante / perfil, preferencias y recuperación de contraseña.
+La <a href="#figura-183">Figura 183</a> muestra comerciante / perfil, preferencias y recuperación de contraseña.
 
 <p id="figura-183"><strong>Figura 183.</strong> COMERCIANTE / Perfil, preferencias y recuperación de contraseña</p>
 
@@ -8345,7 +8345,7 @@ Las interacciones mantienen la arquitectura de información establecida para cad
 **Enlace al prototipo:**  
 [Video del prototipo interactivo de Muyu](https://youtu.be/FmUKW6Y49tc?si=aTAZK8n7Ug031f4t)
 
-La [Figura 184](#figura-184) muestra video del prototipo interactivo de la aplicación móvil muyu.
+La <a href="#figura-184">Figura 184</a> muestra video del prototipo interactivo de la aplicación móvil muyu.
 
 <p id="figura-184"><strong>Figura 184.</strong> Video del prototipo interactivo de la aplicación móvil Muyu</p>
 
@@ -8358,7 +8358,7 @@ La [Figura 184](#figura-184) muestra video del prototipo interactivo de la aplic
 **Enlace al prototipo:**  
 [Ver prototipo interactivo de Muyu](https://www.figma.com/design/UqCTwgxtwsgNu1uqXNjGhy/MUYU-COMPLETO?node-id=0-1&t=KfI5HyH45zr9I4mm-1)
 
-La [Figura 185](#figura-185) muestra prototipo interactivo de la aplicación móvil muyu.
+La <a href="#figura-185">Figura 185</a> muestra prototipo interactivo de la aplicación móvil muyu.
 
 <p id="figura-185"><strong>Figura 185.</strong> Prototipo interactivo de la aplicación móvil Muyu</p>
 
@@ -8381,7 +8381,7 @@ Esta gestión permite mantener la trazabilidad de los cambios, facilitar el trab
 
 Para el desarrollo de Muyu se estableció un entorno compuesto por herramientas especializadas para la implementación de la Landing Page, la aplicación móvil Android y el backend. También se utilizaron plataformas de diseño, documentación, control de versiones y despliegue que apoyan las diferentes etapas del ciclo de vida del producto.
 
-La [Tabla 80](#tabla-80) organiza la información correspondiente a software development environment configuration.
+La <a href="#tabla-80">Tabla 80</a> organiza la información correspondiente a software development environment configuration.
 
 <p id="tabla-80"><strong>Tabla 80.</strong> Software Development Environment Configuration</p>
 
@@ -8503,7 +8503,7 @@ En el entorno de desarrollo, Swagger está disponible en la ruta `/swagger`.
 
 El código fuente de Muyu se administra mediante Git y GitHub. La Landing Page, la aplicación móvil y el backend se mantienen como proyectos independientes debido a que utilizan tecnologías y procesos de despliegue diferentes.
 
-La [Tabla 81](#tabla-81) organiza la información correspondiente a source code management.
+La <a href="#tabla-81">Tabla 81</a> organiza la información correspondiente a source code management.
 
 <p id="tabla-81"><strong>Tabla 81.</strong> Source Code Management</p>
 
@@ -8790,7 +8790,7 @@ El proceso de despliegue mediante Netlify es:
 
 Debido a que la Landing Page utiliza HTML, CSS y JavaScript sin un framework, no necesita un comando de construcción.
 
-La [Tabla 82](#tabla-82) organiza la información correspondiente a landing page deployment.
+La <a href="#tabla-82">Tabla 82</a> organiza la información correspondiente a landing page deployment.
 
 <p id="tabla-82"><strong>Tabla 82.</strong> Landing Page Deployment</p>
 
@@ -8944,7 +8944,7 @@ La configuración móvil debe considerar:
 
 #### Deployment Verification
 
-La [Tabla 83](#tabla-83) organiza la información correspondiente a deployment verification.
+La <a href="#tabla-83">Tabla 83</a> organiza la información correspondiente a deployment verification.
 
 <p id="tabla-83"><strong>Tabla 83.</strong> Deployment Verification</p>
 
@@ -8963,7 +8963,7 @@ Esta configuración permite que los componentes de Muyu se construyan, validen y
 ### 4.2.1. Sprint 1
 #### 4.2.1.1. Sprint Planning 1
 
-La [Tabla 84](#tabla-84) organiza la información correspondiente a sprint planning 1.
+La <a href="#tabla-84">Tabla 84</a> organiza la información correspondiente a sprint planning 1.
 
 <p id="tabla-84"><strong>Tabla 84.</strong> Sprint Planning 1</p>
 
@@ -8990,7 +8990,7 @@ En el presente Sprint 1, el alcance funcional y técnico se ha dividido en tres 
 2. **Mobile Application:** implementación de las interfaces y funcionalidades principales de la aplicación móvil en Android Studio.
 3. **Services & Deployment:** implementación de los servicios utilizados por la aplicación móvil y despliegue de la Fake API mediante Render.
 
-La [Tabla 85](#tabla-85) organiza la información correspondiente a aspect leaders and collaborators.
+La <a href="#tabla-85">Tabla 85</a> organiza la información correspondiente a aspect leaders and collaborators.
 
 <p id="tabla-85"><strong>Tabla 85.</strong> Aspect Leaders and Collaborators</p>
 
@@ -9008,7 +9008,7 @@ El presente Sprint Backlog detalla las historias de usuario y tareas técnicas s
 
 A continuación, se presenta la captura del tablero de Trello utilizado para organizar y controlar el estado de las actividades del Sprint.
 
-La [Figura 186](#figura-186) muestra sprint backlog 1 en trello.
+La <a href="#figura-186">Figura 186</a> muestra sprint backlog 1 en trello.
 
 <p id="figura-186"><strong>Figura 186.</strong> Sprint Backlog 1 en Trello</p>
 
@@ -9020,7 +9020,7 @@ La [Figura 186](#figura-186) muestra sprint backlog 1 en trello.
 
 URL del tablero completo en Trello: [AllpaTech - App Móvil - Sprint 1](https://trello.com/b/0BQ2sVie/allpatech)
 
-La [Tabla 86](#tabla-86) organiza la información correspondiente a sprint backlog 1.
+La <a href="#tabla-86">Tabla 86</a> organiza la información correspondiente a sprint backlog 1.
 
 <p id="tabla-86"><strong>Tabla 86.</strong> Sprint Backlog 1</p>
 
@@ -9047,7 +9047,7 @@ Durante el Sprint 1, el equipo desarroll&oacute; la primera versi&oacute;n funci
 
 En la siguiente tabla se presentan todos los commits registrados en las ramas utilizadas por el equipo:
 
-La [Tabla 87](#tabla-87) organiza la información correspondiente a development evidence for sprint review.
+La <a href="#tabla-87">Tabla 87</a> organiza la información correspondiente a development evidence for sprint review.
 
 <p id="tabla-87"><strong>Tabla 87.</strong> Development Evidence for Sprint Review</p>
 
@@ -9272,7 +9272,7 @@ Durante el Sprint 1 se realizaron pruebas unitarias, instrumentadas y funcionale
 
 La aplicación Android cuenta con una prueba unitaria local mediante JUnit y una prueba instrumentada mediante AndroidJUnit4. Debido a que el proyecto se encuentra en su primera iteración, la validación de las funcionalidades principales también se realizó mediante pruebas manuales ejecutadas desde un emulador y un dispositivo Android.
 
-La [Tabla 88](#tabla-88) organiza la información correspondiente a testing suite evidence for sprint review.
+La <a href="#tabla-88">Tabla 88</a> organiza la información correspondiente a testing suite evidence for sprint review.
 
 <p id="tabla-88"><strong>Tabla 88.</strong> Testing Suite Evidence for Sprint Review</p>
 
@@ -9297,7 +9297,7 @@ La [Tabla 88](#tabla-88) organiza la información correspondiente a testing suit
 
 La siguiente imagen evidencia la compilación satisfactoria de la aplicación móvil desde Android Studio:
 
-La [Figura 187](#figura-187) muestra compilación exitosa de la aplicación móvil.
+La <a href="#figura-187">Figura 187</a> muestra compilación exitosa de la aplicación móvil.
 
 <p id="figura-187"><strong>Figura 187.</strong> Compilación exitosa de la aplicación móvil</p>
 
@@ -9309,7 +9309,7 @@ La [Figura 187](#figura-187) muestra compilación exitosa de la aplicación móv
 
 La siguiente imagen evidencia la ejecución de la aplicación móvil y la validación del flujo de autenticación:
 
-La [Figura 188](#figura-188) muestra prueba funcional del flujo de autenticación.
+La <a href="#figura-188">Figura 188</a> muestra prueba funcional del flujo de autenticación.
 
 <p id="figura-188"><strong>Figura 188.</strong> Prueba funcional del flujo de autenticación</p>
 
@@ -9321,7 +9321,7 @@ La [Figura 188](#figura-188) muestra prueba funcional del flujo de autenticació
 
 La siguiente imagen evidencia que la Fake API se encuentra publicada y disponible mediante Render:
 
-La [Figura 189](#figura-189) muestra prueba de disponibilidad de la fake api.
+La <a href="#figura-189">Figura 189</a> muestra prueba de disponibilidad de la fake api.
 
 <p id="figura-189"><strong>Figura 189.</strong> Prueba de disponibilidad de la Fake API</p>
 
@@ -9333,7 +9333,7 @@ La [Figura 189](#figura-189) muestra prueba de disponibilidad de la fake api.
 
 La siguiente imagen evidencia la visualización y validación de la Landing Page publicada:
 
-La [Figura 190](#figura-190) muestra prueba funcional de la landing page.
+La <a href="#figura-190">Figura 190</a> muestra prueba funcional de la landing page.
 
 <p id="figura-190"><strong>Figura 190.</strong> Prueba funcional de la Landing Page</p>
 
@@ -9356,7 +9356,7 @@ La Landing Page de Muyu comunica la propuesta de valor del producto a agricultor
 
 La interfaz fue desarrollada con HTML5, CSS3 y JavaScript. Los recursos gráficos se almacenan localmente en la carpeta `assets`, mientras que el diseño responsive permite visualizar correctamente el contenido desde computadoras y dispositivos móviles.
 
-La [Figura 191](#figura-191) muestra ejecución de la landing page de muyu.
+La <a href="#figura-191">Figura 191</a> muestra ejecución de la landing page de muyu.
 
 <p id="figura-191"><strong>Figura 191.</strong> Ejecución de la Landing Page de Muyu</p>
 
@@ -9374,7 +9374,7 @@ La aplicación móvil permite crear una cuenta seleccionando el rol de agriculto
 
 Después de registrar correctamente la cuenta, la aplicación dirige al usuario a la pantalla de inicio de sesión para que pueda ingresar con las credenciales creadas.
 
-La [Figura 192](#figura-192) muestra ejecución del registro de usuario en muyu.
+La <a href="#figura-192">Figura 192</a> muestra ejecución del registro de usuario en muyu.
 
 <p id="figura-192"><strong>Figura 192.</strong> Ejecución del registro de usuario en Muyu</p>
 
@@ -9390,7 +9390,7 @@ La pantalla de inicio de sesión permite ingresar mediante el correo electrónic
 
 Según el rol autenticado, la aplicación muestra la navegación y las funcionalidades correspondientes al agricultor o al comerciante.
 
-La [Figura 193](#figura-193) muestra ejecución del inicio de sesión en muyu.
+La <a href="#figura-193">Figura 193</a> muestra ejecución del inicio de sesión en muyu.
 
 <p id="figura-193"><strong>Figura 193.</strong> Ejecución del inicio de sesión en Muyu</p>
 
@@ -9404,7 +9404,7 @@ La [Figura 193](#figura-193) muestra ejecución del inicio de sesión en muyu.
 
 Antes de ingresar al flujo de autenticación, la aplicación presenta un recorrido de bienvenida que explica las principales funcionalidades de Muyu. El usuario puede avanzar entre las pantallas o seleccionar la opción para omitir el recorrido.
 
-La [Figura 194](#figura-194) muestra ejecución del recorrido de bienvenida.
+La <a href="#figura-194">Figura 194</a> muestra ejecución del recorrido de bienvenida.
 
 <p id="figura-194"><strong>Figura 194.</strong> Ejecución del recorrido de bienvenida</p>
 
@@ -9420,7 +9420,7 @@ Al iniciar sesión como agricultor, la aplicación presenta las opciones relacio
 
 La siguiente evidencia muestra una parcela publicada por un agricultor, incluyendo su imagen, ubicación, cultivo, plan de financiamiento, hitos agrícolas y estado actual.
 
-La [Figura 195](#figura-195) muestra ejecución de una parcela publicada por el agricultor.
+La <a href="#figura-195">Figura 195</a> muestra ejecución de una parcela publicada por el agricultor.
 
 <p id="figura-195"><strong>Figura 195.</strong> Ejecución de una parcela publicada por el agricultor</p>
 
@@ -9436,7 +9436,7 @@ El agricultor puede seleccionar uno de los hitos definidos para la parcela: siem
 
 La evidencia registrada se asocia con la parcela correspondiente y se sincroniza con la Fake API cuando existe conexión a Internet.
 
-La [Figura 196](#figura-196) muestra selección de un hito agrícola.
+La <a href="#figura-196">Figura 196</a> muestra selección de un hito agrícola.
 
 <p id="figura-196"><strong>Figura 196.</strong> Selección de un hito agrícola</p>
 
@@ -9452,7 +9452,7 @@ Al iniciar sesión como comerciante, la aplicación presenta las funcionalidades
 
 La información mostrada incluye el nombre de la parcela, el cultivo, la ubicación, el monto solicitado, el estado de financiamiento y las evidencias agrícolas registradas.
 
-La [Figura 197](#figura-197) muestra ejecución de la aplicación para el comerciante.
+La <a href="#figura-197">Figura 197</a> muestra ejecución de la aplicación para el comerciante.
 
 <p id="figura-197"><strong>Figura 197.</strong> Ejecución de la aplicación para el comerciante</p>
 
@@ -9468,7 +9468,7 @@ La sección de perfil muestra la información del usuario autenticado y las opci
 
 Al seleccionar la opción `Cerrar sesión`, la aplicación elimina los datos de autenticación almacenados y dirige al usuario a la pantalla de inicio de sesión. De esta manera, el usuario debe volver a ingresar sus credenciales para acceder nuevamente a la aplicación.
 
-La [Figura 198](#figura-198) muestra ejecución del perfil y cierre de sesión.
+La <a href="#figura-198">Figura 198</a> muestra ejecución del perfil y cierre de sesión.
 
 <p id="figura-198"><strong>Figura 198.</strong> Ejecución del perfil y cierre de sesión</p>
 
@@ -9484,7 +9484,7 @@ La Fake API de Muyu fue implementada con Node.js y desplegada como un Web Servic
 
 La página principal presenta un panel visual con el estado del servicio, los recursos disponibles y los endpoints que pueden utilizarse.
 
-La [Figura 199](#figura-199) muestra panel principal de la fake api desplegada en render.
+La <a href="#figura-199">Figura 199</a> muestra panel principal de la fake api desplegada en render.
 
 <p id="figura-199"><strong>Figura 199.</strong> Panel principal de la Fake API desplegada en Render</p>
 
@@ -9500,7 +9500,7 @@ URL de ejecución de la Fake API: [Muyu Fake API](https://muyu-fake-api.onrender
 
 El endpoint `GET /api/users` permite consultar los usuarios almacenados en la Fake API. Por seguridad, la respuesta no muestra las contraseñas de las cuentas registradas.
 
-La [Figura 200](#figura-200) muestra usuarios registrados en la fake api.
+La <a href="#figura-200">Figura 200</a> muestra usuarios registrados en la fake api.
 
 <p id="figura-200"><strong>Figura 200.</strong> Usuarios registrados en la Fake API</p>
 
@@ -9516,7 +9516,7 @@ URL del recurso de usuarios: [Usuarios registrados](https://muyu-fake-api.onrend
 
 El endpoint `GET /api/plots` permite consultar las parcelas disponibles en la Fake API. La información recuperada es utilizada por la aplicación móvil para mostrar las parcelas publicadas tanto al agricultor como al comerciante.
 
-La [Figura 201](#figura-201) muestra parcelas registradas en la fake api.
+La <a href="#figura-201">Figura 201</a> muestra parcelas registradas en la fake api.
 
 <p id="figura-201"><strong>Figura 201.</strong> Parcelas registradas en la Fake API</p>
 
@@ -9548,7 +9548,7 @@ https://muyu-fake-api.onrender.com/api/
 
 Los servicios implementados durante el Sprint 1 son los siguientes:
 
-La [Tabla 89](#tabla-89) organiza la información correspondiente a services documentation evidence for sprint review.
+La <a href="#tabla-89">Tabla 89</a> organiza la información correspondiente a services documentation evidence for sprint review.
 
 <p id="tabla-89"><strong>Tabla 89.</strong> Services Documentation Evidence for Sprint Review</p>
 
@@ -9608,7 +9608,7 @@ Authorization: Bearer <token>
 
 La página principal de la Fake API presenta el estado del servicio, la cantidad de usuarios y parcelas almacenadas, así como los endpoints disponibles.
 
-La [Figura 202](#figura-202) muestra panel principal de la fake api desplegada en render.
+La <a href="#figura-202">Figura 202</a> muestra panel principal de la fake api desplegada en render.
 
 <p id="figura-202"><strong>Figura 202.</strong> Panel principal de la Fake API desplegada en Render</p>
 
@@ -9624,7 +9624,7 @@ URL del servicio: [Muyu Fake API](https://muyu-fake-api.onrender.com)
 
 El recurso `/api/users` permite verificar los usuarios registrados en el servicio. Las contraseñas no son incluidas en la respuesta para evitar la exposición de información sensible.
 
-La [Figura 203](#figura-203) muestra usuarios registrados en la fake api.
+La <a href="#figura-203">Figura 203</a> muestra usuarios registrados en la fake api.
 
 <p id="figura-203"><strong>Figura 203.</strong> Usuarios registrados en la Fake API</p>
 
@@ -9640,7 +9640,7 @@ URL del recurso: [Usuarios registrados](https://muyu-fake-api.onrender.com/api/u
 
 El recurso `/api/plots` devuelve las parcelas utilizadas por la aplicación móvil. Esta información puede ser consultada tanto por las funcionalidades del agricultor como por las del comerciante.
 
-La [Figura 204](#figura-204) muestra parcelas registradas en la fake api.
+La <a href="#figura-204">Figura 204</a> muestra parcelas registradas en la fake api.
 
 <p id="figura-204"><strong>Figura 204.</strong> Parcelas registradas en la Fake API</p>
 
@@ -9685,7 +9685,7 @@ landing-muyu/
 
 ##### Evidencia 1: Landing Page publicada en Netlify
 
-La [Figura 205](#figura-205) muestra prueba funcional de la landing page.
+La <a href="#figura-205">Figura 205</a> muestra prueba funcional de la landing page.
 
 <p id="figura-205"><strong>Figura 205.</strong> Prueba funcional de la Landing Page</p>
 
@@ -9704,7 +9704,7 @@ La Fake API se encuentra almacenada en el repositorio `fake-api` de la organizac
 
 La configuración utilizada para el despliegue fue la siguiente:
 
-La [Tabla 90](#tabla-90) organiza la información correspondiente a despliegue de la fake api mediante render.
+La <a href="#tabla-90">Tabla 90</a> organiza la información correspondiente a despliegue de la fake api mediante render.
 
 <p id="tabla-90"><strong>Tabla 90.</strong> Despliegue de la Fake API mediante Render</p>
 
@@ -9731,7 +9731,7 @@ El proceso de despliegue fue el siguiente:
 
 ##### Evidencia 2: Web Service publicado en Render
 
-La [Figura 206](#figura-206) muestra prueba de disponibilidad de la fake api.
+La <a href="#figura-206">Figura 206</a> muestra prueba de disponibilidad de la fake api.
 
 <p id="figura-206"><strong>Figura 206.</strong> Prueba de disponibilidad de la Fake API</p>
 
@@ -9747,7 +9747,7 @@ URL de la Fake API: [Muyu Fake API](https://muyu-fake-api.onrender.com)
 
 La integración entre GitHub y Render permite generar un nuevo despliegue cada vez que se envían cambios a la rama `main` del repositorio de la Fake API.
 
-La [Figura 207](#figura-207) muestra prueba de disponibilidad de la fake api.
+La <a href="#figura-207">Figura 207</a> muestra prueba de disponibilidad de la fake api.
 
 <p id="figura-207"><strong>Figura 207.</strong> Prueba de disponibilidad de la Fake API</p>
 
@@ -9772,7 +9772,7 @@ El proceso realizado fue el siguiente:
 
 ##### Evidencia 4: Compilación exitosa de la aplicación móvil
 
-La [Figura 208](#figura-208) muestra compilación exitosa de la aplicación móvil.
+La <a href="#figura-208">Figura 208</a> muestra compilación exitosa de la aplicación móvil.
 
 <p id="figura-208"><strong>Figura 208.</strong> Compilación exitosa de la aplicación móvil</p>
 
@@ -9784,7 +9784,7 @@ La [Figura 208](#figura-208) muestra compilación exitosa de la aplicación móv
 
 ##### Evidencia 5: Archivo APK generado
 
-La [Figura 209](#figura-209) muestra archivo apk generado desde android studio.
+La <a href="#figura-209">Figura 209</a> muestra archivo apk generado desde android studio.
 
 <p id="figura-209"><strong>Figura 209.</strong> Archivo APK generado desde Android Studio</p>
 
@@ -9806,7 +9806,7 @@ GitHub fue utilizado como herramienta principal para el control de versiones. El
 
 Los repositorios utilizados durante el Sprint 1 fueron los siguientes:
 
-La [Tabla 91](#tabla-91) organiza la información correspondiente a team collaboration insights during sprint.
+La <a href="#tabla-91">Tabla 91</a> organiza la información correspondiente a team collaboration insights during sprint.
 
 <p id="tabla-91"><strong>Tabla 91.</strong> Team Collaboration Insights during Sprint</p>
 
@@ -9822,7 +9822,7 @@ El equipo utilizó commits descriptivos para registrar los cambios realizados. E
 
 La distribución de las principales responsabilidades durante el Sprint 1 fue la siguiente:
 
-La [Tabla 92](#tabla-92) organiza la información correspondiente a team collaboration insights during sprint.
+La <a href="#tabla-92">Tabla 92</a> organiza la información correspondiente a team collaboration insights during sprint.
 
 <p id="tabla-92"><strong>Tabla 92.</strong> Team Collaboration Insights during Sprint</p>
 
@@ -9840,7 +9840,7 @@ La comunicación del equipo permitió coordinar los avances y mantener alineados
 
 El historial del repositorio `muyu-report` evidencia la participación de los integrantes en la documentación, arquitectura, historias de usuario, análisis del producto y actualización de los artefactos correspondientes al Sprint.
 
-La [Figura 210](#figura-210) muestra contribuciones del equipo en el repositorio del reporte.
+La <a href="#figura-210">Figura 210</a> muestra contribuciones del equipo en el repositorio del reporte.
 
 <p id="figura-210"><strong>Figura 210.</strong> Contribuciones del equipo en el repositorio del reporte</p>
 
@@ -9854,7 +9854,7 @@ La [Figura 210](#figura-210) muestra contribuciones del equipo en el repositorio
 
 El historial del repositorio `Landing-page` muestra los cambios realizados en la estructura visual, contenido, recursos gráficos, estilos e interacciones de la página.
 
-La [Figura 211](#figura-211) muestra contribuciones en el repositorio de la landing page.
+La <a href="#figura-211">Figura 211</a> muestra contribuciones en el repositorio de la landing page.
 
 <p id="figura-211"><strong>Figura 211.</strong> Contribuciones en el repositorio de la Landing Page</p>
 
@@ -9868,7 +9868,7 @@ La [Figura 211](#figura-211) muestra contribuciones en el repositorio de la land
 
 El repositorio `muyu-app` conserva el código fuente de la aplicación desarrollada con Kotlin y Jetpack Compose, incluyendo las pantallas, navegación, lógica de presentación e integración con la Fake API.
 
-La [Figura 212](#figura-212) muestra historial de commits de la aplicación móvil.
+La <a href="#figura-212">Figura 212</a> muestra historial de commits de la aplicación móvil.
 
 <p id="figura-212"><strong>Figura 212.</strong> Historial de commits de la aplicación móvil</p>
 
@@ -9882,7 +9882,7 @@ La [Figura 212](#figura-212) muestra historial de commits de la aplicación móv
 
 El tablero de Trello permitió organizar las historias de usuario y tareas técnicas en los estados `To Do`, `In Process` y `Done`. Esta distribución facilitó el seguimiento de las actividades y permitió identificar las funcionalidades completadas y pendientes.
 
-La [Figura 213](#figura-213) muestra tablero de seguimiento del sprint 1.
+La <a href="#figura-213">Figura 213</a> muestra tablero de seguimiento del sprint 1.
 
 <p id="figura-213"><strong>Figura 213.</strong> Tablero de seguimiento del Sprint 1</p>
 
@@ -9904,7 +9904,7 @@ El Sprint 2 continuó el desarrollo de Muyu a partir de los fundamentos implemen
 
 ### 4.2.2.1. Sprint Planning 2
 
-La [Tabla 93](#tabla-93) organiza la información correspondiente al Sprint Planning 2.
+La <a href="#tabla-93">Tabla 93</a> organiza la información correspondiente al Sprint Planning 2.
 
 <p id="tabla-93"><strong>Tabla 93.</strong> Sprint Planning 2</p>
 
@@ -9923,7 +9923,7 @@ La [Tabla 93](#tabla-93) organiza la información correspondiente al Sprint Plan
 | **Sprint 2 Velocity** | 21 Story Points |
 | **Sum of Story Points** | 21 Story Points (US03: 5, US21: 5, US20: 3, US04: 5, US22: 3). |
 
-La [Figura 214](#figura-214) muestra la reunión virtual del equipo realizada mediante Google Meet, en la que se revisó el flujo de publicación de parcelas en la aplicación móvil con la participación de todos los integrantes.
+La <a href="#figura-214">Figura 214</a> muestra la reunión virtual del equipo realizada mediante Google Meet, en la que se revisó el flujo de publicación de parcelas en la aplicación móvil con la participación de todos los integrantes.
 
 <p id="figura-214"><strong>Figura 214.</strong> Reunión del equipo para la revisión de parcelas</p>
 
@@ -9931,7 +9931,7 @@ La [Figura 214](#figura-214) muestra la reunión virtual del equipo realizada me
 
 ### 4.2.2.2. Aspect Leaders and Collaborators
 
-Para el Sprint 2 se distribuyeron responsabilidades de liderazgo y colaboración entre los integrantes del equipo con el objetivo de completar las historias seleccionadas y mantener la integración entre aplicación móvil, servicios y documentación. La [Tabla 94](#tabla-94) presenta la asignación acordada para los aspectos de esta iteración.
+Para el Sprint 2 se distribuyeron responsabilidades de liderazgo y colaboración entre los integrantes del equipo con el objetivo de completar las historias seleccionadas y mantener la integración entre aplicación móvil, servicios y documentación. La <a href="#tabla-94">Tabla 94</a> presenta la asignación acordada para los aspectos de esta iteración.
 
 <p id="tabla-94"><strong>Tabla 94.</strong> Aspect Leaders and Collaborators</p>
 
@@ -9949,7 +9949,7 @@ El Sprint Backlog 2 organiza las historias planificadas para la publicación, co
 
 A continuación, se presenta la captura del tablero de Trello utilizado para organizar y controlar el estado de las actividades del Sprint 2. La lista `Task` reúne los work items WI-13 a WI-28, mientras que las listas `In Progress` y `Done` muestran el avance de las historias de usuario de la iteración.
 
-La [Figura 215](#figura-215) muestra el Sprint Backlog 2 en Trello.
+La <a href="#figura-215">Figura 215</a> muestra el Sprint Backlog 2 en Trello.
 
 <p id="figura-215"><strong>Figura 215.</strong> Sprint Backlog 2 en Trello</p>
 
@@ -9961,7 +9961,7 @@ La [Figura 215](#figura-215) muestra el Sprint Backlog 2 en Trello.
 
 URL del tablero completo en Trello: [Allpatech - Sprint 02](https://trello.com/b/EgMghtuj/allpatech-sprint-02)
 
-La [Tabla 95](#tabla-95) registra los work items asociados al trabajo de esta iteración.
+La <a href="#tabla-95">Tabla 95</a> registra los work items asociados al trabajo de esta iteración.
 
 <p id="tabla-95"><strong>Tabla 95.</strong> Sprint Backlog 2</p>
 
@@ -9990,7 +9990,7 @@ La [Tabla 95](#tabla-95) registra los work items asociados al trabajo de esta it
 
 ### 4.2.2.4. Development Evidence for Sprint Review
 
-Los avances implementados durante el Sprint 2 se registraron mediante commits en las ramas `main` y `develop` del repositorio `AllpaTech/muyu-app`, y en `develop` y `feature/farmer-plot-detail` del repositorio `AllpaTech/Muyu-app-flutter`. En `muyu-app`/`main` se documenta el trabajo de Jennifer Yamilet Riveros Vera sobre el Home del agricultor, la persistencia de sesión y el aislamiento de datos por usuario. En `muyu-app`/`develop` se documenta el trabajo de Mel Andree Orellana Rodriguez sobre el catálogo, el detalle financiado, la revisión de evidencias y el historial de pagos, así como el flujo de visitas y financiamiento de Gonzalo Samuel Quintanilla Pozo. En `Muyu-app-flutter`/`develop` se documentan los commits de Mel Andree Orellana Rodriguez del port Flutter ya integrados: catálogo del comerciante, perfiles de agricultor y comerciante, métodos de pago, barras de navegación, foto de perfil y reporte de incidencias. En `Muyu-app-flutter`/`feature/farmer-plot-detail` se documentan los commits de Emily Juliette Arroyo Gonzales: alineación del Home y onboarding del agricultor, modelado de hitos, financiamiento y clima, historial y detalle de pagos para ambos roles, alertas climáticas con registro de medidas, pestaña de alertas del comerciante, recuperación de contraseña y pruebas automatizadas. La [Tabla 96](#tabla-96) presenta los commits asociados al trabajo documentado en esta iteración.
+Los avances implementados durante el Sprint 2 se registraron mediante commits en las ramas `main` y `develop` del repositorio `AllpaTech/muyu-app`, y en `develop` y `feature/farmer-plot-detail` del repositorio `AllpaTech/Muyu-app-flutter`. En `muyu-app`/`main` se documenta el trabajo de Jennifer Yamilet Riveros Vera sobre el Home del agricultor, la persistencia de sesión y el aislamiento de datos por usuario. En `muyu-app`/`develop` se documenta el trabajo de Mel Andree Orellana Rodriguez sobre el catálogo, el detalle financiado, la revisión de evidencias y el historial de pagos, así como el flujo de visitas y financiamiento de Gonzalo Samuel Quintanilla Pozo. En `Muyu-app-flutter`/`develop` se documentan los commits de Mel Andree Orellana Rodriguez del port Flutter ya integrados: catálogo del comerciante, perfiles de agricultor y comerciante, métodos de pago, barras de navegación, foto de perfil y reporte de incidencias. En `Muyu-app-flutter`/`feature/farmer-plot-detail` se documentan los commits de Emily Juliette Arroyo Gonzales: alineación del Home y onboarding del agricultor, modelado de hitos, financiamiento y clima, historial y detalle de pagos para ambos roles, alertas climáticas con registro de medidas, pestaña de alertas del comerciante, recuperación de contraseña y pruebas automatizadas. La <a href="#tabla-96">Tabla 96</a> presenta los commits asociados al trabajo documentado en esta iteración.
 
 
 <p id="tabla-96"><strong>Tabla 96.</strong> Development Evidence for Sprint Review</p>
@@ -10126,7 +10126,7 @@ El Testing Suite del Sprint 2 comprende las pruebas automatizadas de los Web Ser
 | WT2-07 | US34 / Soporte | Flutter Unit and Widget Tests | Enviar un reporte de incidencia y cargar los contratos finalizados para calificar. | El reporte se envía al backend y solo se listan contratos reales. | `support_test.dart`: pruebas aprobadas | Passed |
 | WT2-08 | US12 / US26 | Flutter Unit Tests | Calcular la actividad de los hitos para el historial de pagos y las claves de las alertas climáticas. | Los pagos y las alertas se generan a partir de los datos reales de la parcela. | Pruebas de pagos y clima aprobadas | Passed |
 
-La [Tabla 97.1](#tabla-971) registra los commits de testing del Sprint 2. Solo se incluyen commits con el prefijo `test`, sin atribuir commits de funcionalidad a esta suite.
+La <a href="#tabla-971">Tabla 97.1</a> registra los commits de testing del Sprint 2. Solo se incluyen commits con el prefijo `test`, sin atribuir commits de funcionalidad a esta suite.
 
 <p id="tabla-971"><strong>Tabla 97.1.</strong> Testing Commits Evidence</p>
 
@@ -10144,25 +10144,25 @@ La [Tabla 97.1](#tabla-971) registra los commits de testing del Sprint 2. Solo s
 
 Las capturas siguientes documentan la ejecución de las funcionalidades desarrolladas para el panel del agricultor y el aislamiento de datos por cuenta.
 
-La [Figura 216](#figura-216) muestra el Home del agricultor con parcelas.
+La <a href="#figura-216">Figura 216</a> muestra el Home del agricultor con parcelas.
 
 <p id="figura-216"><strong>Figura 216.</strong> Home del agricultor con parcelas</p>
 
 <p align="center"><img src="assets/images/chapter04/sprint-2/home-con-parcelas.jpeg" alt="Home del agricultor con parcelas" width="300"/></p>
 
-La [Figura 217](#figura-217) muestra el estado vacío de una cuenta nueva.
+La <a href="#figura-217">Figura 217</a> muestra el estado vacío de una cuenta nueva.
 
 <p id="figura-217"><strong>Figura 217.</strong> Estado vacío del Home con una cuenta nueva</p>
 
 <p align="center"><img src="assets/images/chapter04/sprint-2/home-estado-vacio.jpeg" alt="Estado vacío del Home" width="300"/></p>
 
-La [Figura 218](#figura-218) muestra un filtro aplicado en el Home.
+La <a href="#figura-218">Figura 218</a> muestra un filtro aplicado en el Home.
 
 <p id="figura-218"><strong>Figura 218.</strong> Filtro aplicado en el Home del agricultor</p>
 
 <p align="center"><img src="assets/images/chapter04/sprint-2/home-filtro-pending.jpeg" alt="Filtro Pending aplicado en el Home" width="300"/></p>
 
-La [Figura 219](#figura-219) muestra el estado vacío de Payments para una cuenta sin financiamiento.
+La <a href="#figura-219">Figura 219</a> muestra el estado vacío de Payments para una cuenta sin financiamiento.
 
 <p id="figura-219"><strong>Figura 219.</strong> Estado vacío de Payments</p>
 
@@ -10203,7 +10203,7 @@ La [Tabla 98](#tabla-98) resume los servicios y contratos relacionados con el tr
 
 El despliegue de la aplicación móvil continuó mediante la generación de artefactos instalables desde Android Studio. El código fue integrado en la rama `main` del repositorio de la aplicación móvil y la compilación fue validada mediante Clean Project y Assemble Project.
 
-La [Tabla 99](#tabla-99) resume la evidencia de despliegue del Sprint 2.
+La <a href="#tabla-99">Tabla 99</a> resume la evidencia de despliegue del Sprint 2.
 
 <p id="tabla-99"><strong>Tabla 99.</strong> Software Deployment Evidence for Sprint Review</p>
 
@@ -10215,7 +10215,7 @@ La [Tabla 99](#tabla-99) resume la evidencia de despliegue del Sprint 2.
 | `AllpaTech/muyu-backend` | `main` | API REST en .NET desplegada en Railway (`https://muyu-backend-production.up.railway.app/api/v1/`) | Publicación tras respaldo de la base de datos; `/health` responde 200. |
 | `AllpaTech/Landing-page` | `main` | Landing Page desplegada en Netlify (`https://allpatech.netlify.app`) | Secciones About the product y About the team con los videos del Sprint 2 publicadas. |
 
-La [Figura 220](#figura-220) muestra la Landing Page desplegada con las secciones About the product y About the team, que incorporan los videos del producto y del equipo elaborados durante el Sprint 2.
+La <a href="#figura-220">Figura 220</a> muestra la Landing Page desplegada con las secciones About the product y About the team, que incorporan los videos del producto y del equipo elaborados durante el Sprint 2.
 
 <p id="figura-220"><strong>Figura 220.</strong> Videos About the product y About the team en la Landing Page</p>
 
@@ -10233,7 +10233,7 @@ Los repositorios del proyecto pueden consultarse directamente en los siguientes 
 
 Durante el Sprint 2, el equipo continuó utilizando GitHub y el tablero de gestión para coordinar las actividades. Los commits realizados por cada integrante permitieron mantener trazabilidad entre las tareas del Sprint Backlog y los cambios integrados en las ramas `main` y `develop` del repositorio de la aplicación móvil.
 
-La [Tabla 100](#tabla-100) resume las contribuciones documentadas de la iteración.
+La <a href="#tabla-100">Tabla 100</a> resume las contribuciones documentadas de la iteración.
 
 <p id="tabla-100"><strong>Tabla 100.</strong> Team Collaboration Insights during Sprint</p>
 
@@ -10247,27 +10247,27 @@ La [Tabla 100](#tabla-100) resume las contribuciones documentadas de la iteraci�
 
 Las siguientes capturas provienen de los analíticos de GitHub de los repositorios de implementación: `muyu-app`, la versión nativa en Kotlin, tomada después de integrar la rama `develop` en `main` para que los Insights reflejen el trabajo de todos los integrantes; `Muyu-app-flutter`, la versión multiplataforma, cuya rama principal es `develop`; y `muyu-backend` y `Landing-page`, cuyas ramas principales `main` son las que se despliegan en Railway y Netlify.
 
-La [Figura 221](#figura-221) muestra la cantidad de commits por semana del repositorio de implementación móvil.
+La <a href="#figura-221">Figura 221</a> muestra la cantidad de commits por semana del repositorio de implementación móvil.
 
 <p id="figura-221"><strong>Figura 221.</strong> GitHub Insights de la aplicación móvil en Kotlin</p>
 
 <p align="center"><img src="assets/images/chapter04/sprint-2/muyu-app-insights.png" alt="GitHub Insights de muyu-app" width="850"/></p>
 
-La [Figura 222](#figura-222) muestra los Contributors del repositorio de implementación móvil.
+La <a href="#figura-222">Figura 222</a> muestra los Contributors del repositorio de implementación móvil.
 
 <p id="figura-222"><strong>Figura 222.</strong> GitHub Contributors de la aplicación móvil en Kotlin</p>
 
 <p align="center"><img src="assets/images/chapter04/sprint-2/muyu-app-contributors.png" alt="GitHub Contributors de muyu-app" width="850"/></p>
 
-Las analíticas muestran que los cinco integrantes realizaron cambios efectivos en la aplicación móvil y que la mayor actividad se concentró en las semanas del Sprint 2. Al integrar `develop` en `main`, el gráfico de Contributors incluye también los commits que antes solo existían en `develop`, como los de Mel Andree Orellana Rodriguez, por lo que coincide con lo registrado en la [Tabla 96](#tabla-96).
+Las analíticas muestran que los cinco integrantes realizaron cambios efectivos en la aplicación móvil y que la mayor actividad se concentró en las semanas del Sprint 2. Al integrar `develop` en `main`, el gráfico de Contributors incluye también los commits que antes solo existían en `develop`, como los de Mel Andree Orellana Rodriguez, por lo que coincide con lo registrado en la <a href="#tabla-96">Tabla 96</a>.
 
-La [Figura 223](#figura-223) muestra la cantidad de commits por semana del repositorio de la aplicación Flutter.
+La <a href="#figura-223">Figura 223</a> muestra la cantidad de commits por semana del repositorio de la aplicación Flutter.
 
 <p id="figura-223"><strong>Figura 223.</strong> GitHub Insights de la aplicación Flutter</p>
 
 <p align="center"><img src="assets/images/chapter04/sprint-2/muyu-app-flutter-insights.png" alt="GitHub Insights de Muyu-app-flutter" width="850"/></p>
 
-La [Figura 224](#figura-224) muestra los Contributors del repositorio de la aplicación Flutter.
+La <a href="#figura-224">Figura 224</a> muestra los Contributors del repositorio de la aplicación Flutter.
 
 <p id="figura-224"><strong>Figura 224.</strong> GitHub Contributors de la aplicación Flutter</p>
 
@@ -10275,13 +10275,13 @@ La [Figura 224](#figura-224) muestra los Contributors del repositorio de la apli
 
 En `Muyu-app-flutter` la actividad se concentró en noviembre, cuando se migraron a Flutter los flujos ya validados en Kotlin. Contribuyeron Jennifer Yamilet Riveros Vera con 39 commits, Emily Juliette Arroyo Gonzales con 18, Mel Andree Orellana Rodriguez con 15 y Gonzalo Samuel Quintanilla Pozo con 3; Angel Guillermo Berrospi Marin no registra commits en este repositorio, ya que su aporte de implementación se realizó en `muyu-app`.
 
-La [Figura 225](#figura-225) muestra la cantidad de commits por semana del repositorio del backend.
+La <a href="#figura-225">Figura 225</a> muestra la cantidad de commits por semana del repositorio del backend.
 
 <p id="figura-225"><strong>Figura 225.</strong> GitHub Insights del backend</p>
 
 <p align="center"><img src="assets/images/chapter04/sprint-2/muyu-backend-insights.png" alt="GitHub Insights de muyu-backend" width="850"/></p>
 
-La [Figura 226](#figura-226) muestra los Contributors del repositorio del backend.
+La <a href="#figura-226">Figura 226</a> muestra los Contributors del repositorio del backend.
 
 <p id="figura-226"><strong>Figura 226.</strong> GitHub Contributors del backend</p>
 
@@ -10289,13 +10289,13 @@ La [Figura 226](#figura-226) muestra los Contributors del repositorio del backen
 
 En `muyu-backend` la mayor actividad se registró en octubre, con la construcción de la API, y continuó en noviembre con las rutas de incidencias, contratos finalizados y la protección del financiamiento. Gonzalo Samuel Quintanilla Pozo registra 33 commits, Jennifer Yamilet Riveros Vera 8, Angel Guillermo Berrospi Marin 5 y Mel Andree Orellana Rodriguez 1.
 
-La [Figura 227](#figura-227) muestra la cantidad de commits por semana del repositorio de la Landing Page.
+La <a href="#figura-227">Figura 227</a> muestra la cantidad de commits por semana del repositorio de la Landing Page.
 
 <p id="figura-227"><strong>Figura 227.</strong> GitHub Insights de la Landing Page</p>
 
 <p align="center"><img src="assets/images/chapter04/sprint-2/landing-insights.png" alt="GitHub Insights de Landing-page" width="850"/></p>
 
-La [Figura 228](#figura-228) muestra los Contributors del repositorio de la Landing Page.
+La <a href="#figura-228">Figura 228</a> muestra los Contributors del repositorio de la Landing Page.
 
 <p id="figura-228"><strong>Figura 228.</strong> GitHub Contributors de la Landing Page</p>
 
@@ -10322,7 +10322,7 @@ Cada sesión sigue la misma estructura para ambos segmentos: bienvenida y consen
 
 **Tareas en la aplicación**
 
-La [Tabla 101](#tabla-101) presenta las tareas que se indican al agricultor y el user flow de la aplicación que valida cada una.
+La <a href="#tabla-101">Tabla 101</a> presenta las tareas que se indican al agricultor y el user flow de la aplicación que valida cada una.
 
 <p id="tabla-101"><strong>Tabla 101.</strong> Tareas y user flows de la entrevista de validación — Segmento Agricultor</p>
 
@@ -10361,7 +10361,7 @@ La [Tabla 101](#tabla-101) presenta las tareas que se indican al agricultor y el
 
 **Tareas en la aplicación**
 
-La [Tabla 102](#tabla-102) presenta las tareas que se indican al comerciante y el user flow de la aplicación que valida cada una.
+La <a href="#tabla-102">Tabla 102</a> presenta las tareas que se indican al comerciante y el user flow de la aplicación que valida cada una.
 
 <p id="tabla-102"><strong>Tabla 102.</strong> Tareas y user flows de la entrevista de validación — Segmento Comerciante</p>
 
@@ -10448,7 +10448,7 @@ La [Tabla 103](#tabla-103) presenta el registro de la entrevista de validación 
 
 </table>
 
-La [Tabla 104](#tabla-104) presenta el registro de la entrevista de validación 1 del segmento Comerciante.
+La <a href="#tabla-104">Tabla 104</a> presenta el registro de la entrevista de validación 1 del segmento Comerciante.
 
 <p id="tabla-104"><strong>Tabla 104.</strong> Segmento: Comerciante – Entrevista de validación 1</p>
 
@@ -10461,7 +10461,7 @@ La [Tabla 104](#tabla-104) presenta el registro de la entrevista de validación 
 <tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Sebastián evaluó la Landing Page y la aplicación móvil desde el rol de comerciante. Consideró que la propuesta es colorida, didáctica, sencilla y fácil de usar; también destacó el tamaño legible de los textos, la variedad de métodos de pago y la utilidad del financiamiento de parcelas. Calificó la facilidad de uso con 7 u 8 sobre 10 e identificó el registro y la consulta de parcelas como las tareas más sencillas. La principal dificultad apareció al interpretar el progreso y los desembolsos asociados a las etapas de siembra, riego, fertilización y cosecha, por lo que recomendó explicar este flujo de una manera más comprensible, especialmente para personas mayores con menor familiaridad tecnológica. Indicó que utilizaría Muyu para abastecer un futuro restaurante de cocina de autor.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Sebastián Vergara" src="assets/images/chapter04/videos/validacion-comerciante-01.jpg" width="220"></td></tr>
 </table>
 
-La [Tabla 105](#tabla-105) presenta el registro de la entrevista de validación 2 del segmento Comerciante.
+La <a href="#tabla-105">Tabla 105</a> presenta el registro de la entrevista de validación 2 del segmento Comerciante.
 
 <p id="tabla-105"><strong>Tabla 105.</strong> Segmento: Comerciante — Entrevista de validación 2</p>
 
@@ -10475,7 +10475,7 @@ La [Tabla 105](#tabla-105) presenta el registro de la entrevista de validación 
 Su principal duda fue cómo se libera el dinero en cada etapa y qué pasa con los fondos retenidos en Escrow si hay un atraso o un desacuerdo. También sugirió filtrar las parcelas por fecha de cosecha y mostrar cuántos kilos se pueden reservar. Para aprobar un pago, valoró contar con una foto clara, la fecha y la descripción del trabajo realizado.Calificó la facilidad de uso con 4 de 5 y la confianza con 3 de 5. Probaría MUYU con un pedido pequeño y señaló como mejora prioritaria mostrar, antes de confirmar el financiamiento, cuánto pagará, cuánto quedará retenido y cuándo se liberará cada parte.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Ayrton Damian Inga" src="assets/images/chapter04/videos/validacion-comerciante-02.jpg" width="220"></td></tr>
 </table>
 
-La [Tabla 106](#tabla-106) presenta el registro de la entrevista de validación 3 del segmento Comerciante.
+La <a href="#tabla-106">Tabla 106</a> presenta el registro de la entrevista de validación 3 del segmento Comerciante.
 
 <p id="tabla-106"><strong>Tabla 106.</strong> Segmento: Comerciante — Entrevista de validación 3</p>
 
@@ -10595,7 +10595,7 @@ Heurística violada: Information Architecture - Is it findable?
 
 Cuando se le pidió publicar una parcela, la usuaria buscó primero la opción en su perfil. El botón Publicar se encuentra en la cabecera de Mis parcelas, pero su tamaño y contraste no lo destacan frente al resto de la pantalla.
 
-La [Figura 229](#figura-229) muestra la pantalla Mis parcelas con el botón Publicar.
+La <a href="#figura-229">Figura 229</a> muestra la pantalla Mis parcelas con el botón Publicar.
 
 <p id="figura-229"><strong>Figura 229.</strong> Botón Publicar en Mis parcelas</p>
 
@@ -10614,7 +10614,7 @@ Heurística violada: Usabilidad - Coincidencia entre el sistema y el mundo real
 
 La parcela de la usuaria se encuentra en el distrito de Camporredondo, provincia de Luya. Como la prueba se hizo en un emulador, el formulario tomó la ubicación del dispositivo (provincia y distrito de Chachapoyas) y el distrito real tuvo que escribirse en la dirección de referencia. La usuaria señaló que faltaría poder especificar más provincias.
 
-La [Figura 230](#figura-230) muestra el formulario de ubicación de la parcela.
+La <a href="#figura-230">Figura 230</a> muestra el formulario de ubicación de la parcela.
 
 <p id="figura-230"><strong>Figura 230.</strong> Formulario de ubicación de la parcela</p>
 
@@ -10633,7 +10633,7 @@ Heurística violada: Usabilidad - Coincidencia entre el sistema y el mundo real
 
 La usuaria indicó que Yape y Plin no le parecen adecuados para recibir los desembolsos porque tienen un límite por transferencia y que prefiere una cuenta bancaria. En la pantalla Cuenta bancaria, las billeteras digitales tienen el mismo peso visual que la cuenta.
 
-La [Figura 231](#figura-231) muestra la pantalla Cuenta bancaria.
+La <a href="#figura-231">Figura 231</a> muestra la pantalla Cuenta bancaria.
 
 <p id="figura-231"><strong>Figura 231.</strong> Pantalla Cuenta bancaria con billeteras digitales</p>
 
@@ -10654,7 +10654,7 @@ Durante la prueba, el comerciante pudo completar el financiamiento y llegar al c
 
 La información del monto total está disponible, pero el comerciante necesita comprender cómo se distribuye el dinero durante el proceso antes de confirmar el financiamiento. Esta incertidumbre puede afectar su decisión de financiar una parcela.
 
-La [Figura 232](#figura-232) muestra el flujo de financiamiento antes de confirmar el pago.
+La <a href="#figura-232">Figura 232</a> muestra el flujo de financiamiento antes de confirmar el pago.
 
 <p id="figura-232"><strong>Figura 232.</strong> Pantalla de financiamiento</p>
 
@@ -10675,7 +10675,7 @@ El comerciante logró encontrar una parcela de papa mediante los filtros disponi
 
 La ausencia de un filtro por fecha o semana estimada de cosecha incrementa el tiempo necesario para localizar parcelas adecuadas para un pedido específico.
 
-La [Figura 233](#figura-233) muestra el catálogo de parcelas y las opciones de filtro disponibles.
+La <a href="#figura-233">Figura 233</a> muestra el catálogo de parcelas y las opciones de filtro disponibles.
 
 <p id="figura-233"><strong>Figura 233.</strong> Catálogo de parcelas y opciones de filtro</p>
 
@@ -10696,7 +10696,7 @@ Al revisar las notificaciones, el comerciante pudo identificar avisos relacionad
 
 Las notificaciones comparten una presentación similar y no distinguen visualmente aquellas que requieren una acción inmediata. El comerciante debe revisar cada aviso para identificar qué tarea tiene pendiente.
 
-La [Figura 234](#figura-234) muestra la pantalla de notificaciones del comerciante.
+La <a href="#figura-234">Figura 234</a> muestra la pantalla de notificaciones del comerciante.
 
 <p id="figura-234"><strong>Figura 234.</strong> Notificaciones del comerciante</p>
 
@@ -10807,7 +10807,7 @@ Duración: 20:07
 
 Este video promocional presenta Muyu en poco más de un minuto. Resume el modelo de negocio, que conecta a agricultores y comerciantes mediante acuerdos de producción por hitos, explica que los fondos permanecen en Escrow hasta que se verifica el avance con evidencias con GPS y hora, y muestra escenas de la aplicación móvil y de la Landing Page. Termina con la invitación a descargar la aplicación desde la Landing Page.
 
-La [Figura 236](#figura-236) muestra la portada del video About the product.
+La <a href="#figura-236">Figura 236</a> muestra la portada del video About the product.
 
 <p id="figura-236"><strong>Figura 236.</strong> Video About the product</p>
 
@@ -10822,7 +10822,7 @@ Duración: 01:18
 
 El video también está incrustado en la sección Product de la [Landing Page](https://allpatech.netlify.app/#product).
 
-La [Tabla 109](#tabla-109) presenta la pauta de secuencias de contenido del video con el inicio de cada sección.
+La <a href="#tabla-109">Tabla 109</a> presenta la pauta de secuencias de contenido del video con el inicio de cada sección.
 
 <p id="tabla-109"><strong>Tabla 109.</strong> Pauta de secuencias del video About the product</p>
 
@@ -10844,7 +10844,7 @@ La [Tabla 109](#tabla-109) presenta la pauta de secuencias de contenido del vide
 
 Este video resume el proceso de trabajo del equipo AllpaTech durante el desarrollo de Muyu. Muestra la organización con Scrum y Trello, las reuniones virtuales, las entrevistas con agricultores y comerciantes, el diseño centrado en el usuario, el desarrollo con GitHub, un fragmento de la entrevista de validación y la retrospectiva del equipo, con narración en voz en off. Al final, cada integrante presenta ante cámara las actividades que realizó, cómo contribuyó al logro del student outcome y las competencias que desarrolló.
 
-La [Figura 237](#figura-237) muestra un cuadro representativo del video About the team.
+La <a href="#figura-237">Figura 237</a> muestra un cuadro representativo del video About the team.
 
 <p id="figura-237"><strong>Figura 237.</strong> Video About the team</p>
 
@@ -10860,7 +10860,7 @@ Duración: 10:05
 
 El video también está incrustado en la sección Team de la [Landing Page](https://allpatech.netlify.app/#team).
 
-La [Tabla 110](#tabla-110) presenta la pauta de secuencias de contenido del video con el inicio de cada sección.
+La <a href="#tabla-110">Tabla 110</a> presenta la pauta de secuencias de contenido del video con el inicio de cada sección.
 
 <p id="tabla-110"><strong>Tabla 110.</strong> Pauta de secuencias del video About the team</p>
 
