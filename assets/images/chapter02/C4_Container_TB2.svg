@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <style>
+    .title{font:700 28px Arial;fill:#17351f}.h{font:700 18px Arial;fill:#17351f}.t{font:14px Arial;fill:#263b2d}.box{fill:#eef8ea;stroke:#3d7d2a;stroke-width:2}.api{fill:#d7efd0;stroke:#255c1b;stroke-width:3}.module{fill:#fff;stroke:#6b8f62;stroke-width:1.5}.ext{fill:#fff5e8;stroke:#c87924;stroke-width:2}.db{fill:#eaf2ff;stroke:#3266a8;stroke-width:2}.arrow{stroke:#45624c;stroke-width:2;fill:none;marker-end:url(#a)}
+  </style>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#45624c"/></marker></defs>
+  <text x="600" y="42" text-anchor="middle" class="title">MUYU — Arquitectura de contenedores TB2</text>
+  <rect x="55" y="110" width="250" height="105" rx="12" class="box"/><text x="180" y="145" text-anchor="middle" class="h">Aplicaciones móviles</text><text x="180" y="172" text-anchor="middle" class="t">Kotlin / Jetpack Compose</text><text x="180" y="195" text-anchor="middle" class="t">Flutter / Riverpod / GoRouter</text>
+  <rect x="55" y="270" width="250" height="95" rx="12" class="box"/><text x="180" y="305" text-anchor="middle" class="h">Persistencia local limitada</text><text x="180" y="332" text-anchor="middle" class="t">Sesión, rol, preferencias y cola offline</text>
+  <rect x="385" y="80" width="550" height="500" rx="16" class="api"/><text x="660" y="118" text-anchor="middle" class="h">API única desplegable — ASP.NET Core .NET 8</text><text x="660" y="144" text-anchor="middle" class="t">Monolito modular · DDD · CQRS · JWT · Entity Framework Core</text>
+  <rect x="420" y="180" width="210" height="80" rx="8" class="module"/><text x="525" y="212" text-anchor="middle" class="h">IAM</text><text x="525" y="238" text-anchor="middle" class="t">Usuarios y autenticación</text>
+  <rect x="690" y="180" width="210" height="80" rx="8" class="module"/><text x="795" y="212" text-anchor="middle" class="h">Parcel Management</text><text x="795" y="238" text-anchor="middle" class="t">Parcelas y catálogo</text>
+  <rect x="420" y="290" width="210" height="80" rx="8" class="module"/><text x="525" y="322" text-anchor="middle" class="h">Agreements</text><text x="525" y="348" text-anchor="middle" class="t">Acuerdos y visitas</text>
+  <rect x="690" y="290" width="210" height="80" rx="8" class="module"/><text x="795" y="322" text-anchor="middle" class="h">Escrow</text><text x="795" y="348" text-anchor="middle" class="t">Estados simulados; sin banco</text>
+  <rect x="420" y="400" width="210" height="80" rx="8" class="module"/><text x="525" y="432" text-anchor="middle" class="h">Tracking</text><text x="525" y="458" text-anchor="middle" class="t">Hitos y evidencias</text>
+  <rect x="690" y="400" width="210" height="80" rx="8" class="module"/><text x="795" y="432" text-anchor="middle" class="h">Climate Alerts</text><text x="795" y="458" text-anchor="middle" class="t">Alertas asociadas a parcelas</text>
+  <rect x="500" y="505" width="320" height="55" rx="10" class="db"/><text x="660" y="539" text-anchor="middle" class="h">SQLite en volumen persistente Railway</text>
+  <rect x="995" y="155" width="165" height="85" rx="10" class="ext"/><text x="1078" y="190" text-anchor="middle" class="h">Open-Meteo</text><text x="1078" y="216" text-anchor="middle" class="t">Pronóstico externo</text>
+  <rect x="995" y="315" width="165" height="85" rx="10" class="ext"/><text x="1078" y="350" text-anchor="middle" class="h">Swagger/OpenAPI</text><text x="1078" y="376" text-anchor="middle" class="t">Documentación pública</text>
+  <path d="M305 160 L385 160" class="arrow"/><text x="345" y="148" text-anchor="middle" class="t">HTTPS/JSON</text>
+  <path d="M180 215 L180 270" class="arrow"/><path d="M935 220 L995 200" class="arrow"/><path d="M935 350 L995 355" class="arrow"/>
+  <text x="600" y="635" text-anchor="middle" class="t">Los módulos comparten proceso y despliegue; no son microservicios independientes.</text>
+  <text x="600" y="664" text-anchor="middle" class="t">La Fake API fue un artefacto histórico y no forma parte de la configuración móvil TB2.</text>
+</svg>
