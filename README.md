@@ -681,98 +681,98 @@ La numeración de figuras y tablas inicia en el Capítulo I y abarca el contenid
 - <a href="#figura-237">Figura 237</a> — Video About the team
 - <a href="#tabla-971">Tabla 97.1</a> — Testing Commits Evidence
 ### Tablas
-- [Tabla 1](#tabla-1) — Perfiles de los integrantes del equipo
-- [Tabla 2](#tabla-2) — Competidores
-- [Tabla 3](#tabla-3) — Competidores — Tipo, Competidor, Descripción
-- [Tabla 4](#tabla-4) — ¿Por qué llevar a cabo este análisis?
-- [Tabla 5](#tabla-5) — Matriz de análisis competitivo entre Muyu y competidores directos
-- [Tabla 6](#tabla-6) — ¿Por qué llevar a cabo este análisis?
-- [Tabla 7](#tabla-7) — Matriz de análisis competitivo entre Muyu y competidores indirectos
-- [Tabla 8](#tabla-8) — Estrategias y tácticas frente a competidores — Competidor, Táctica diferenciadora, Fortaleza del rival que enfrentamos
-- [Tabla 9](#tabla-9) — Estrategias y tácticas frente a competidores — Oportunidades (O), Amenazas (A)
-- [Tabla 10](#tabla-10) — Segmento: Comerciante / Comprador — Entrevista 1 a comerciante comprador
-- [Tabla 11](#tabla-11) — Segmento: Comerciante / Comprador — Entrevista 2 a comerciante comprador
-- [Tabla 12](#tabla-12) — Segmento: Agricultor — Entrevista 3 a agricultora
-- [Tabla 13](#tabla-13) — Segmento: Agricultor — Entrevista 4 a trabajador agrícola
-- [Tabla 14](#tabla-14) — Análisis de Dispositivos Móviles y Sistemas Operativos
-- [Tabla 15](#tabla-15) — Dispositivo móvil de la Entrevista 1 (segmento Agricultor)
-- [Tabla 16](#tabla-16) — Dispositivo móvil de la Entrevista 2 (segmento Comerciante / Comprador)
-- [Tabla 17](#tabla-17) — Dispositivo móvil de la Entrevista 3 (segmento Agricultor)
-- [Tabla 18](#tabla-18) — Dispositivo móvil de la Entrevista 4 (segmento Comerciante / Comprador)
-- [Tabla 19](#tabla-19) — Matriz de tareas de usuario para los segmentos Agricultor y Comerciante / Comprador
-- [Tabla 20](#tabla-20) — Ubiquitous Language
-- [Tabla 21](#tabla-21) — Ubiquitous Language — Term, Spanish equivalent, Definition
-- [Tabla 22](#tabla-22) — User Stories — Epic ID, Título de la Epic, Descripción
-- [Tabla 23](#tabla-23) — User Stories — US01 — Registro inicial de usuario
-- [Tabla 24](#tabla-24) — User Stories — US02 — Registro de datos bancarios
-- [Tabla 25](#tabla-25) — User Stories — US03 — Publicación de nueva parcela
-- [Tabla 26](#tabla-26) — User Stories — US04 — Búsqueda y filtrado de parcelas
-- [Tabla 27](#tabla-27) — User Stories — US05 — Financiamiento directo de parcela
-- [Tabla 28](#tabla-28) — User Stories — US06 — Solicitud de visita presencial a la parcela
-- [Tabla 29](#tabla-29) — User Stories — US07 — Confirmación de acuerdo y fijación de precio tras visita presencial
-- [Tabla 30](#tabla-30) — User Stories — US08 — Registro fotográfico de evidencia
-- [Tabla 31](#tabla-31) — User Stories — US09 — Reenvío de evidencia corregida
-- [Tabla 32](#tabla-32) — User Stories — US10 — Aprobación de evidencia y orden de liberación de pago
-- [Tabla 33](#tabla-33) — User Stories — US11 — Solicitud de corrección técnica
-- [Tabla 34](#tabla-34) — User Stories — US12 — Visualización de historial de pagos
-- [Tabla 35](#tabla-35) — User Stories — US13 — Solicitud de prórroga por contingencia agrícola
-- [Tabla 36](#tabla-36) — User Stories — US14 — Recepción de alertas climáticas de riesgo
-- [Tabla 37](#tabla-37) — User Stories — US15 — Seguimiento de cronograma y avance de hitos en parcelas activas
-- [Tabla 38](#tabla-38) — User Stories — US16 — Inicio de sesión y acceso según rol
-- [Tabla 39](#tabla-39) — User Stories — US17 — Recuperación segura de contraseña
-- [Tabla 40](#tabla-40) — User Stories — US18 — Recorrido de bienvenida según el rol
-- [Tabla 41](#tabla-41) — User Stories — US19 — Consulta y actualización del perfil y preferencias
-- [Tabla 42](#tabla-42) — User Stories — US20 — Panel resumen de parcelas del agricultor
-- [Tabla 43](#tabla-43) — User Stories — US21 — Definición de financiamiento y plan de desembolsos de una parcela
-- [Tabla 44](#tabla-44) — User Stories — US22 — Consulta detallada y contacto con el agricultor
-- [Tabla 45](#tabla-45) — User Stories — US23 — Recuperación de un pago de financiamiento rechazado
-- [Tabla 46](#tabla-46) — User Stories — US24 — Registro de datos técnicos y validación de ubicación de la labor
-- [Tabla 47](#tabla-47) — User Stories — US25 — Gestión de la cola de sincronización de evidencias
-- [Tabla 48](#tabla-48) — User Stories — US26 — Recepción de alertas climáticas y recomendaciones para el agricultor
-- [Tabla 49](#tabla-49) — User Stories — US27 — Consulta del detalle y comprobante de un pago recibido
-- [Tabla 50](#tabla-50) — User Stories — US28 — Historial de financiamientos del comerciante
-- [Tabla 51](#tabla-51) — User Stories — US29 — Centro de notificaciones del comerciante
-- [Tabla 52](#tabla-52) — User Stories — US30 — Confirmación de recepción de la cosecha
-- [Tabla 53](#tabla-53) — User Stories — US31 — Registro de una incidencia en la entrega de cosecha
-- [Tabla 54](#tabla-54) — User Stories — US32 — Respuesta del agricultor a una solicitud de visita
-- [Tabla 55](#tabla-55) — User Stories — US33 — Registro de medidas tomadas ante una alerta climática
-- [Tabla 56](#tabla-56) — User Stories — US34 — Calificación del comerciante al finalizar el acuerdo
-- [Tabla 57](#tabla-57) — User Stories — US35 — Seguimiento de un pago de financiamiento en verificación
-- [Tabla 58](#tabla-58) — User Stories — TS01 — API de Autenticación y JWT
-- [Tabla 59](#tabla-59) — User Stories — TS02 — Middleware de autorización (RBAC)
-- [Tabla 60](#tabla-60) — User Stories — TS03 — Servicio de retención en Escrow
-- [Tabla 61](#tabla-61) — User Stories — TS04 — API de almacenamiento de archivos
-- [Tabla 62](#tabla-62) — User Stories — TS05 — Motor de liberación de pagos
-- [Tabla 63](#tabla-63) — User Stories — TS06 — Generador de comprobantes PDF
-- [Tabla 64](#tabla-64) — User Stories — TS07 — Webhook de riesgos climáticos
-- [Tabla 65](#tabla-65) — User Stories — TS08 — Motor de alertas meteorológicas
-- [Tabla 66](#tabla-66) — User Stories — SP01 — Evaluación de almacenamiento y sincronización offline de fotografías
-- [Tabla 67](#tabla-67) — Product Backlog
-- [Tabla 68](#tabla-68) — Product Backlog — Orden, User Story Id, Título
-- [Tabla 69](#tabla-69) — Colors
-- [Tabla 70](#tabla-70) — Typography
-- [Tabla 71](#tabla-71) — Accessibility: contrast
-- [Tabla 72](#tabla-72) — Sistemas de organización visual
-- [Tabla 73](#tabla-73) — Esquemas de categorización del contenido
-- [Tabla 74](#tabla-74) — Navegación inferior
-- [Tabla 75](#tabla-75) — Acciones principales
-- [Tabla 76](#tabla-76) — Estados
-- [Tabla 77](#tabla-77) — SEO Tags and Meta Tags
-- [Tabla 78](#tabla-78) — Searching Systems
-- [Tabla 79](#tabla-79) — Navigation Systems
-- [Tabla 80](#tabla-80) — Software Development Environment Configuration
-- [Tabla 81](#tabla-81) — Source Code Management
-- [Tabla 82](#tabla-82) — Landing Page Deployment
-- [Tabla 83](#tabla-83) — Deployment Verification
-- [Tabla 84](#tabla-84) — Sprint Planning 1
-- [Tabla 85](#tabla-85) — Aspect Leaders and Collaborators
-- [Tabla 86](#tabla-86) — Sprint Backlog 1
-- [Tabla 87](#tabla-87) — Development Evidence for Sprint Review
-- [Tabla 88](#tabla-88) — Testing Suite Evidence for Sprint Review
-- [Tabla 89](#tabla-89) — Services Documentation Evidence for Sprint Review
-- [Tabla 90](#tabla-90) — Despliegue de la Fake API mediante Render
-- [Tabla 91](#tabla-91) — Team Collaboration Insights during Sprint
-- [Tabla 92](#tabla-92) — Team Collaboration Insights during Sprint
+- <a href="#tabla-1">Tabla 1</a> — Perfiles de los integrantes del equipo
+- <a href="#tabla-2">Tabla 2</a> — Competidores
+- <a href="#tabla-3">Tabla 3</a> — Competidores — Tipo, Competidor, Descripción
+- <a href="#tabla-4">Tabla 4</a> — ¿Por qué llevar a cabo este análisis?
+- <a href="#tabla-5">Tabla 5</a> — Matriz de análisis competitivo entre Muyu y competidores directos
+- <a href="#tabla-6">Tabla 6</a> — ¿Por qué llevar a cabo este análisis?
+- <a href="#tabla-7">Tabla 7</a> — Matriz de análisis competitivo entre Muyu y competidores indirectos
+- <a href="#tabla-8">Tabla 8</a> — Estrategias y tácticas frente a competidores — Competidor, Táctica diferenciadora, Fortaleza del rival que enfrentamos
+- <a href="#tabla-9">Tabla 9</a> — Estrategias y tácticas frente a competidores — Oportunidades (O), Amenazas (A)
+- <a href="#tabla-10">Tabla 10</a> — Segmento: Comerciante / Comprador — Entrevista 1 a comerciante comprador
+- <a href="#tabla-11">Tabla 11</a> — Segmento: Comerciante / Comprador — Entrevista 2 a comerciante comprador
+- <a href="#tabla-12">Tabla 12</a> — Segmento: Agricultor — Entrevista 3 a agricultora
+- <a href="#tabla-13">Tabla 13</a> — Segmento: Agricultor — Entrevista 4 a trabajador agrícola
+- <a href="#tabla-14">Tabla 14</a> — Análisis de Dispositivos Móviles y Sistemas Operativos
+- <a href="#tabla-15">Tabla 15</a> — Dispositivo móvil de la Entrevista 1 (segmento Agricultor)
+- <a href="#tabla-16">Tabla 16</a> — Dispositivo móvil de la Entrevista 2 (segmento Comerciante / Comprador)
+- <a href="#tabla-17">Tabla 17</a> — Dispositivo móvil de la Entrevista 3 (segmento Agricultor)
+- <a href="#tabla-18">Tabla 18</a> — Dispositivo móvil de la Entrevista 4 (segmento Comerciante / Comprador)
+- <a href="#tabla-19">Tabla 19</a> — Matriz de tareas de usuario para los segmentos Agricultor y Comerciante / Comprador
+- <a href="#tabla-20">Tabla 20</a> — Ubiquitous Language
+- <a href="#tabla-21">Tabla 21</a> — Ubiquitous Language — Term, Spanish equivalent, Definition
+- <a href="#tabla-22">Tabla 22</a> — User Stories — Epic ID, Título de la Epic, Descripción
+- <a href="#tabla-23">Tabla 23</a> — User Stories — US01 — Registro inicial de usuario
+- <a href="#tabla-24">Tabla 24</a> — User Stories — US02 — Registro de datos bancarios
+- <a href="#tabla-25">Tabla 25</a> — User Stories — US03 — Publicación de nueva parcela
+- <a href="#tabla-26">Tabla 26</a> — User Stories — US04 — Búsqueda y filtrado de parcelas
+- <a href="#tabla-27">Tabla 27</a> — User Stories — US05 — Financiamiento directo de parcela
+- <a href="#tabla-28">Tabla 28</a> — User Stories — US06 — Solicitud de visita presencial a la parcela
+- <a href="#tabla-29">Tabla 29</a> — User Stories — US07 — Confirmación de acuerdo y fijación de precio tras visita presencial
+- <a href="#tabla-30">Tabla 30</a> — User Stories — US08 — Registro fotográfico de evidencia
+- <a href="#tabla-31">Tabla 31</a> — User Stories — US09 — Reenvío de evidencia corregida
+- <a href="#tabla-32">Tabla 32</a> — User Stories — US10 — Aprobación de evidencia y orden de liberación de pago
+- <a href="#tabla-33">Tabla 33</a> — User Stories — US11 — Solicitud de corrección técnica
+- <a href="#tabla-34">Tabla 34</a> — User Stories — US12 — Visualización de historial de pagos
+- <a href="#tabla-35">Tabla 35</a> — User Stories — US13 — Solicitud de prórroga por contingencia agrícola
+- <a href="#tabla-36">Tabla 36</a> — User Stories — US14 — Recepción de alertas climáticas de riesgo
+- <a href="#tabla-37">Tabla 37</a> — User Stories — US15 — Seguimiento de cronograma y avance de hitos en parcelas activas
+- <a href="#tabla-38">Tabla 38</a> — User Stories — US16 — Inicio de sesión y acceso según rol
+- <a href="#tabla-39">Tabla 39</a> — User Stories — US17 — Recuperación segura de contraseña
+- <a href="#tabla-40">Tabla 40</a> — User Stories — US18 — Recorrido de bienvenida según el rol
+- <a href="#tabla-41">Tabla 41</a> — User Stories — US19 — Consulta y actualización del perfil y preferencias
+- <a href="#tabla-42">Tabla 42</a> — User Stories — US20 — Panel resumen de parcelas del agricultor
+- <a href="#tabla-43">Tabla 43</a> — User Stories — US21 — Definición de financiamiento y plan de desembolsos de una parcela
+- <a href="#tabla-44">Tabla 44</a> — User Stories — US22 — Consulta detallada y contacto con el agricultor
+- <a href="#tabla-45">Tabla 45</a> — User Stories — US23 — Recuperación de un pago de financiamiento rechazado
+- <a href="#tabla-46">Tabla 46</a> — User Stories — US24 — Registro de datos técnicos y validación de ubicación de la labor
+- <a href="#tabla-47">Tabla 47</a> — User Stories — US25 — Gestión de la cola de sincronización de evidencias
+- <a href="#tabla-48">Tabla 48</a> — User Stories — US26 — Recepción de alertas climáticas y recomendaciones para el agricultor
+- <a href="#tabla-49">Tabla 49</a> — User Stories — US27 — Consulta del detalle y comprobante de un pago recibido
+- <a href="#tabla-50">Tabla 50</a> — User Stories — US28 — Historial de financiamientos del comerciante
+- <a href="#tabla-51">Tabla 51</a> — User Stories — US29 — Centro de notificaciones del comerciante
+- <a href="#tabla-52">Tabla 52</a> — User Stories — US30 — Confirmación de recepción de la cosecha
+- <a href="#tabla-53">Tabla 53</a> — User Stories — US31 — Registro de una incidencia en la entrega de cosecha
+- <a href="#tabla-54">Tabla 54</a> — User Stories — US32 — Respuesta del agricultor a una solicitud de visita
+- <a href="#tabla-55">Tabla 55</a> — User Stories — US33 — Registro de medidas tomadas ante una alerta climática
+- <a href="#tabla-56">Tabla 56</a> — User Stories — US34 — Calificación del comerciante al finalizar el acuerdo
+- <a href="#tabla-57">Tabla 57</a> — User Stories — US35 — Seguimiento de un pago de financiamiento en verificación
+- <a href="#tabla-58">Tabla 58</a> — User Stories — TS01 — API de Autenticación y JWT
+- <a href="#tabla-59">Tabla 59</a> — User Stories — TS02 — Middleware de autorización (RBAC)
+- <a href="#tabla-60">Tabla 60</a> — User Stories — TS03 — Servicio de retención en Escrow
+- <a href="#tabla-61">Tabla 61</a> — User Stories — TS04 — API de almacenamiento de archivos
+- <a href="#tabla-62">Tabla 62</a> — User Stories — TS05 — Motor de liberación de pagos
+- <a href="#tabla-63">Tabla 63</a> — User Stories — TS06 — Generador de comprobantes PDF
+- <a href="#tabla-64">Tabla 64</a> — User Stories — TS07 — Webhook de riesgos climáticos
+- <a href="#tabla-65">Tabla 65</a> — User Stories — TS08 — Motor de alertas meteorológicas
+- <a href="#tabla-66">Tabla 66</a> — User Stories — SP01 — Evaluación de almacenamiento y sincronización offline de fotografías
+- <a href="#tabla-67">Tabla 67</a> — Product Backlog
+- <a href="#tabla-68">Tabla 68</a> — Product Backlog — Orden, User Story Id, Título
+- <a href="#tabla-69">Tabla 69</a> — Colors
+- <a href="#tabla-70">Tabla 70</a> — Typography
+- <a href="#tabla-71">Tabla 71</a> — Accessibility: contrast
+- <a href="#tabla-72">Tabla 72</a> — Sistemas de organización visual
+- <a href="#tabla-73">Tabla 73</a> — Esquemas de categorización del contenido
+- <a href="#tabla-74">Tabla 74</a> — Navegación inferior
+- <a href="#tabla-75">Tabla 75</a> — Acciones principales
+- <a href="#tabla-76">Tabla 76</a> — Estados
+- <a href="#tabla-77">Tabla 77</a> — SEO Tags and Meta Tags
+- <a href="#tabla-78">Tabla 78</a> — Searching Systems
+- <a href="#tabla-79">Tabla 79</a> — Navigation Systems
+- <a href="#tabla-80">Tabla 80</a> — Software Development Environment Configuration
+- <a href="#tabla-81">Tabla 81</a> — Source Code Management
+- <a href="#tabla-82">Tabla 82</a> — Landing Page Deployment
+- <a href="#tabla-83">Tabla 83</a> — Deployment Verification
+- <a href="#tabla-84">Tabla 84</a> — Sprint Planning 1
+- <a href="#tabla-85">Tabla 85</a> — Aspect Leaders and Collaborators
+- <a href="#tabla-86">Tabla 86</a> — Sprint Backlog 1
+- <a href="#tabla-87">Tabla 87</a> — Development Evidence for Sprint Review
+- <a href="#tabla-88">Tabla 88</a> — Testing Suite Evidence for Sprint Review
+- <a href="#tabla-89">Tabla 89</a> — Services Documentation Evidence for Sprint Review
+- <a href="#tabla-90">Tabla 90</a> — Despliegue de la Fake API mediante Render
+- <a href="#tabla-91">Tabla 91</a> — Team Collaboration Insights during Sprint
+- <a href="#tabla-92">Tabla 92</a> — Team Collaboration Insights during Sprint
 
 ### Anexos
 - [Anexo A](#anexo-a-reporte-de-análisis-de-entrevistas-en-power-bi) — Reporte de análisis de entrevistas en Power BI
@@ -3228,7 +3228,7 @@ La <a href="#tabla-47">Tabla 47</a> presenta user stories — us25 — gestión 
     </tr>
   </tbody>
 </table>
-La [Tabla 48](#tabla-48) presenta user stories — us26 — recepción de alertas climáticas y recomendaciones para el agricultor.
+La <a href="#tabla-48">Tabla 48</a> presenta user stories — us26 — recepción de alertas climáticas y recomendaciones para el agricultor.
 
 <p id="tabla-48"><strong>Tabla 48.</strong> User Stories — US26 — Recepción de alertas climáticas y recomendaciones para el agricultor</p>
 
@@ -10815,7 +10815,7 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 9. La implementación de autenticación mediante JWT y autorización basada en roles permitió restringir las operaciones del sistema. De esta manera, cada usuario solamente puede acceder a los servicios correspondientes a su rol dentro de Muyu.
 
-10. La Fake API desplegada en Render permitió probar inicialmente la comunicación de la aplicación móvil con un servicio remoto. Esta estrategia facilitó la validación de los flujos mientras se continuaba desarrollando y estabilizando el backend principal.
+10. La Fake API en Render se usó en el **Sprint 1**. En el Sprint 2, Flutter consume el backend de Railway; el catálogo Kotlin del WI-18 sigue con carga local. El detalle de endpoints está en la Tabla 98.1. La Fake API no es el servicio de producción del AV2.
 
 11. El uso de Git y GitHub permitió mantener un historial de cambios, trabajar mediante ramas y consolidar los aportes realizados por los integrantes. Trello permitió organizar las historias de usuario y tareas de acuerdo con su estado dentro del Sprint.
 
