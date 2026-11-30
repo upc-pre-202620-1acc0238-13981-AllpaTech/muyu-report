@@ -442,244 +442,244 @@ Cada plan plantea dos metas posteriores a la graduación: una para mantener la a
 La numeración de figuras y tablas inicia en el Capítulo I y abarca el contenido de los capítulos, no la portada ni las secciones preliminares. Cada entrada enlaza con su ubicación en el informe; los anexos se referencian desde esta lista y en la sección correspondiente.
 
 ### Figuras
-- [Figura 1](#figura-1) — Lean UX Canvas de Muyu
-- [Figura 2](#figura-2) — Lean UX Canvas de Muyu
-- [Figura 3](#figura-3) — Distribución de entrevistas por segmento
-- [Figura 4](#figura-4) — Distribución de entrevistas por segmento
-- [Figura 5](#figura-5) — Distribución de entrevistados por entorno de trabajo
-- [Figura 6](#figura-6) — Distribución de entrevistados por entorno de trabajo
-- [Figura 7](#figura-7) — Hallazgos del segmento Comerciante / Comprador
-- [Figura 8](#figura-8) — Hallazgos del segmento Comerciante / Comprador
-- [Figura 9](#figura-9) — Hallazgos del segmento Agricultor
-- [Figura 10](#figura-10) — Hallazgos del segmento Agricultor
-- [Figura 11](#figura-11) — Análisis de dispositivos móviles y sistemas operativos
-- [Figura 12](#figura-12) — Análisis de dispositivos móviles y sistemas operativos
-- [Figura 13](#figura-13) — User Persona del segmento Agricultor
-- [Figura 14](#figura-14) — User Persona del segmento Comerciante / Comprador
-- [Figura 15](#figura-15) — User Journey Map - Segmento Agricultor
-- [Figura 16](#figura-16) — User Journey Map - Segmento Agricultor
-- [Figura 17](#figura-17) — User Journey Map - Segmento Comerciante / Comprador
-- [Figura 18](#figura-18) — Mapa de empatía del segmento Agricultor (Miguel Quispe)
-- [Figura 19](#figura-19) — Mapa de empatía del segmento Comerciante / Comprador (Valeria Mendoza)
-- [Figura 20](#figura-20) — Step 1 - Collect Domain Events
-- [Figura 21](#figura-21) — Step 1 - Collect Domain Events
-- [Figura 22](#figura-22) — Step 2 - Refine Domain Events
-- [Figura 23](#figura-23) — Step 3 - Track Causes
-- [Figura 24](#figura-24) — Impact Mapping - Agricultor — Impact map agricultor
-- [Figura 25](#figura-25) — Impact Mapping agricultor
-- [Figura 26](#figura-26) — Impact map comerciante
-- [Figura 27](#figura-27) — Product Backlog
-- [Figura 28](#figura-28) — Paso 1: Mapeo y Descomposición del Timeline de Procesos — discovery 01
-- [Figura 29](#figura-29) — Mapeo y Descomposición del Timeline de Procesos
-- [Figura 30](#figura-30) — Paso 2: Delimitación Preliminar e Identificación de Eventos Pivote — discovery 02
-- [Figura 31](#figura-31) — Delimitación Preliminar e Identificación de Eventos Pivote
-- [Figura 32](#figura-32) — Paso 3: Consolidación e Interconexión de Bounded Contexts — discovery 03
-- [Figura 33](#figura-33) — Consolidación e Interconexión de Bounded Contexts
-- [Figura 34](#figura-34) — Vista 1: Registro, Catálogo y Contratación — flows 01
-- [Figura 35](#figura-35) — Vista 1: Registro, Catálogo y Contratación — flows 01
-- [Figura 36](#figura-36) — Vista 2: Custodia Escrow y Trabajo de Campo — flows 02
-- [Figura 37](#figura-37) — Vista 2: Custodia Escrow y Trabajo de Campo — flows 02
-- [Figura 38](#figura-38) — Vista 3: Auditoría, Desembolso y Clima — flows 03
-- [Figura 39](#figura-39) — Vista 3: Auditoría, Desembolso y Clima — flows 03
-- [Figura 40](#figura-40) — Custodia de Fondos en Escrow (Core Domain) — bounded 03
-- [Figura 41](#figura-41) — Custodia de Fondos en Escrow (Core Domain) — bounded 03
-- [Figura 42](#figura-42) — Ejecución Agrícola y Evidencias (Core Domain) — bounded 04
-- [Figura 43](#figura-43) — Ejecución Agrícola y Evidencias (Core Domain) — bounded 04
-- [Figura 44](#figura-44) — Financiamiento y Contratación (Supporting Domain) — bounded 02
-- [Figura 45](#figura-45) — Financiamiento y Contratación (Supporting Domain) — bounded 02
-- [Figura 46](#figura-46) — Gestión y Aprobación de Parcelas (Supporting Domain) — bounded 01
-- [Figura 47](#figura-47) — Gestión y Aprobación de Parcelas (Supporting Domain) — bounded 01
-- [Figura 48](#figura-48) — Monitoreo Climático y Riesgos (Generic Domain) — bounded 05
-- [Figura 49](#figura-49) — Monitoreo Climático y Riesgos (Generic Domain) — bounded 05
-- [Figura 50](#figura-50) — Gestión de Usuarios (Generic Domain) — bounded 06
-- [Figura 51](#figura-51) — Gestión de Usuarios (Generic Domain) — bounded 06
-- [Figura 52](#figura-52) — Context Mapping — context
-- [Figura 53](#figura-53) — Software Architecture Context Level Diagrams — context level
-- [Figura 54](#figura-54) — Software Architecture Container Level Diagrams — container level
-- [Figura 55](#figura-55) — Software Architecture Deployment Diagrams — deployment level
-- [Figura 56](#figura-56) — Bounded Context Software Architecture Component Level Diagrams — level diagrams contract parcel
-- [Figura 57](#figura-57) — Bounded Context Domain Layer Class Diagrams — class diagram contract parcel
-- [Figura 58](#figura-58) — Bounded Context Database Design Diagram — db diagram contract parcel
-- [Figura 59](#figura-59) — Bounded Context Software Architecture Component Level Diagrams — level diagrams contract financiamiento
-- [Figura 60](#figura-60) — Bounded Context Domain Layer Class Diagrams — class diagram contract financiamiento
-- [Figura 61](#figura-61) — Bounded Context Database Design Diagram — db diagram contract financiamiento
-- [Figura 62](#figura-62) — Bounded Context Software Architecture Component Level Diagrams — level diagrams contract escrow
-- [Figura 63](#figura-63) — Bounded Context Domain Layer Class Diagrams — class diagram contract escrow
-- [Figura 64](#figura-64) — Bounded Context Database Design Diagram — db diagram contract escrow
-- [Figura 65](#figura-65) — Bounded Context Software Architecture Component Level Diagrams — level diagrams contract milestones
-- [Figura 66](#figura-66) — Bounded Context Domain Layer Class Diagrams
-- [Figura 67](#figura-67) — Bounded Context Database Design Diagram
-- [Figura 68](#figura-68) — Bounded Context Software Architecture Component Level Diagrams — level diagrams contract climate
-- [Figura 69](#figura-69) — Bounded Context Domain Layer Class Diagrams
-- [Figura 70](#figura-70) — Bounded Context Database Design Diagram — db diagram contract climate
-- [Figura 71](#figura-71) — Bounded Context Software Architecture Component Level Diagrams — level diagrams iam
-- [Figura 72](#figura-72) — Bounded Context Domain Layer Class Diagrams
-- [Figura 73](#figura-73) — Bounded Context Database Design Diagram
-- [Figura 74](#figura-74) — Logo horizontal de Muyu
-- [Figura 75](#figura-75) — Asistente visual de Muyu
-- [Figura 76](#figura-76) — Asistente de autenticación de Muyu
-- [Figura 77](#figura-77) — Colors
-- [Figura 78](#figura-78) — Iconographies
-- [Figura 79](#figura-79) — Typography
-- [Figura 80](#figura-80) — Spacing and shape
-- [Figura 81](#figura-81) — Core components
-- [Figura 82](#figura-82) — Tone of Communication
-- [Figura 83](#figura-83) — Accessibility: contrast
-- [Figura 84](#figura-84) — Layout grid de la Landing Page de Muyu
-- [Figura 85](#figura-85) — Layout grid de la aplicación móvil de Muyu
-- [Figura 86](#figura-86) — Navbar farmers
-- [Figura 87](#figura-87) — Navbar merchants
-- [Figura 88](#figura-88) — Registrar evidencia
-- [Figura 89](#figura-89) — Publicar parcela
-- [Figura 90](#figura-90) — Financiar parcela
-- [Figura 91](#figura-91) — Revisar-hito
-- [Figura 92](#figura-92) — Solicitar visita
-- [Figura 93](#figura-93) — Hero
-- [Figura 94](#figura-94) — About Muyu
-- [Figura 95](#figura-95) — Core Features
-- [Figura 96](#figura-96) — Production Plans
-- [Figura 97](#figura-97) — How It Works
-- [Figura 98](#figura-98) — Payments
-- [Figura 99](#figura-99) — For Farmers and Merchants
-- [Figura 100](#figura-100) — Frequently Asked Questions
-- [Figura 101](#figura-101) — Testimonials
-- [Figura 102](#figura-102) — Call to Action
-- [Figura 103](#figura-103) — Contact
-- [Figura 104](#figura-104) — Footer
-- [Figura 105](#figura-105) — Footer
-- [Figura 106](#figura-106) — Footer
-- [Figura 107](#figura-107) — Footer
-- [Figura 108](#figura-108) — Footer
-- [Figura 109](#figura-109) — Footer
-- [Figura 110](#figura-110) — Footer
-- [Figura 111](#figura-111) — Footer
-- [Figura 112](#figura-112) — Footer
-- [Figura 113](#figura-113) — Footer
-- [Figura 114](#figura-114) — Footer
-- [Figura 115](#figura-115) — Footer
-- [Figura 116](#figura-116) — Mock-up completo de la Landing Page de Muyu en versión desktop
-- [Figura 117](#figura-117) — Mock-up desktop del Hero de Muyu
-- [Figura 118](#figura-118) — Mock-up desktop de la introducción al funcionamiento de Muyu
-- [Figura 119](#figura-119) — Mock-up desktop de las funciones principales de Muyu
-- [Figura 120](#figura-120) — Principios principales del funcionamiento de Muyu
-- [Figura 121](#figura-121) — Mock-up desktop de los planes de producción de Muyu
-- [Figura 122](#figura-122) — Mock-up desktop del proceso general de Muyu
-- [Figura 123](#figura-123) — Mock-up desktop del funcionamiento de los pagos por hitos en Muyu
-- [Figura 124](#figura-124) — Mock-up desktop de las capacidades de Muyu para agricultores y comerciantes
-- [Figura 125](#figura-125) — Mock-up desktop de la sección de preguntas frecuentes de Muyu
-- [Figura 126](#figura-126) — Mock-up desktop: sección de preguntas frecuentes
-- [Figura 127](#figura-127) — Mock-up desktop del componente destinado a testimonios
-- [Figura 128](#figura-128) — Mock-up desktop de la llamada a la acción de Muyu
-- [Figura 129](#figura-129) — Mock-up desktop del formulario de contacto de Muyu
-- [Figura 130](#figura-130) — Mock-up desktop del Footer de Muyu
-- [Figura 131](#figura-131) — Hero
-- [Figura 132](#figura-132) — About Muyu
-- [Figura 133](#figura-133) — Core Features
-- [Figura 134](#figura-134) — Production Plans
-- [Figura 135](#figura-135) — How It Works
-- [Figura 136](#figura-136) — Payments
-- [Figura 137](#figura-137) — For Farmers and Merchants
-- [Figura 138](#figura-138) — Frequently Asked Questions
-- [Figura 139](#figura-139) — Testimonials
-- [Figura 140](#figura-140) — Call to Action
-- [Figura 141](#figura-141) — Contact
-- [Figura 142](#figura-142) — Footer
-- [Figura 143](#figura-143) — Wireframe Agricultor Home
-- [Figura 144](#figura-144) — Wireframe Agricultor Plot
-- [Figura 145](#figura-145) — Wireframe Agricultor Sync
-- [Figura 146](#figura-146) — Wireframe Agricultor Payment
-- [Figura 147](#figura-147) — Wireframe Agricultor Profile
-- [Figura 148](#figura-148) — Wireframe Agricultor Estado
-- [Figura 149](#figura-149) — Wireframe Comerciante Catalogo
-- [Figura 150](#figura-150) — Wireframe Comerciante Plot
-- [Figura 151](#figura-151) — Wireframe Comerciante Payment
-- [Figura 152](#figura-152) — Wireframe Comerciante Notifications
-- [Figura 153](#figura-153) — Wireframe Comerciante Profile
-- [Figura 154](#figura-154) — Wireframe Comerciante Estado
-- [Figura 155](#figura-155) — AGRICULTOR / Gestión de parcelas, visitas, prórrogas y alertas
-- [Figura 156](#figura-156) — AGRICULTOR / Gestión de parcelas, visitas, prórrogas y alertas
-- [Figura 157](#figura-157) — AGRICULTOR / Gestión de parcelas, visitas, prórrogas y alertas
-- [Figura 158](#figura-158) — AGRICULTOR / Gestión de parcelas, visitas, prórrogas y alertas
-- [Figura 159](#figura-159) — AGRICULTOR / Publicación de parcelas y registro de evidencias
-- [Figura 160](#figura-160) — AGRICULTOR / Publicación de parcelas y registro de evidencias
-- [Figura 161](#figura-161) — AGRICULTOR / Publicación de parcelas y registro de evidencias
-- [Figura 162](#figura-162) — AGRICULTOR / Publicación de parcelas y registro de evidencias
-- [Figura 163](#figura-163) — AGRICULTOR / Publicación de parcelas y registro de evidencias
-- [Figura 164](#figura-164) — AGRICULTOR / Publicación de parcelas y registro de evidencias
-- [Figura 165](#figura-165) — AGRICULTOR / Sincronización de evidencias sin conexión
-- [Figura 166](#figura-166) — AGRICULTOR / Historial y detalle de pagos
-- [Figura 167](#figura-167) — AGRICULTOR / Perfil, soporte, seguridad y cierre del contrato
-- [Figura 168](#figura-168) — AGRICULTOR / Perfil, soporte, seguridad y cierre del contrato
-- [Figura 169](#figura-169) — AGRICULTOR / Perfil, soporte, seguridad y cierre del contrato
-- [Figura 170](#figura-170) — COMERCIANTE / Búsqueda, financiamiento y visita a parcelas
-- [Figura 171](#figura-171) — COMERCIANTE / Búsqueda, financiamiento y visita a parcelas
-- [Figura 172](#figura-172) — COMERCIANTE / Búsqueda, financiamiento y visita a parcelas
-- [Figura 173](#figura-173) — COMERCIANTE / Búsqueda, financiamiento y visita a parcelas
-- [Figura 174](#figura-174) — COMERCIANTE / Riesgo climático y revisión de evidencias
-- [Figura 175](#figura-175) — COMERCIANTE / Riesgo climático y revisión de evidencias
-- [Figura 176](#figura-176) — COMERCIANTE / Riesgo climático y revisión de evidencias
-- [Figura 177](#figura-177) — COMERCIANTE / Riesgo climático y revisión de evidencias
-- [Figura 178](#figura-178) — COMERCIANTE / Riesgo climático y revisión de evidencias
-- [Figura 179](#figura-179) — COMERCIANTE / Notificaciones, entrega de cosecha e incidencias
-- [Figura 180](#figura-180) — COMERCIANTE / Notificaciones, entrega de cosecha e incidencias
-- [Figura 181](#figura-181) — COMERCIANTE / Historial de desembolsos y solicitudes de prórroga
-- [Figura 182](#figura-182) — COMERCIANTE / Perfil, preferencias y recuperación de contraseña
-- [Figura 183](#figura-183) — COMERCIANTE / Perfil, preferencias y recuperación de contraseña
-- [Figura 184](#figura-184) — Video del prototipo interactivo de la aplicación móvil Muyu
-- [Figura 185](#figura-185) — Prototipo interactivo de la aplicación móvil Muyu
-- [Figura 186](#figura-186) — Sprint Backlog 1 en Trello
-- [Figura 187](#figura-187) — Compilación exitosa de la aplicación móvil
-- [Figura 188](#figura-188) — Prueba funcional del flujo de autenticación
-- [Figura 189](#figura-189) — Prueba de disponibilidad de la Fake API
-- [Figura 190](#figura-190) — Prueba funcional de la Landing Page
-- [Figura 191](#figura-191) — Ejecución de la Landing Page de Muyu
-- [Figura 192](#figura-192) — Ejecución del registro de usuario en Muyu
-- [Figura 193](#figura-193) — Ejecución del inicio de sesión en Muyu
-- [Figura 194](#figura-194) — Ejecución del recorrido de bienvenida
-- [Figura 195](#figura-195) — Ejecución de una parcela publicada por el agricultor
-- [Figura 196](#figura-196) — Selección de un hito agrícola
-- [Figura 197](#figura-197) — Ejecución de la aplicación para el comerciante
-- [Figura 198](#figura-198) — Ejecución del perfil y cierre de sesión
-- [Figura 199](#figura-199) — Panel principal de la Fake API desplegada en Render
-- [Figura 200](#figura-200) — Usuarios registrados en la Fake API
-- [Figura 201](#figura-201) — Parcelas registradas en la Fake API
-- [Figura 202](#figura-202) — Panel principal de la Fake API desplegada en Render
-- [Figura 203](#figura-203) — Usuarios registrados en la Fake API
-- [Figura 204](#figura-204) — Parcelas registradas en la Fake API
-- [Figura 205](#figura-205) — Prueba funcional de la Landing Page
-- [Figura 206](#figura-206) — Prueba de disponibilidad de la Fake API
-- [Figura 207](#figura-207) — Prueba de disponibilidad de la Fake API
-- [Figura 208](#figura-208) — Compilación exitosa de la aplicación móvil
-- [Figura 209](#figura-209) — Archivo APK generado desde Android Studio
-- [Figura 210](#figura-210) — Contribuciones del equipo en el repositorio del reporte
-- [Figura 211](#figura-211) — Contribuciones en el repositorio de la Landing Page
-- [Figura 212](#figura-212) — Historial de commits de la aplicación móvil
-- [Figura 213](#figura-213) — Tablero de seguimiento del Sprint 1
-- [Figura 214](#figura-214) — Reunión del equipo para la revisión de parcelas
-- [Figura 215](#figura-215) — Sprint Backlog 2 en Trello
-- [Figura 216](#figura-216) — Home del agricultor con parcelas
-- [Figura 217](#figura-217) — Estado vacío del Home con una cuenta nueva
-- [Figura 218](#figura-218) — Filtro aplicado en el Home del agricultor
-- [Figura 219](#figura-219) — Estado vacío de Payments
-- [Figura 220](#figura-220) — Videos About the product y About the team en la Landing Page
-- [Figura 221](#figura-221) — GitHub Insights de la aplicación móvil en Kotlin
-- [Figura 222](#figura-222) — GitHub Contributors de la aplicación móvil en Kotlin
-- [Figura 223](#figura-223) — GitHub Insights de la aplicación Flutter
-- [Figura 224](#figura-224) — GitHub Contributors de la aplicación Flutter
-- [Figura 225](#figura-225) — GitHub Insights del backend
-- [Figura 226](#figura-226) — GitHub Contributors del backend
-- [Figura 227](#figura-227) — GitHub Insights de la Landing Page
-- [Figura 228](#figura-228) — GitHub Contributors de la Landing Page
-- [Figura 229](#figura-229) — Botón Publicar en Mis parcelas
-- [Figura 230](#figura-230) — Formulario de ubicación de la parcela
-- [Figura 231](#figura-231) — Pantalla Cuenta bancaria con billeteras digitales
-- [Figura 232](#figura-232) — Pantalla de financiamiento
-- [Figura 233](#figura-233) — Catálogo de parcelas y opciones de filtro
-- [Figura 234](#figura-234) — Notificaciones del comerciante
-- [Figura 235](#figura-235) — Video App Validation
-- [Figura 236](#figura-236) — Video About the product
-- [Figura 237](#figura-237) — Video About the team
-- [Tabla 97.1](#tabla-971) — Testing Commits Evidence
+- <a href="#figura-1">Figura 1</a> — Lean UX Canvas de Muyu
+- <a href="#figura-2">Figura 2</a> — Lean UX Canvas de Muyu
+- <a href="#figura-3">Figura 3</a> — Distribución de entrevistas por segmento
+- <a href="#figura-4">Figura 4</a> — Distribución de entrevistas por segmento
+- <a href="#figura-5">Figura 5</a> — Distribución de entrevistados por entorno de trabajo
+- <a href="#figura-6">Figura 6</a> — Distribución de entrevistados por entorno de trabajo
+- <a href="#figura-7">Figura 7</a> — Hallazgos del segmento Comerciante / Comprador
+- <a href="#figura-8">Figura 8</a> — Hallazgos del segmento Comerciante / Comprador
+- <a href="#figura-9">Figura 9</a> — Hallazgos del segmento Agricultor
+- <a href="#figura-10">Figura 10</a> — Hallazgos del segmento Agricultor
+- <a href="#figura-11">Figura 11</a> — Análisis de dispositivos móviles y sistemas operativos
+- <a href="#figura-12">Figura 12</a> — Análisis de dispositivos móviles y sistemas operativos
+- <a href="#figura-13">Figura 13</a> — User Persona del segmento Agricultor
+- <a href="#figura-14">Figura 14</a> — User Persona del segmento Comerciante / Comprador
+- <a href="#figura-15">Figura 15</a> — User Journey Map - Segmento Agricultor
+- <a href="#figura-16">Figura 16</a> — User Journey Map - Segmento Agricultor
+- <a href="#figura-17">Figura 17</a> — User Journey Map - Segmento Comerciante / Comprador
+- <a href="#figura-18">Figura 18</a> — Mapa de empatía del segmento Agricultor (Miguel Quispe)
+- <a href="#figura-19">Figura 19</a> — Mapa de empatía del segmento Comerciante / Comprador (Valeria Mendoza)
+- <a href="#figura-20">Figura 20</a> — Step 1 - Collect Domain Events
+- <a href="#figura-21">Figura 21</a> — Step 1 - Collect Domain Events
+- <a href="#figura-22">Figura 22</a> — Step 2 - Refine Domain Events
+- <a href="#figura-23">Figura 23</a> — Step 3 - Track Causes
+- <a href="#figura-24">Figura 24</a> — Impact Mapping - Agricultor — Impact map agricultor
+- <a href="#figura-25">Figura 25</a> — Impact Mapping agricultor
+- <a href="#figura-26">Figura 26</a> — Impact map comerciante
+- <a href="#figura-27">Figura 27</a> — Product Backlog
+- <a href="#figura-28">Figura 28</a> — Paso 1: Mapeo y Descomposición del Timeline de Procesos — discovery 01
+- <a href="#figura-29">Figura 29</a> — Mapeo y Descomposición del Timeline de Procesos
+- <a href="#figura-30">Figura 30</a> — Paso 2: Delimitación Preliminar e Identificación de Eventos Pivote — discovery 02
+- <a href="#figura-31">Figura 31</a> — Delimitación Preliminar e Identificación de Eventos Pivote
+- <a href="#figura-32">Figura 32</a> — Paso 3: Consolidación e Interconexión de Bounded Contexts — discovery 03
+- <a href="#figura-33">Figura 33</a> — Consolidación e Interconexión de Bounded Contexts
+- <a href="#figura-34">Figura 34</a> — Vista 1: Registro, Catálogo y Contratación — flows 01
+- <a href="#figura-35">Figura 35</a> — Vista 1: Registro, Catálogo y Contratación — flows 01
+- <a href="#figura-36">Figura 36</a> — Vista 2: Custodia Escrow y Trabajo de Campo — flows 02
+- <a href="#figura-37">Figura 37</a> — Vista 2: Custodia Escrow y Trabajo de Campo — flows 02
+- <a href="#figura-38">Figura 38</a> — Vista 3: Auditoría, Desembolso y Clima — flows 03
+- <a href="#figura-39">Figura 39</a> — Vista 3: Auditoría, Desembolso y Clima — flows 03
+- <a href="#figura-40">Figura 40</a> — Custodia de Fondos en Escrow (Core Domain) — bounded 03
+- <a href="#figura-41">Figura 41</a> — Custodia de Fondos en Escrow (Core Domain) — bounded 03
+- <a href="#figura-42">Figura 42</a> — Ejecución Agrícola y Evidencias (Core Domain) — bounded 04
+- <a href="#figura-43">Figura 43</a> — Ejecución Agrícola y Evidencias (Core Domain) — bounded 04
+- <a href="#figura-44">Figura 44</a> — Financiamiento y Contratación (Supporting Domain) — bounded 02
+- <a href="#figura-45">Figura 45</a> — Financiamiento y Contratación (Supporting Domain) — bounded 02
+- <a href="#figura-46">Figura 46</a> — Gestión y Aprobación de Parcelas (Supporting Domain) — bounded 01
+- <a href="#figura-47">Figura 47</a> — Gestión y Aprobación de Parcelas (Supporting Domain) — bounded 01
+- <a href="#figura-48">Figura 48</a> — Monitoreo Climático y Riesgos (Generic Domain) — bounded 05
+- <a href="#figura-49">Figura 49</a> — Monitoreo Climático y Riesgos (Generic Domain) — bounded 05
+- <a href="#figura-50">Figura 50</a> — Gestión de Usuarios (Generic Domain) — bounded 06
+- <a href="#figura-51">Figura 51</a> — Gestión de Usuarios (Generic Domain) — bounded 06
+- <a href="#figura-52">Figura 52</a> — Context Mapping — context
+- <a href="#figura-53">Figura 53</a> — Software Architecture Context Level Diagrams — context level
+- <a href="#figura-54">Figura 54</a> — Software Architecture Container Level Diagrams — container level
+- <a href="#figura-55">Figura 55</a> — Software Architecture Deployment Diagrams — deployment level
+- <a href="#figura-56">Figura 56</a> — Bounded Context Software Architecture Component Level Diagrams — level diagrams contract parcel
+- <a href="#figura-57">Figura 57</a> — Bounded Context Domain Layer Class Diagrams — class diagram contract parcel
+- <a href="#figura-58">Figura 58</a> — Bounded Context Database Design Diagram — db diagram contract parcel
+- <a href="#figura-59">Figura 59</a> — Bounded Context Software Architecture Component Level Diagrams — level diagrams contract financiamiento
+- <a href="#figura-60">Figura 60</a> — Bounded Context Domain Layer Class Diagrams — class diagram contract financiamiento
+- <a href="#figura-61">Figura 61</a> — Bounded Context Database Design Diagram — db diagram contract financiamiento
+- <a href="#figura-62">Figura 62</a> — Bounded Context Software Architecture Component Level Diagrams — level diagrams contract escrow
+- <a href="#figura-63">Figura 63</a> — Bounded Context Domain Layer Class Diagrams — class diagram contract escrow
+- <a href="#figura-64">Figura 64</a> — Bounded Context Database Design Diagram — db diagram contract escrow
+- <a href="#figura-65">Figura 65</a> — Bounded Context Software Architecture Component Level Diagrams — level diagrams contract milestones
+- <a href="#figura-66">Figura 66</a> — Bounded Context Domain Layer Class Diagrams
+- <a href="#figura-67">Figura 67</a> — Bounded Context Database Design Diagram
+- <a href="#figura-68">Figura 68</a> — Bounded Context Software Architecture Component Level Diagrams — level diagrams contract climate
+- <a href="#figura-69">Figura 69</a> — Bounded Context Domain Layer Class Diagrams
+- <a href="#figura-70">Figura 70</a> — Bounded Context Database Design Diagram — db diagram contract climate
+- <a href="#figura-71">Figura 71</a> — Bounded Context Software Architecture Component Level Diagrams — level diagrams iam
+- <a href="#figura-72">Figura 72</a> — Bounded Context Domain Layer Class Diagrams
+- <a href="#figura-73">Figura 73</a> — Bounded Context Database Design Diagram
+- <a href="#figura-74">Figura 74</a> — Logo horizontal de Muyu
+- <a href="#figura-75">Figura 75</a> — Asistente visual de Muyu
+- <a href="#figura-76">Figura 76</a> — Asistente de autenticación de Muyu
+- <a href="#figura-77">Figura 77</a> — Colors
+- <a href="#figura-78">Figura 78</a> — Iconographies
+- <a href="#figura-79">Figura 79</a> — Typography
+- <a href="#figura-80">Figura 80</a> — Spacing and shape
+- <a href="#figura-81">Figura 81</a> — Core components
+- <a href="#figura-82">Figura 82</a> — Tone of Communication
+- <a href="#figura-83">Figura 83</a> — Accessibility: contrast
+- <a href="#figura-84">Figura 84</a> — Layout grid de la Landing Page de Muyu
+- <a href="#figura-85">Figura 85</a> — Layout grid de la aplicación móvil de Muyu
+- <a href="#figura-86">Figura 86</a> — Navbar farmers
+- <a href="#figura-87">Figura 87</a> — Navbar merchants
+- <a href="#figura-88">Figura 88</a> — Registrar evidencia
+- <a href="#figura-89">Figura 89</a> — Publicar parcela
+- <a href="#figura-90">Figura 90</a> — Financiar parcela
+- <a href="#figura-91">Figura 91</a> — Revisar-hito
+- <a href="#figura-92">Figura 92</a> — Solicitar visita
+- <a href="#figura-93">Figura 93</a> — Hero
+- <a href="#figura-94">Figura 94</a> — About Muyu
+- <a href="#figura-95">Figura 95</a> — Core Features
+- <a href="#figura-96">Figura 96</a> — Production Plans
+- <a href="#figura-97">Figura 97</a> — How It Works
+- <a href="#figura-98">Figura 98</a> — Payments
+- <a href="#figura-99">Figura 99</a> — For Farmers and Merchants
+- <a href="#figura-100">Figura 100</a> — Frequently Asked Questions
+- <a href="#figura-101">Figura 101</a> — Testimonials
+- <a href="#figura-102">Figura 102</a> — Call to Action
+- <a href="#figura-103">Figura 103</a> — Contact
+- <a href="#figura-104">Figura 104</a> — Footer
+- <a href="#figura-105">Figura 105</a> — Footer
+- <a href="#figura-106">Figura 106</a> — Footer
+- <a href="#figura-107">Figura 107</a> — Footer
+- <a href="#figura-108">Figura 108</a> — Footer
+- <a href="#figura-109">Figura 109</a> — Footer
+- <a href="#figura-110">Figura 110</a> — Footer
+- <a href="#figura-111">Figura 111</a> — Footer
+- <a href="#figura-112">Figura 112</a> — Footer
+- <a href="#figura-113">Figura 113</a> — Footer
+- <a href="#figura-114">Figura 114</a> — Footer
+- <a href="#figura-115">Figura 115</a> — Footer
+- <a href="#figura-116">Figura 116</a> — Mock-up completo de la Landing Page de Muyu en versión desktop
+- <a href="#figura-117">Figura 117</a> — Mock-up desktop del Hero de Muyu
+- <a href="#figura-118">Figura 118</a> — Mock-up desktop de la introducción al funcionamiento de Muyu
+- <a href="#figura-119">Figura 119</a> — Mock-up desktop de las funciones principales de Muyu
+- <a href="#figura-120">Figura 120</a> — Principios principales del funcionamiento de Muyu
+- <a href="#figura-121">Figura 121</a> — Mock-up desktop de los planes de producción de Muyu
+- <a href="#figura-122">Figura 122</a> — Mock-up desktop del proceso general de Muyu
+- <a href="#figura-123">Figura 123</a> — Mock-up desktop del funcionamiento de los pagos por hitos en Muyu
+- <a href="#figura-124">Figura 124</a> — Mock-up desktop de las capacidades de Muyu para agricultores y comerciantes
+- <a href="#figura-125">Figura 125</a> — Mock-up desktop de la sección de preguntas frecuentes de Muyu
+- <a href="#figura-126">Figura 126</a> — Mock-up desktop: sección de preguntas frecuentes
+- <a href="#figura-127">Figura 127</a> — Mock-up desktop del componente destinado a testimonios
+- <a href="#figura-128">Figura 128</a> — Mock-up desktop de la llamada a la acción de Muyu
+- <a href="#figura-129">Figura 129</a> — Mock-up desktop del formulario de contacto de Muyu
+- <a href="#figura-130">Figura 130</a> — Mock-up desktop del Footer de Muyu
+- <a href="#figura-131">Figura 131</a> — Hero
+- <a href="#figura-132">Figura 132</a> — About Muyu
+- <a href="#figura-133">Figura 133</a> — Core Features
+- <a href="#figura-134">Figura 134</a> — Production Plans
+- <a href="#figura-135">Figura 135</a> — How It Works
+- <a href="#figura-136">Figura 136</a> — Payments
+- <a href="#figura-137">Figura 137</a> — For Farmers and Merchants
+- <a href="#figura-138">Figura 138</a> — Frequently Asked Questions
+- <a href="#figura-139">Figura 139</a> — Testimonials
+- <a href="#figura-140">Figura 140</a> — Call to Action
+- <a href="#figura-141">Figura 141</a> — Contact
+- <a href="#figura-142">Figura 142</a> — Footer
+- <a href="#figura-143">Figura 143</a> — Wireframe Agricultor Home
+- <a href="#figura-144">Figura 144</a> — Wireframe Agricultor Plot
+- <a href="#figura-145">Figura 145</a> — Wireframe Agricultor Sync
+- <a href="#figura-146">Figura 146</a> — Wireframe Agricultor Payment
+- <a href="#figura-147">Figura 147</a> — Wireframe Agricultor Profile
+- <a href="#figura-148">Figura 148</a> — Wireframe Agricultor Estado
+- <a href="#figura-149">Figura 149</a> — Wireframe Comerciante Catalogo
+- <a href="#figura-150">Figura 150</a> — Wireframe Comerciante Plot
+- <a href="#figura-151">Figura 151</a> — Wireframe Comerciante Payment
+- <a href="#figura-152">Figura 152</a> — Wireframe Comerciante Notifications
+- <a href="#figura-153">Figura 153</a> — Wireframe Comerciante Profile
+- <a href="#figura-154">Figura 154</a> — Wireframe Comerciante Estado
+- <a href="#figura-155">Figura 155</a> — AGRICULTOR / Gestión de parcelas, visitas, prórrogas y alertas
+- <a href="#figura-156">Figura 156</a> — AGRICULTOR / Gestión de parcelas, visitas, prórrogas y alertas
+- <a href="#figura-157">Figura 157</a> — AGRICULTOR / Gestión de parcelas, visitas, prórrogas y alertas
+- <a href="#figura-158">Figura 158</a> — AGRICULTOR / Gestión de parcelas, visitas, prórrogas y alertas
+- <a href="#figura-159">Figura 159</a> — AGRICULTOR / Publicación de parcelas y registro de evidencias
+- <a href="#figura-160">Figura 160</a> — AGRICULTOR / Publicación de parcelas y registro de evidencias
+- <a href="#figura-161">Figura 161</a> — AGRICULTOR / Publicación de parcelas y registro de evidencias
+- <a href="#figura-162">Figura 162</a> — AGRICULTOR / Publicación de parcelas y registro de evidencias
+- <a href="#figura-163">Figura 163</a> — AGRICULTOR / Publicación de parcelas y registro de evidencias
+- <a href="#figura-164">Figura 164</a> — AGRICULTOR / Publicación de parcelas y registro de evidencias
+- <a href="#figura-165">Figura 165</a> — AGRICULTOR / Sincronización de evidencias sin conexión
+- <a href="#figura-166">Figura 166</a> — AGRICULTOR / Historial y detalle de pagos
+- <a href="#figura-167">Figura 167</a> — AGRICULTOR / Perfil, soporte, seguridad y cierre del contrato
+- <a href="#figura-168">Figura 168</a> — AGRICULTOR / Perfil, soporte, seguridad y cierre del contrato
+- <a href="#figura-169">Figura 169</a> — AGRICULTOR / Perfil, soporte, seguridad y cierre del contrato
+- <a href="#figura-170">Figura 170</a> — COMERCIANTE / Búsqueda, financiamiento y visita a parcelas
+- <a href="#figura-171">Figura 171</a> — COMERCIANTE / Búsqueda, financiamiento y visita a parcelas
+- <a href="#figura-172">Figura 172</a> — COMERCIANTE / Búsqueda, financiamiento y visita a parcelas
+- <a href="#figura-173">Figura 173</a> — COMERCIANTE / Búsqueda, financiamiento y visita a parcelas
+- <a href="#figura-174">Figura 174</a> — COMERCIANTE / Riesgo climático y revisión de evidencias
+- <a href="#figura-175">Figura 175</a> — COMERCIANTE / Riesgo climático y revisión de evidencias
+- <a href="#figura-176">Figura 176</a> — COMERCIANTE / Riesgo climático y revisión de evidencias
+- <a href="#figura-177">Figura 177</a> — COMERCIANTE / Riesgo climático y revisión de evidencias
+- <a href="#figura-178">Figura 178</a> — COMERCIANTE / Riesgo climático y revisión de evidencias
+- <a href="#figura-179">Figura 179</a> — COMERCIANTE / Notificaciones, entrega de cosecha e incidencias
+- <a href="#figura-180">Figura 180</a> — COMERCIANTE / Notificaciones, entrega de cosecha e incidencias
+- <a href="#figura-181">Figura 181</a> — COMERCIANTE / Historial de desembolsos y solicitudes de prórroga
+- <a href="#figura-182">Figura 182</a> — COMERCIANTE / Perfil, preferencias y recuperación de contraseña
+- <a href="#figura-183">Figura 183</a> — COMERCIANTE / Perfil, preferencias y recuperación de contraseña
+- <a href="#figura-184">Figura 184</a> — Video del prototipo interactivo de la aplicación móvil Muyu
+- <a href="#figura-185">Figura 185</a> — Prototipo interactivo de la aplicación móvil Muyu
+- <a href="#figura-186">Figura 186</a> — Sprint Backlog 1 en Trello
+- <a href="#figura-187">Figura 187</a> — Compilación exitosa de la aplicación móvil
+- <a href="#figura-188">Figura 188</a> — Prueba funcional del flujo de autenticación
+- <a href="#figura-189">Figura 189</a> — Prueba de disponibilidad de la Fake API
+- <a href="#figura-190">Figura 190</a> — Prueba funcional de la Landing Page
+- <a href="#figura-191">Figura 191</a> — Ejecución de la Landing Page de Muyu
+- <a href="#figura-192">Figura 192</a> — Ejecución del registro de usuario en Muyu
+- <a href="#figura-193">Figura 193</a> — Ejecución del inicio de sesión en Muyu
+- <a href="#figura-194">Figura 194</a> — Ejecución del recorrido de bienvenida
+- <a href="#figura-195">Figura 195</a> — Ejecución de una parcela publicada por el agricultor
+- <a href="#figura-196">Figura 196</a> — Selección de un hito agrícola
+- <a href="#figura-197">Figura 197</a> — Ejecución de la aplicación para el comerciante
+- <a href="#figura-198">Figura 198</a> — Ejecución del perfil y cierre de sesión
+- <a href="#figura-199">Figura 199</a> — Panel principal de la Fake API desplegada en Render
+- <a href="#figura-200">Figura 200</a> — Usuarios registrados en la Fake API
+- <a href="#figura-201">Figura 201</a> — Parcelas registradas en la Fake API
+- <a href="#figura-202">Figura 202</a> — Panel principal de la Fake API desplegada en Render
+- <a href="#figura-203">Figura 203</a> — Usuarios registrados en la Fake API
+- <a href="#figura-204">Figura 204</a> — Parcelas registradas en la Fake API
+- <a href="#figura-205">Figura 205</a> — Prueba funcional de la Landing Page
+- <a href="#figura-206">Figura 206</a> — Prueba de disponibilidad de la Fake API
+- <a href="#figura-207">Figura 207</a> — Prueba de disponibilidad de la Fake API
+- <a href="#figura-208">Figura 208</a> — Compilación exitosa de la aplicación móvil
+- <a href="#figura-209">Figura 209</a> — Archivo APK generado desde Android Studio
+- <a href="#figura-210">Figura 210</a> — Contribuciones del equipo en el repositorio del reporte
+- <a href="#figura-211">Figura 211</a> — Contribuciones en el repositorio de la Landing Page
+- <a href="#figura-212">Figura 212</a> — Historial de commits de la aplicación móvil
+- <a href="#figura-213">Figura 213</a> — Tablero de seguimiento del Sprint 1
+- <a href="#figura-214">Figura 214</a> — Reunión del equipo para la revisión de parcelas
+- <a href="#figura-215">Figura 215</a> — Sprint Backlog 2 en Trello
+- <a href="#figura-216">Figura 216</a> — Home del agricultor con parcelas
+- <a href="#figura-217">Figura 217</a> — Estado vacío del Home con una cuenta nueva
+- <a href="#figura-218">Figura 218</a> — Filtro aplicado en el Home del agricultor
+- <a href="#figura-219">Figura 219</a> — Estado vacío de Payments
+- <a href="#figura-220">Figura 220</a> — Videos About the product y About the team en la Landing Page
+- <a href="#figura-221">Figura 221</a> — GitHub Insights de la aplicación móvil en Kotlin
+- <a href="#figura-222">Figura 222</a> — GitHub Contributors de la aplicación móvil en Kotlin
+- <a href="#figura-223">Figura 223</a> — GitHub Insights de la aplicación Flutter
+- <a href="#figura-224">Figura 224</a> — GitHub Contributors de la aplicación Flutter
+- <a href="#figura-225">Figura 225</a> — GitHub Insights del backend
+- <a href="#figura-226">Figura 226</a> — GitHub Contributors del backend
+- <a href="#figura-227">Figura 227</a> — GitHub Insights de la Landing Page
+- <a href="#figura-228">Figura 228</a> — GitHub Contributors de la Landing Page
+- <a href="#figura-229">Figura 229</a> — Botón Publicar en Mis parcelas
+- <a href="#figura-230">Figura 230</a> — Formulario de ubicación de la parcela
+- <a href="#figura-231">Figura 231</a> — Pantalla Cuenta bancaria con billeteras digitales
+- <a href="#figura-232">Figura 232</a> — Pantalla de financiamiento
+- <a href="#figura-233">Figura 233</a> — Catálogo de parcelas y opciones de filtro
+- <a href="#figura-234">Figura 234</a> — Notificaciones del comerciante
+- <a href="#figura-235">Figura 235</a> — Video App Validation
+- <a href="#figura-236">Figura 236</a> — Video About the product
+- <a href="#figura-237">Figura 237</a> — Video About the team
+- <a href="#tabla-971">Tabla 97.1</a> — Testing Commits Evidence
 ### Tablas
 - [Tabla 1](#tabla-1) — Perfiles de los integrantes del equipo
 - [Tabla 2](#tabla-2) — Competidores
@@ -1074,7 +1074,7 @@ La <a href="#figura-2">Figura 2</a> presenta lean ux canvas de muyu.
 
 ##### **1. Agricultor (Proveedor del Servicio / Agro-Service Provider)**
 
-Este segmento está conformado inicialmente por jóvenes agricultores que poseen, gestionan o trabajan terrenos agrícolas y participan en las diferentes etapas del cultivo. En Muyu podrán ofrecer sus parcelas, consultar sus tareas, presentar evidencias y conocer el estado de sus pagos.
+Este segmento está conformado por agricultoras y agricultores que poseen, gestionan o trabajan terrenos agrícolas y participan en las diferentes etapas del cultivo. El Needfinding y la validación del Sprint 2 mostraron que el usuario de campo no se limita a un rango joven: Lili Vera Vela, agricultora de café de 52 años en Camporredondo (Luya, Amazonas), fue la única participante del segmento Agricultor en la validación y aportó evidencia sobre señal intermitente, evidencias fotográficas y preferencia de cobro en cuenta bancaria. Por ello el segmento se define por la actividad productiva y el uso del celular en parcela, no solo por la edad.
 
 **Características demográficas:**
 
@@ -1101,6 +1101,7 @@ Este segmento comprende comerciantes, distribuidores, propietarios de restaurant
 
 - **Edad:** Entre 20 y 60 años.
 - **Ocupación:** Dueños, administradores, distribuidores o responsables de compras.
+- **Experiencia en compras agrícolas (validación Sprint 2):** Sebastián Vergara (20 años, gastronomía) evaluó Muyu con la intención de abastecer un restaurante de cocina de autor y no reportó un historial de contratos de campo; Ayrton Damian Inga (25 años) sí describió reservas por teléfono o WhatsApp y la costumbre de visitar la parcela antes de adelantar dinero; Natalia Román Cruz (21 años) revisó el catálogo y el Escrow como compradora potencial, sin operar aún un acuerdo agrícola propio. Las conclusiones de comerciante se leen con ese alcance: comprensión de la app, no experiencia consolidada de compra a gran escala.
 - **Tipo de negocio:** Comercios de alimentos, restaurantes, empresas distribuidoras y supermercados.
 - **Tamaño empresarial:** Se priorizarán micro y pequeñas empresas con decisiones de compra directas.
 - **Acceso tecnológico:** Utilizan teléfonos móviles para comunicarse, revisar operaciones y administrar sus compras.
@@ -10371,6 +10372,17 @@ En esta sección se registran las entrevistas de validación realizadas al final
 
 La aplicación todavía no se encuentra publicada en una tienda de aplicaciones. Por ello, las sesiones se realizan por Google Meet: el entrevistador comparte la pantalla del emulador y el entrevistado indica en voz alta dónde tocar o qué escribir, como si tuviera el celular en la mano. Antes de cada acción se le pregunta qué espera que ocurra y, después, si el resultado era el esperado. Para los datos de tarjetas y cuentas bancarias se usan únicamente datos de prueba.
 
+**Limitaciones del método.** Este protocolo permite explorar comprensión, vocabulario y navegación, pero **no** permite concluir sobre la interacción táctil real, el uso de la cámara, el GPS en parcela ni el comportamiento con señal intermitente. Las conclusiones de usabilidad se limitan a la comprensión verbal del flujo. El equipo debe complementar más adelante con pruebas en dispositivos físicos, en campo y con conectividad real.
+
+**Escala de evaluación.** El protocolo usa únicamente **1 a 5**. Las respuestas se reportan así:
+
+| Participante | Respuesta original | Valor usado para comparar (1–5) |
+|---|---|---|
+| Lili Vera Vela | 4 de 5 | 4 |
+| Ayrton Damian Inga | 4 de 5 (facilidad); 3 de 5 (confianza) | 4 y 3 |
+| Natalia Román Cruz | 4.5 de 5 (facilidad); 4 de 5 (confianza) | 4.5 y 4 |
+| Sebastián Vergara | 7 u 8 sobre 10 | **4 de 5** (se toma 8/10 ≈ 4/5; no se promedia 10 con 5) |
+
 Cada sesión sigue la misma estructura para ambos segmentos: bienvenida y consentimiento para grabar, preguntas de contexto, tareas en la aplicación, preguntas posteriores a las tareas, escalas de evaluación y cierre.
 
 #### Segmento Agricultor
@@ -10456,9 +10468,9 @@ La <a href="#tabla-102">Tabla 102</a> presenta las tareas que se indican al come
 
 ### 4.3.2. Registro de Entrevistas
 
-Se realizaron cuatro entrevistas de validación: una del segmento Agricultor y tres del segmento Comerciante. Cada registro incluye los datos del entrevistado, una captura del video, el enlace del video en Google Drive con el inicio y la duración de la entrevista, y un resumen de sus principales apreciaciones sobre las tareas asignadas.
+Se realizaron cuatro entrevistas de validación: una del segmento Agricultor y tres del segmento Comerciante. Cada registro incluye los datos del entrevistado, una captura del video, el enlace del video en Google Drive con el inicio y la duración de la entrevista, y un resumen de sus principales apreciaciones sobre las tareas asignadas. Lili Vera Vela (52 años) no coincide con el rango etario de 20 a 30 años que se usó al inicio del informe; se la invitó porque es agricultora en ejercicio, ya había participado en Needfinding y usa el celular para evidencias con señal intermitente, que es el contexto de Muyu. Los comerciantes se describen en cada ficha: Sebastián (gastronomía, sin contratos de campo previos), Ayrton (reservas por teléfono/WhatsApp y visita previa a adelantos) y Natalia (compradora potencial).
 
-La [Tabla 103](#tabla-103) presenta el registro de la entrevista de validación con la agricultora Lili Vera Vela, quien también participó en las entrevistas de Needfinding. La parte del registro de la cuenta se omitió del video para proteger sus datos personales, y su teléfono y correo aparecen difuminados.
+La <a href="#tabla-103">Tabla 103</a> presenta el registro de la entrevista de validación con la agricultora Lili Vera Vela, quien también participó en las entrevistas de Needfinding. La parte del registro de la cuenta se omitió del video para proteger sus datos personales, y su teléfono y correo aparecen difuminados.
 
 <p id="tabla-103"><strong>Tabla 103.</strong> Segmento: Agricultor — Entrevista de validación 1</p>
 
@@ -10518,7 +10530,7 @@ La <a href="#tabla-104">Tabla 104</a> presenta el registro de la entrevista de v
 <tr><td><strong>Edad</strong></td><td>20 años</td><td><strong>Distrito</strong></td><td>San Juan de Lurigancho</td></tr>
 <tr><td><strong>Ocupación</strong></td><td>Trabaja en el rubro de gastronomía</td><td><strong>Fecha, inicio y duración</strong></td><td>2026-11-11, 6 minutos con 32 segundos</td></tr>
 <tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://drive.google.com/file/d/12kscPQP7XOiz939YWbS7KeuzVwrgqzUX/view?usp=sharing" target="_blank">Ver video de la entrevista en Google Drive</a></td></tr>
-<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Sebastián evaluó la Landing Page y la aplicación móvil desde el rol de comerciante. Consideró que la propuesta es colorida, didáctica, sencilla y fácil de usar; también destacó el tamaño legible de los textos, la variedad de métodos de pago y la utilidad del financiamiento de parcelas. Calificó la facilidad de uso con 7 u 8 sobre 10 e identificó el registro y la consulta de parcelas como las tareas más sencillas. La principal dificultad apareció al interpretar el progreso y los desembolsos asociados a las etapas de siembra, riego, fertilización y cosecha, por lo que recomendó explicar este flujo de una manera más comprensible, especialmente para personas mayores con menor familiaridad tecnológica. Indicó que utilizaría Muyu para abastecer un futuro restaurante de cocina de autor.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Sebastián Vergara" src="assets/images/chapter04/videos/validacion-comerciante-01.jpg" width="220"></td></tr>
+<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Sebastián evaluó la Landing Page y la aplicación móvil desde el rol de comerciante. Consideró que la propuesta es colorida, didáctica, sencilla y fácil de usar; también destacó el tamaño legible de los textos, la variedad de métodos de pago y la utilidad del financiamiento de parcelas. Calificó la facilidad de uso con 7 u 8 sobre 10 (equivalente a 4 de 5 en la escala del protocolo) e identificó el registro y la consulta de parcelas como las tareas más sencillas. La principal dificultad apareció al interpretar el progreso y los desembolsos asociados a las etapas de siembra, riego, fertilización y cosecha, por lo que recomendó explicar este flujo de una manera más comprensible, especialmente para personas mayores con menor familiaridad tecnológica. Indicó que utilizaría Muyu para abastecer un futuro restaurante de cocina de autor.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Sebastián Vergara" src="assets/images/chapter04/videos/validacion-comerciante-01.jpg" width="220"></td></tr>
 </table>
 
 La <a href="#tabla-105">Tabla 105</a> presenta el registro de la entrevista de validación 2 del segmento Comerciante.
@@ -10529,7 +10541,7 @@ La <a href="#tabla-105">Tabla 105</a> presenta el registro de la entrevista de v
 <tr><th colspan="4">Entrevista de validación #2</th></tr>
 <tr><td><strong>Nombre completo</strong></td><td colspan="3">Ayrton Damian Inga</td></tr>
 <tr><td><strong>Edad</strong></td><td>25</td><td><strong>Distrito</strong></td><td>San Juan de Lurigancho</td></tr>
-<tr><td><strong>Ocupación</strong></td><td>Comerciante</td><td><strong>Fecha, inicio y duración</strong></td><td>11/11/2026 · 15:05 - 30:00</td></tr>
+<tr><td><strong>Ocupación</strong></td><td>Comerciante</td><td><strong>Fecha, inicio y duración</strong></td><td>11/11/2026 · tramo en el compilado 15:05–20:07 (el archivo final dura 20:07; no hay minuto 30:00)</td></tr>
 <tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://drive.google.com/file/d/1fxpAkvC4cLX49EprnoG7_iBm6x2xu7df/view?usp=sharing" target="_blank">upc-pre-202620-1acc0238-13981-allpatech-validation-av2.mp4</a></td></tr>
 <tr><td colspan="2" valign="top"><strong>Resumen</strong><br>En la entrevista, el comerciante explicó que suele reservar productos por teléfono o WhatsApp y que prefiere visitar la parcela antes de adelantar dinero a un agricultor que aún no conoce. Al probar MUYU, pudo encontrar una parcela de papa, solicitar una visita y completar el financiamiento de prueba hasta obtener el comprobante.
 Su principal duda fue cómo se libera el dinero en cada etapa y qué pasa con los fondos retenidos en Escrow si hay un atraso o un desacuerdo. También sugirió filtrar las parcelas por fecha de cosecha y mostrar cuántos kilos se pueden reservar. Para aprobar un pago, valoró contar con una foto clara, la fecha y la descripción del trabajo realizado.Calificó la facilidad de uso con 4 de 5 y la confianza con 3 de 5. Probaría MUYU con un pedido pequeño y señaló como mejora prioritaria mostrar, antes de confirmar el financiamiento, cuánto pagará, cuánto quedará retenido y cuándo se liberará cada parte.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Ayrton Damian Inga" src="assets/images/chapter04/videos/validacion-comerciante-02.jpg" width="220"></td></tr>
@@ -10543,7 +10555,7 @@ La <a href="#tabla-106">Tabla 106</a> presenta el registro de la entrevista de v
 <tr><th colspan="4">Entrevista de validación #3</th></tr>
 <tr><td><strong>Nombre completo</strong></td><td colspan="3">Natalia Román Cruz</td></tr>
 <tr><td><strong>Edad</strong></td><td>21</td><td><strong>Distrito</strong></td><td>Santiago de Surco</td></tr>
-<tr><td><strong>Ocupación</strong></td><td>Comerciante</td><td><strong>Fecha, inicio y duración</strong></td><td>09/11/2026 · 10:05 - 15:05</td></tr>
+<tr><td><strong>Ocupación</strong></td><td>Comerciante</td><td><strong>Fecha, inicio y duración</strong></td><td>09/11/2026 · tramo en el compilado 10:05–15:05</td></tr>
 <tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://drive.google.com/file/d/1fxpAkvC4cLX49EprnoG7_iBm6x2xu7df/view?usp=sharing" target="_blank">upc-pre-202620-1acc0238-13981-allpatech-validation-av2.mp4</a></td></tr>
 <tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Natalia revisó la Landing Page y el recorrido de la aplicación desde el rol de comerciante. Consideró el registro sencillo y comentó que, al terminarlo, esperaba ver la pantalla de inicio con señales de las funciones disponibles. Encontró con facilidad las parcelas y propuso un filtro por fecha de cosecha. Para decidir le ayudaron el cultivo, el precio, la ubicación y el progreso, aunque le faltó información sobre el agricultor y sus técnicas. Entendió el monto total del financiamiento, pero no cuánto se libera en cada hito; aun así, la retención del dinero en Escrow le dio seguridad. Para aprobar una evidencia valoró sobre todo la fecha y la fotografía, y pidió destacar en las notificaciones las evidencias pendientes de revisión. Calificó la facilidad de uso con 4.5 de 5 y la confianza para trabajar con agricultores con 4 de 5, y sugirió conocer mejor el perfil y la experiencia de cada agricultor.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Natalia Román Cruz" src="assets/images/chapter04/videos/validacion-comerciante-03.jpg" width="220"></td></tr>
 </table>
@@ -10848,9 +10860,22 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 ## Video App Validation
 
-Este video reúne las cuatro entrevistas de validación descritas en la sección [4.3. Validation Interviews](#43-validation-interviews): Lili Vera Vela, del segmento Agricultor (00:05 - 05:05), y Sebastián Vergara (05:05 - 10:05), Natalia Román Cruz (10:05 - 15:05) y Ayrton Damian Inga (15:05 - 30:00), del segmento Comerciante. Las tres primeras duran alrededor de cinco minutos y la entrevista de Ayrton Damian Inga, realizada por Angel Guillermo Berrospi Marin, ocupa el tramo final del video. En cada tramo se observa el uso de la Landing Page y de la aplicación móvil Muyu, y las observaciones de los entrevistados sustentan la evaluación según heurísticas de la sección 4.3.3.
+El archivo `upc-pre-202620-1acc0238-13981-allpatech-validation-av2.mp4` es un **compilado recortado**. Duración del archivo: **20:07**. No es la concatenación de las entrevistas completas.
 
-La [Figura 235](#figura-235) muestra la portada del video de validación de la aplicación.
+La <a href="#tabla-111">Tabla 111</a> separa el tramo dentro del compilado de la entrevista individual, cuando existe.
+
+<p id="tabla-111"><strong>Tabla 111.</strong> Tiempos del video de validación: compilado frente a entrevistas completas</p>
+
+| Participante | Segmento | Tramo en el compilado (20:07) | Entrevista completa |
+|---|---|---|---|
+| Lili Vera Vela | Agricultor | 00:05–05:05 | El tramo del compilado (no hay otro archivo de mayor duración en esta sección) |
+| Sebastián Vergara | Comerciante | 05:05–10:05 (**5 min**, recorte) | **6:32** en Drive, enlace de la Tabla 104 |
+| Natalia Román Cruz | Comerciante | 10:05–15:05 | El tramo del compilado |
+| Ayrton Damian Inga | Comerciante | 15:05–**20:07** (no existe el minuto 30:00) | El tramo final del compilado; entrevista registrada por Angel Guillermo Berrospi Marin |
+
+En cada tramo se observa el uso de la Landing Page y de la aplicación móvil Muyu. Las observaciones sustentan la evaluación según heurísticas de la sección 4.3.3.
+
+La <a href="#figura-235">Figura 235</a> muestra la portada del video de validación de la aplicación.
 
 <p id="figura-235"><strong>Figura 235.</strong> Video App Validation</p>
 
