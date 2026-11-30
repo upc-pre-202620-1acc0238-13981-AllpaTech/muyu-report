@@ -1045,6 +1045,12 @@ Creemos que reduciremos el tiempo entre la revisión y la autorización de fondo
 
 Creemos que mejoraremos la atención de eventos importantes si agricultores y comerciantes pueden conocerlos en el momento adecuado mediante notificaciones sobre tareas, decisiones y condiciones meteorológicas.
 
+- **Indicador:** porcentaje de alertas climáticas abiertas en las 6 horas siguientes a su emisión.
+- **Línea base:** primer mes del piloto.
+- **Meta:** al menos 60 % de apertura oportuna.
+- **Periodo:** 8 semanas en temporada de heladas o lluvias.
+- **Estado al AV2:** alertas con Open-Meteo implementadas; no hay medición de apertura.
+
 ---
 #### 1.2.2.4. Lean UX Canvas
 
@@ -4355,9 +4361,9 @@ La <a href="#figura-33">Figura 33</a> presenta consolidación e interconexión d
 
 1. **Gestión y Aprobación de Parcelas (*Parcel Management Service*):** Bounded Context enfocado en el catálogo de terrenos, geolocalización por coordenadas GPS, tipo de suelo y estado de disponibilidad de la parcela.
 2. **Financiamiento y Contratación (*Agreements / Contract Service*):** Bounded Context responsable de gestionar las ofertas de abastecimiento, la negociación de volúmenes y la formalización de contratos agrícolas digitales.
-3. **Custodia de Fondos en Escrow (*Escrow & Payments Service*):** Bounded Context encargado de la integración con pasarelas financieras para la retención en garantía de capital y las órdenes de desembolso parcial por hito.
+3. **Custodia de Fondos en Escrow (*Escrow & Payments Service*):** Bounded Context que registra estados de retención y liberación por hito. En el prototipo **no hay integración con un proveedor de pagos**; Yape, Plin, tarjeta o transferencia se eligen en la interfaz y el sistema cambia el estado de la parcela (`funded`, montos de hito, comprobante PDF). No se ejecuta un cargo bancario real.
 4. **Ejecución Agrícola y Evidencias (*Tracking & Evidence Service*):** Bounded Context dedicado a la captura/sincronización offline de fotos georreferenciadas, revisión de entregables y aprobación o rechazo de hitos agrícolas.
-5. **Monitoreo Climático y Riesgos (*Alerts Management Service*):** Bounded Context encargado de la ingesta de datos desde APIs externas (OpenWeather) para la emisión y distribución de alertas climáticas preventivas.
+5. **Monitoreo Climático y Riesgos (*Alerts Management Service*):** Bounded Context encargado de la ingesta de datos climáticos y de la emisión de alertas preventivas. En el EventStorming se modeló OpenWeather; **la aplicación implementada consulta Open-Meteo**.
 
    
 #### 2.5.1.2. Domain Message Flows Modeling
@@ -4661,6 +4667,9 @@ La <a href="#figura-55">Figura 55</a> presenta software architecture deployment 
 
 
 ## 2.6. Tactical-Level Domain-Driven Design
+
+**Implementación actual (código, no diagramas).** Los bounded contexts de esta sección se ejecutan como módulos de un **monolito modular** en .NET 8 / ASP.NET Core (`Muyu.API` en Railway), persistidos con **Entity Framework Core** y SQLite. Los repositorios son interfaces `I*Repository` e implementaciones sobre `DbContext`; no se usa Spring ni `JpaRepository`. El Escrow del prototipo **simula** retención y liberación con cambios de estado; no hay integración con un adquirente o pasarela de pagos. El pronóstico que consume la aplicación es **Open-Meteo**.
+
 ### 2.6.1. Bounded Context: Gestión y Aprobación de Parcelas Service
 Representa la capacidad del sistema encargada de registrar, validar espacialmente y catalogar las parcelas agrícolas. Su propósito es asegurar que los terrenos cuenten con georreferenciación GPS válida antes de ser publicados en el catálogo público para su financiamiento. La entidad principal es `Parcel`, la cual concentra las reglas de negocio del terreno y sus límites geográficos.
 #### 2.6.1.1. Domain Layer
@@ -4696,7 +4705,7 @@ Coordina los flujos de alta de terrenos y consultas de catálogo.
 
 Gestiona la persistencia espacial y la integración con validadores de mapas.
 
-* **Repositories:** `ParcelRepository` (extiende JpaRepository o similar con soporte espacial), `GPSBoundaryRepository`.
+* **Repositories:** `IParcelRepository` / `ParcelRepository` (Entity Framework Core, `DbContext` de `Muyu.API`), `GPSBoundaryRepository`.
 * **Adapters:** `GeospatialValidationAdapter` (comunicación REST con servicios de mapas satelitales).
 * **Persistencia:** Tablas `parcels` y `parcel_boundaries` con llaves foráneas y restricciones de integridad.
 
@@ -4765,7 +4774,7 @@ Coordina los flujos de creación, negociación y firma digital de los acuerdos c
 #### 2.6.2.4. Infrastructure Layer
 Gestiona la persistencia de los contratos y la publicación de eventos al bus de mensajes.
 
-* **Repositories:** `AgreementRepository` (extiende JpaRepository), `DisbursementPlanRepository`.
+* **Repositories:** `IAgreementRepository` / `AgreementRepository` (Entity Framework Core), `DisbursementPlanRepository`.
 * **Adapters:** `SignatureValidationAdapter` (Validación de tokens), `EventBusPublisherAdapter` (gRPC / RabbitMQ para notificar a otros Bounded Contexts).
 * **Persistencia:** Tablas `agreements` y `disbursement_plans` con llaves foráneas y restricciones de integridad.
 
@@ -4826,15 +4835,15 @@ Contiene los controladores que exponen los servicios de pagos y custodia al fron
 #### 2.6.3.3. Application Layer
 Coordina los flujos de ingreso de capital y las órdenes de desembolso progresivo.
 
-* **Command Services:** `EscrowCommandServiceImpl` (Interactúa con la pasarela para inmovilizar o transferir fondos y actualiza la bóveda).
+* **Command Services:** `EscrowCommandServiceImpl` (actualiza el saldo y el estado de la bóveda en base de datos; no llama a un adquirente).
 * **Query Services:** `EscrowQueryServiceImpl`.
 * **Flujo principal:** Al recibir confirmación del depósito inicial desde la pasarela externa, se actualiza el estado a "FUNDED". Posteriormente, al recibir el evento de un hito aprobado desde el bus de mensajes, el servicio invoca a la pasarela bancaria para realizar la transferencia al agricultor y registra un `PayoutRecord`.
 
 #### 2.6.3.4. Infrastructure Layer
 Gestiona la persistencia de los registros financieros y la integración con entidades bancarias externas.
 
-* **Repositories:** `EscrowAccountRepository` (extiende JpaRepository o similar), `PayoutRecordRepository`.
-* **Adapters:** `EscrowPaymentGatewayAdapter` (comunicación REST con la pasarela de pagos), `EventBusSubscriberAdapter` (escucha eventos de otros contextos).
+* **Repositories:** `IEscrowAccountRepository` / `EscrowAccountRepository` (Entity Framework Core), `PayoutRecordRepository`.
+* **Adapters:** no hay adaptador a pasarela de pagos en la implementación actual; el desembolso se representa con un cambio de estado y un comprobante PDF generado en el cliente.
 * **Persistencia:** Tablas `escrow_accounts` y `payout_records` con llaves foráneas y restricciones de integridad.
 
 #### 2.6.3.5. Bounded Context Software Architecture Component Level Diagrams
@@ -4899,7 +4908,7 @@ Coordina los flujos de recepción de imágenes y el proceso de revisión por par
 #### 2.6.4.4. Infrastructure Layer
 Gestiona la persistencia de las etapas, el almacenamiento de objetos binarios (imágenes) y la validación cruzada.
 
-* **Repositories:** `MilestoneRepository` (extiende JpaRepository o similar), `EvidenceRepository`.
+* **Repositories:** `IMilestoneRepository` / `MilestoneRepository` (Entity Framework Core), `EvidenceRepository`.
 * **Adapters:** `CloudStorageAdapter` (comunicación con AWS S3 / Firebase Storage para guardar imágenes en alta resolución), `SpatialValidationAdapter`.
 * **Persistencia:** Tablas `milestones` y `evidences` con llaves foráneas y restricciones de integridad.
 
@@ -4963,8 +4972,8 @@ Coordina el flujo asíncrono de evaluación de datos meteorológicos masivos.
 #### 2.6.5.4. Infrastructure Layer
 Gestiona la persistencia del historial de alertas y la integración con proveedores de clima y mensajería.
 
-* **Repositories:** `AlertHistoryRepository` (extiende JpaRepository o similar).
-* **Adapters:** `OpenWeatherApiAdapter` (comunicación HTTP con el proveedor externo), `NotificationDispatcherAdapter` (integración con Twilio/WhatsApp API).
+* **Repositories:** `IAlertHistoryRepository` / `AlertHistoryRepository` (Entity Framework Core). El pronóstico se obtiene de Open-Meteo, no de OpenWeather.
+* **Adapters:** `OpenMeteoApiAdapter` (HTTP al pronóstico de Open-Meteo desde el cliente móvil). No hay n8n ni OpenWeather en la implementación actual. Las notificaciones push/WhatsApp no están integradas; las alertas se muestran en la pestaña de clima.
 * **Persistencia:** Tabla `climate_alerts_history`.
 
 #### 2.6.5.5. Bounded Context Software Architecture Component Level Diagrams
@@ -5031,7 +5040,7 @@ Coordina los flujos de creación de cuentas, validación externa y generación d
 #### 2.6.6.4. Infrastructure Layer
 Gestiona la persistencia segura de las credenciales y las integraciones con servicios de seguridad.
 
-- **Repositories:** `UserRepository` (extiende JpaRepository o similar con soporte para búsquedas exactas por email), `RoleRepository`.
+- **Repositories:** `IUserRepository` / `UserRepository` (Entity Framework Core, búsqueda por email), `RoleRepository`. Autenticación JWT en `Muyu.API`.
 - **Adapters:** `JwtProviderAdapter` (Generación y firma de tokens JWT), `PasswordHasherAdapter` (Implementación de encriptación con BCrypt/Argon2), `IdentityProviderAdapter` (Conexión con servicios de RENIEC/SUNAT).
 - **Persistencia:** Tablas `users`, `roles` y la tabla intermedia `user_roles` con restricciones de unicidad en la columna de correo.
 
@@ -10951,6 +10960,14 @@ Render. (s. f.). *Render documentation*. Recuperado el 10 de octubre de 2026, de
 SmartBear Software. (s. f.). *Swagger documentation*. Recuperado el 10 de octubre de 2026, de https://swagger.io/docs/
 
 SQLite Consortium. (s. f.). *SQLite documentation*. Recuperado el 10 de octubre de 2026, de https://www.sqlite.org/docs.html
+
+Instituto Nacional de Estadística e Informática. (2025, 29 de septiembre). *Estadísticas de las Tecnologías de Información y Comunicación en los Hogares. II trimestre 2025* (Informe técnico). https://www.inei.gob.pe/media/MenuRecursivo/boletines/informetecnico_tics_iit25.pdf
+
+Instituto Nacional de Estadística e Informática. (2025, 29 de septiembre). *El 60,1% de los hogares tiene conexión a Internet* [Nota de prensa]. Plataforma digital única del Estado Peruano. https://www.gob.pe/institucion/inei/noticias/1254582-el-60-1-de-los-hogares-tiene-conexion-a-internet
+
+Servicio Nacional de Meteorología e Hidrología del Perú. (2010). *Atlas de heladas del Perú*. SENAMHI / FAO. https://www.senamhi.gob.pe/load/file/01404SENA-1.pdf
+
+Open-Meteo. (s. f.). *Weather Forecast API*. Recuperado el 29 de noviembre de 2026, de https://open-meteo.com/en/docs
 
 
 # Anexos
