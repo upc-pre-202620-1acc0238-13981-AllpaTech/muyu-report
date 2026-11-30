@@ -578,8 +578,8 @@ La numeración de figuras y tablas inicia en el Capítulo I y abarca el contenid
 - [Figura 102](#figura-102) — Call to Action
 - [Figura 103](#figura-103) — Contact
 - [Figura 104](#figura-104) — Footer
-- [Figura 105](#figura-105) — Footer
-- [Figura 106](#figura-106) — Footer
+- [Figura 105](#figura-105) — Encabezado
+- [Figura 106](#figura-106) — Parte media
 - [Figura 107](#figura-107) — Footer
 - [Figura 108](#figura-108) — Footer
 - [Figura 109](#figura-109) — Footer
@@ -5698,20 +5698,20 @@ La [Figura 104](#figura-104) muestra footer.
 
 - Mobile Web Browser
 
-La [Figura 105](#figura-105) muestra footer.
+La [Figura 105](#figura-105) muestra encabezado de la landing.
 
-<p id="figura-105"><strong>Figura 105.</strong> Footer</p>
+<p id="figura-105"><strong>Figura 105.</strong> Encabezado </p>
 
   <p align="center">
   <img src="assets/images/chapter03/wireframe landing page/WFLPM-1.png"
        width="100"/>
   </p>
 
-La [Figura 106](#figura-106) muestra footer.
+La [Figura 106](#figura-106) muestra parte media de la landing.
 
-<p id="figura-106"><strong>Figura 106.</strong> Footer</p>
+<p id="figura-106"><strong>Figura 106.</strong> Parte media</p>
 
-    <p align="center">
+  <p align="center">
   <img src="assets/images/chapter03/wireframe landing page/WFLPM-2.png"
        width="100"/>
   </p>
@@ -5720,7 +5720,7 @@ La [Figura 107](#figura-107) muestra footer.
 
 <p id="figura-107"><strong>Figura 107.</strong> Footer</p>
 
-    <p align="center">
+  <p align="center">
   <img src="assets/images/chapter03/wireframe landing page/WFLPM-3.png"
        width="100"/>
   </p>
@@ -5729,7 +5729,7 @@ La [Figura 108](#figura-108) muestra footer.
 
 <p id="figura-108"><strong>Figura 108.</strong> Footer</p>
 
-    <p align="center">
+  <p align="center">
   <img src="assets/images/chapter03/wireframe landing page/WFLPM-4.png"
        width="100"/>
   </p>
@@ -5738,7 +5738,7 @@ La [Figura 109](#figura-109) muestra footer.
 
 <p id="figura-109"><strong>Figura 109.</strong> Footer</p>
 
-    <p align="center">
+  <p align="center">
   <img src="assets/images/chapter03/wireframe landing page/WFLPM-4.2.png"
        width="100"/>
   </p>
@@ -5747,7 +5747,7 @@ La [Figura 110](#figura-110) muestra footer.
 
 <p id="figura-110"><strong>Figura 110.</strong> Footer</p>
 
-    <p align="center">
+  <p align="center">
   <img src="assets/images/chapter03/wireframe landing page/WFLPM-5.png"
        width="100"/>
   </p>
@@ -5756,7 +5756,7 @@ La [Figura 111](#figura-111) muestra footer.
 
 <p id="figura-111"><strong>Figura 111.</strong> Footer</p>
 
-    <p align="center">
+  <p align="center">
   <img src="assets/images/chapter03/wireframe landing page/WFLPM-6.png"
        width="100"/>
   </p>
@@ -5765,7 +5765,7 @@ La [Figura 112](#figura-112) muestra footer.
 
 <p id="figura-112"><strong>Figura 112.</strong> Footer</p>
 
-    <p align="center">
+  <p align="center">
   <img src="assets/images/chapter03/wireframe landing page/WFLPM-7.png"
        width="100"/>
   </p>
@@ -5774,7 +5774,7 @@ La [Figura 113](#figura-113) muestra footer.
 
 <p id="figura-113"><strong>Figura 113.</strong> Footer</p>
 
-    <p align="center">
+  <p align="center">
   <img src="assets/images/chapter03/wireframe landing page/WFLPM-8.png"
        width="100"/>
   </p>
@@ -5793,8 +5793,7 @@ La [Figura 115](#figura-115) muestra footer.
 <p id="figura-115"><strong>Figura 115.</strong> Footer</p>
 
   <p align="center">
-  <img src="assets/images/chapter03/wireframe landing page/WFLPM-10.png"
-       width="100"/>
+  <img src="assets/images/chapter03/wireframe landing page/WFLPM-10.png" width="100"/>
   </p>
 
   [Ver en Figma](https://www.figma.com/design/UqCTwgxtwsgNu1uqXNjGhy/MUYU-COMPLETO?node-id=494-9299&t=svsUvtulsHkjMfJ2-1)
