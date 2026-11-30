@@ -907,9 +907,9 @@ Los usuarios necesitan una aplicación móvil sencilla, con información clara y
 
 La falta de información organizada puede generar consultas adicionales, demoras en la revisión y mayor tiempo de espera para autorizar los fondos. Su impacto exacto deberá medirse mediante entrevistas y pruebas con agricultores y comerciantes.
 
-Según el INEI (2025), durante el segundo trimestre de ese año, solo el 23,6 % de los hogares rurales tenía acceso a Internet. Este dato evidencia una diferencia de acceso digital que debe considerarse al diseñar una aplicación dirigida al entorno rural.
+Según el Instituto Nacional de Estadística e Informática (INEI, 2025), durante el segundo trimestre de 2025 solo el 23,6 % de los hogares del área rural tenía acceso a Internet. Este dato evidencia una diferencia de acceso digital que debe considerarse al diseñar una aplicación dirigida al entorno rural (véase la bibliografía).
 
-Asimismo, el SENAMHI señala que las heladas pueden afectar los cultivos de acuerdo con su intensidad, duración y etapa de desarrollo. Por esta razón, una advertencia recibida fuera de tiempo reduce la posibilidad de evaluar medidas oportunas.
+Asimismo, el Servicio Nacional de Meteorología e Hidrología del Perú (SENAMHI, 2010) indica que el daño de una helada depende de su intensidad, su duración y la etapa de desarrollo del cultivo. Por esa razón, una advertencia recibida fuera de tiempo reduce la posibilidad de aplicar medidas oportunas.
 
 ---
 ### 1.2.2. Lean UX Process
@@ -919,7 +919,7 @@ Muyu busca apoyar a agricultores y comerciantes que participan en acuerdos de pr
 
 Las herramientas actuales no siempre permiten organizar este seguimiento desde el lugar donde se desarrolla el trabajo. Muyu atenderá esta necesidad mediante una aplicación móvil que reúna las tareas, reportes, observaciones y aprobaciones de ambas partes.
 
-Nuestro enfoque inicial estará en agricultores que ofrecen sus terrenos y comerciantes que financian la producción para asegurar su abastecimiento. Consideraremos que la propuesta funciona cuando aumenten los reportes entregados a tiempo y disminuyan las consultas adicionales y el tiempo de aprobación de los hitos.
+Nuestro enfoque inicial estará en agricultores que ofrecen sus terrenos y comerciantes que financian la producción para asegurar su abastecimiento. La viabilidad de producto se evaluará en dos capas: (1) funcionalidades implementadas y comprendidas en las entrevistas de validación del Sprint 2, y (2) hipótesis de resultado, que todavía no se comprueban porque no hay una línea base de campo ni un periodo de observación posterior al piloto.
 
 ---
 #### 1.2.2.2. Lean UX Assumptions
@@ -979,9 +979,17 @@ Nuestro enfoque inicial estará en agricultores que ofrecen sus terrenos y comer
 ---
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
+Cada hipótesis se comprueba con un indicador, una línea base, una meta y un periodo de observación. **Hasta el AV2 no se comprueba ninguna hipótesis de resultado:** las entrevistas del Sprint 2 miden comprensión de las pantallas, no reportes a tiempo, consultas ni horas de aprobación. La línea base se tomará en el primer mes de un piloto con al menos 10 parcelas financiadas.
+
 #### Hipótesis 1: Registro y sincronización de actividades
 
 Creemos que aumentaremos los reportes entregados a tiempo si los agricultores pueden conservar sus avances durante las fallas de conexión mediante el almacenamiento local y la sincronización automática.
+
+- **Indicador:** porcentaje de evidencias enviadas dentro de las 48 horas posteriores al hito.
+- **Línea base:** se medirá en el primer mes de uso piloto con al menos 10 parcelas financiadas.
+- **Meta:** incrementar 20 puntos porcentuales respecto de la línea base.
+- **Periodo:** 8 semanas de observación después del piloto.
+- **Estado al AV2:** funcionalidad de cola local implementada y probada en Flutter; el indicador de negocio no se midió.
 
 ---
 
@@ -989,11 +997,23 @@ Creemos que aumentaremos los reportes entregados a tiempo si los agricultores pu
 
 Creemos que reduciremos las solicitudes de aclaración si los comerciantes pueden reconocer el contexto de cada actividad mediante fotografías asociadas con su fecha, ubicación y tarea correspondiente.
 
+- **Indicador:** número de solicitudes de corrección por cada 10 evidencias enviadas.
+- **Línea base:** primer mes del piloto.
+- **Meta:** reducir al menos 30 % las solicitudes de corrección.
+- **Periodo:** 8 semanas.
+- **Estado al AV2:** captura con foto, fecha y GPS implementada; no hay medición de correcciones en campo.
+
 ---
 
 #### Hipótesis 3: Organización de tareas agrícolas
 
 Creemos que disminuirán las labores pendientes si los agricultores pueden identificar sus próximas responsabilidades mediante una agenda con actividades programadas y estados visibles.
+
+- **Indicador:** hitos pendientes vencidos / hitos planificados.
+- **Línea base:** primer ciclo de 4 hitos del piloto.
+- **Meta:** reducir 15 puntos porcentuales los hitos vencidos.
+- **Periodo:** un ciclo productivo completo.
+- **Estado al AV2:** estados de hito visibles en la app; no hay medición de atraso real.
 
 ---
 
@@ -1001,11 +1021,23 @@ Creemos que disminuirán las labores pendientes si los agricultores pueden ident
 
 Creemos que aumentará el uso frecuente de Muyu si los comerciantes pueden conocer el progreso de sus acuerdos mediante un panel que reúna los avances y las evidencias recibidas.
 
+- **Indicador:** sesiones semanales del comerciante con un acuerdo activo.
+- **Línea base:** primer mes del piloto.
+- **Meta:** al menos 2 sesiones de seguimiento por semana y por acuerdo.
+- **Periodo:** 8 semanas.
+- **Estado al AV2:** panel y catálogo implementados; no hay analítica de uso.
+
 ---
 
 #### Hipótesis 5: Aprobación de hitos
 
 Creemos que reduciremos el tiempo entre la revisión y la autorización de fondos si los comerciantes pueden confirmar el cumplimiento de cada etapa mediante un proceso de aprobación desde el teléfono.
+
+- **Indicador:** horas entre el envío de la evidencia y la decisión (aprobar o pedir corrección).
+- **Línea base:** primer mes del piloto.
+- **Meta:** mediana menor o igual a 48 horas.
+- **Periodo:** 8 semanas.
+- **Estado al AV2:** flujo de revisión implementado; la liberación de dinero es un cambio de estado simulado, no una transferencia bancaria.
 
 ---
 
@@ -10725,7 +10757,7 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 ## Conclusiones
 
-1. El desarrollo de Muyu permitió validar la viabilidad de una solución digital orientada a facilitar la conexión entre agricultores y comerciantes, centralizando procesos como el registro de parcelas, la búsqueda de financiamiento, la gestión de acuerdos, el seguimiento de hitos productivos y la presentación de evidencias.
+1. Al AV2, Muyu tiene implementados los flujos de registro, parcelas, evidencias, financiamiento simulado y alertas. Las entrevistas de validación muestran que agricultores y comerciantes **comprenden** esos flujos en un emulador guiado. Eso no equivale a comprobar las hipótesis de resultado (más reportes a tiempo, menos consultas, menos horas de aprobación): esas metas se midirán en un piloto de 8 semanas, como se definió en la sección 1.2. La evidencia actual respalda viabilidad técnica y de comprensión, no un impacto de campo ya medido.
 
 2. Las entrevistas y actividades de Needfinding permitieron identificar que los agricultores necesitan mecanismos más accesibles y transparentes para presentar sus parcelas y solicitar financiamiento. Asimismo, los comerciantes requieren información verificable sobre el terreno, el productor y el avance de cada etapa agrícola antes de comprometer sus recursos.
 
