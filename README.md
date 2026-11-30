@@ -436,6 +436,16 @@ Cada plan plantea dos metas posteriores a la graduación: una para mantener la a
       * [4.2.2.7. Services Documentation Evidence for Sprint Review](#4227-services-documentation-evidence-for-sprint-review)
       * [4.2.2.8. Software Deployment Evidence for Sprint Review](#4228-software-deployment-evidence-for-sprint-review)
       * [4.2.2.9. Team Collaboration Insights during Sprint](#4229-team-collaboration-insights-during-sprint)
+    * [4.2.3. Sprint 3](#423-sprint-3)
+      * [4.2.3.1. Sprint Planning 3](#4231-sprint-planning-3)
+      * [4.2.3.2. Aspect Leaders and Collaborators](#4232-aspect-leaders-and-collaborators)
+      * [4.2.3.3. Sprint Backlog 3](#4233-sprint-backlog-3)
+      * [4.2.3.4. Development Evidence for Sprint Review](#4234-development-evidence-for-sprint-review)
+      * [4.2.3.5. Testing Suite Evidence for Sprint Review](#4235-testing-suite-evidence-for-sprint-review)
+      * [4.2.3.6. Execution Evidence for Sprint Review](#4236-execution-evidence-for-sprint-review)
+      * [4.2.3.7. Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review)
+      * [4.2.3.8. Software Deployment Evidence for Sprint Review](#4238-software-deployment-evidence-for-sprint-review)
+      * [4.2.3.9. Team Collaboration Insights during Sprint](#4239-team-collaboration-insights-during-sprint)
   * [4.3. Validation Interviews](#43-validation-interviews)
     * [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
     * [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
@@ -786,6 +796,15 @@ La numeración de figuras y tablas inicia en el Capítulo I y abarca el contenid
 - [Tabla 90](#tabla-90) — Despliegue de la Fake API mediante Render
 - [Tabla 91](#tabla-91) — Team Collaboration Insights during Sprint
 - [Tabla 92](#tabla-92) — Team Collaboration Insights during Sprint
+- [Tabla 111](#tabla-111) — Sprint Planning 3
+- [Tabla 112](#tabla-112) — Aspect Leaders and Collaborators
+- [Tabla 113](#tabla-113) — Sprint Backlog 3
+- [Tabla 114](#tabla-114) — Development Evidence for Sprint Review
+- [Tabla 115](#tabla-115) — Testing Suite Evidence for Sprint Review
+- [Tabla 116](#tabla-116) — Testing Commits Evidence
+- [Tabla 117](#tabla-117) — Services Documentation Evidence for Sprint Review
+- [Tabla 118](#tabla-118) — Software Deployment Evidence for Sprint Review
+- [Tabla 119](#tabla-119) — Team Collaboration Insights during Sprint
 
 ### Anexos
 - [Anexo A](#anexo-a-reporte-de-análisis-de-entrevistas-en-power-bi) — Reporte de análisis de entrevistas en Power BI
@@ -10316,6 +10335,115 @@ La [Figura 228](#figura-228) muestra los Contributors del repositorio de la Land
 <p align="center"><img src="assets/images/chapter04/sprint-2/landing-contributors.png" alt="GitHub Contributors de Landing-page" width="850"/></p>
 
 En `Landing-page` la estructura y el despliegue se realizaron en octubre y, en noviembre, se incorporaron los videos About the product y About the team. Gonzalo Samuel Quintanilla Pozo y Jennifer Yamilet Riveros Vera registran 5 commits cada uno y Mel Andree Orellana Rodriguez 1.
+
+## 4.2.3. Sprint 3
+
+Esta sección reúne la planificación, el backlog y las evidencias del Sprint 3. Las tablas quedan preparadas para completar los datos de la iteración.
+
+### 4.2.3.1. Sprint Planning 3
+
+La [Tabla 111](#tabla-111) organiza la información correspondiente al Sprint Planning 3.
+
+<p id="tabla-111"><strong>Tabla 111.</strong> Sprint Planning 3</p>
+
+| Sprint #3 | |
+|---|---|
+| **Sprint Planning Background** | |
+| **Date** | |
+| **Time** | |
+| **Location** | |
+| **Prepared By** | |
+| **Attendees (to planning meeting)** | |
+| **Sprint 2 Review Summary** | |
+| **Sprint 2 Retrospective Summary** | |
+| **Sprint Goal & User Stories** | |
+| **Sprint 3 Goal** | |
+| **Sprint 3 Velocity** | |
+| **Sum of Story Points** | |
+
+### 4.2.3.2. Aspect Leaders and Collaborators
+
+La [Tabla 112](#tabla-112) presenta la asignación de líderes y colaboradores para los aspectos de esta iteración.
+
+<p id="tabla-112"><strong>Tabla 112.</strong> Aspect Leaders and Collaborators</p>
+
+| Team Member (Last Name, First Name) | GitHub Username | Mobile Application (L/C) | Services & Deployment (L/C) | Landing Page (L/C) | UI/UX & Documentation (L/C) |
+|---|---|---|---|---|---|
+|  |  |  |  |  |  |
+
+### 4.2.3.3. Sprint Backlog 3
+
+La [Tabla 113](#tabla-113) registra los work items del Sprint 3.
+
+<p id="tabla-113"><strong>Tabla 113.</strong> Sprint Backlog 3</p>
+
+| Sprint # | 3 |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| **User Story** |  | **Work-Item / Task** |  |  |  |  |  |
+| **Id** | **Title** | **Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+|  |  |  |  |  |  |  |  |
+
+### 4.2.3.4. Development Evidence for Sprint Review
+
+La [Tabla 114](#tabla-114) presenta los commits asociados al trabajo de esta iteración.
+
+<p id="tabla-114"><strong>Tabla 114.</strong> Development Evidence for Sprint Review</p>
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+|  |  |  |  |  |  |
+
+### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+La [Tabla 115](#tabla-115) resume las pruebas ejecutadas durante el Sprint 3.
+
+<p id="tabla-115"><strong>Tabla 115.</strong> Testing Suite Evidence for Sprint Review</p>
+
+| Test ID | User Story / Technical Story | Test Type | Test Scenario | Expected Result | Obtained Result | Status |
+|---|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |
+
+La [Tabla 116](#tabla-116) registra los commits de testing del Sprint 3.
+
+<p id="tabla-116"><strong>Tabla 116.</strong> Testing Commits Evidence</p>
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+|  |  |  |  |  |  |
+
+### 4.2.3.6. Execution Evidence for Sprint Review
+
+Las capturas de ejecución del Sprint 3 se incorporarán en esta sección.
+
+### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+La [Tabla 117](#tabla-117) resume los servicios y contratos relacionados con el trabajo de esta iteración.
+
+<p id="tabla-117"><strong>Tabla 117.</strong> Services Documentation Evidence for Sprint Review</p>
+
+| Component | Evidence | Expected Behavior | Sprint 3 Result |
+|---|---|---|---|
+|  |  |  |  |
+
+### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+La [Tabla 118](#tabla-118) resume la evidencia de despliegue del Sprint 3.
+
+<p id="tabla-118"><strong>Tabla 118.</strong> Software Deployment Evidence for Sprint Review</p>
+
+| Repository | Branch | Deployment or Build Artifact | Verification |
+|---|---|---|---|
+|  |  |  |  |
+
+### 4.2.3.9. Team Collaboration Insights during Sprint
+
+La [Tabla 119](#tabla-119) resume las contribuciones de la iteración.
+
+<p id="tabla-119"><strong>Tabla 119.</strong> Team Collaboration Insights during Sprint</p>
+
+| Team Member | Main Sprint 3 Contributions |
+|---|---|
+|  |  |
 
 ## 4.3. Validation Interviews
 
