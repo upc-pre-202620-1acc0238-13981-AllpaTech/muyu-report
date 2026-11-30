@@ -146,6 +146,9 @@
 | TB2 | 29-11-2026 | Orellana Rodriguez, Mel Andree | Detalle de parcela sin financiamiento igual a Kotlin (desde Inicio y desde Mis Parcelas), solicitudes de visita en pantalla completa con aceptar, rechazar y registrar resultado, y selección de hora por chips. |
 | TB2 | 30-11-2026 | Orellana Rodriguez, Mel Andree | Actualización del Registro de Versiones, Project Report Collaboration Insights y Student Outcome 7 con mis aportes de TB2. |
 | TB2 | 30-11-2026 | Quintanilla Pozo, Gonzalo Samuel | Corrección integral para Release Review: arquitectura de monolito modular .NET 8, matriz de integración backend, alcance simulado de Escrow, estado real de Flutter, Sprint 3, limitaciones de validación, criterios medibles, conclusiones, bibliografía y anexos. |
+| TB2 | 30-11-2026 | Berrospi Marin, Angel Guillermo | Actualización del Registro de Versiones. |
+| TB2 | 30-11-2026 | Berrospi Marin, Angel Guillermo | Actualización del Project Report Collaboration Insights. |
+| TB2 | 30-11-2026 | Berrospi Marin, Angel Guillermo | Desarrollo de Student Outcome 7 y cambios en el reporte. |
 </div>
 
 ## Project Report Collaboration Insights
