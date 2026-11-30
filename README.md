@@ -132,6 +132,7 @@
 | AV2 | 13-11-2026 | Riveros Vera, Jennifer Yamilet | Incorporación de las capturas de GitHub Insights y Contributors del repositorio `Muyu-app-flutter` en Team Collaboration Insights (4.2.2.9). |
 | AV2 | 13-11-2026 | Riveros Vera, Jennifer Yamilet | Evidencia de despliegue de Flutter, backend y Landing Page con la captura de los videos en la Landing (4.2.2.8), enlaces a los repositorios y GitHub Insights del backend y de la Landing Page (4.2.2.9). |
 | AV2 | 13-11-2026 | Riveros Vera, Jennifer Yamilet | Actualización del Testing Suite (4.2.2.5) con las pruebas de integración del backend y las pruebas de Flutter, y registro de los commits de testing reales en la Tabla 97.1. |
+| AV2 | 29-11-2026 | Orellana Rodriguez, Mel Andree | Corrección de observaciones de revisión (sin alterar diagramas ni portada): origen de datos por plataforma, Escrow simulado, Flutter WI-29/WI-30, cronología del Sprint 2, tiempos de validación, segmento, hipótesis medibles y bibliografía INEI/SENAMHI. |
 </div>
 
 ## Project Report Collaboration Insights
@@ -9943,6 +9944,8 @@ Como resultado del trabajo colaborativo, el equipo logró completar la primera v
 
 El Sprint 2 continuó el desarrollo de Muyu a partir de los fundamentos implementados durante el Sprint 1. El alcance se centró en la publicación y gestión de parcelas, el panel resumen del agricultor, la búsqueda y filtrado de parcelas, la consulta detallada y la definición del financiamiento asociado a cada parcela.
 
+**Cronología.** La reunión de Sprint Planning 2 se registró el **6 de noviembre de 2026**. Varios commits de `muyu-app` tienen fecha **26 a 31 de octubre de 2026**: son trabajo iniciado antes de esa reunión (continuación del Sprint 1 y adelanto de Home, evidencias, catálogo, visitas y financiamiento), no un error de fecha en la Tabla 96. Lo planificado el 6 de noviembre son las historias US03, US04, US20, US21 y US22. Lo completado en la iteración es ese trabajo de octubre más los commits de noviembre en Kotlin, Flutter y backend.
+
 ### 4.2.2.1. Sprint Planning 2
 
 La <a href="#tabla-93">Tabla 93</a> organiza la información correspondiente al Sprint Planning 2.
@@ -10026,8 +10029,8 @@ La <a href="#tabla-95">Tabla 95</a> registra los work items asociados al trabajo
 | US22 | Consulta detallada y contacto con el agricultor | WI-26 | Detalle financiado y CTA de fondeo | Mostrar el detalle restyleado de la parcela financiada y fijar las acciones de financiar o revisar evidencia por encima de la barra inferior. | 5 | Orellana, Mel Andree | Done |
 | US12 | Visualización de historial de pagos | WI-27 | Historial y detalle de pagos por parcela | Restylear el historial de pagos del agricultor y vincular el detalle y la evidencia al hito de la parcela seleccionada. | 4 | Orellana, Mel Andree | Done |
 | US03 | Publicación de nueva parcela | WI-28 | Publicación sin datos por defecto | Evitar que el flujo de publicación complete ubicación y monto con valores predeterminados y enviar solo los datos ingresados por el agricultor. | 2 | Orellana, Mel Andree | Done |
-| US22 | Consulta detallada y contacto con el agricultor | WI-29 | Detalle y gestión de parcelas en Flutter | Habilitar la apertura de las tarjetas del catálogo y de Mis parcelas; mostrar el detalle para agricultor y comerciante; y permitir al agricultor editar o eliminar una parcela mediante el backend. | 6 | Quintanilla, Gonzalo | To-Review |
-| US21 | Definición de financiamiento y plan de desembolsos de una parcela | WI-30 | Flujo de financiamiento en Flutter | Implementar selección del método de pago, aceptación de términos, confirmación, resultado exitoso, pagos en verificación y consulta de parcelas financiadas, persistiendo la operación mediante el backend. | 7 | Quintanilla, Gonzalo | To-Review |
+| US22 | Consulta detallada y contacto con el agricultor | WI-29 | Detalle y gestión de parcelas en Flutter | Habilitar la apertura de las tarjetas del catálogo y de Mis parcelas; mostrar el detalle para agricultor y comerciante; y permitir al agricultor editar o eliminar una parcela mediante el backend. | 6 | Quintanilla, Gonzalo | Done |
+| US21 | Definición de financiamiento y plan de desembolsos de una parcela | WI-30 | Flujo de financiamiento en Flutter | Implementar selección del método de pago, aceptación de términos, confirmación, resultado exitoso, pagos en verificación y consulta de parcelas financiadas, persistiendo la operación mediante el backend. | 7 | Quintanilla, Gonzalo | Done |
 
 ### 4.2.2.4. Development Evidence for Sprint Review
 
@@ -10213,7 +10216,7 @@ Como apoyo manual se verificó el recorrido desde una cuenta nueva, la publicaci
 
 Como evidencia funcional del trabajo de Gonzalo se verificó también el recorrido del comerciante desde el catálogo hacia el detalle de una parcela, la solicitud de una visita con fecha y hora, la aceptación de la solicitud desde el rol agricultor y la consulta posterior del estado confirmado. Asimismo, se revisaron el financiamiento por etapas, el estado de pago no confirmado, la parcela no disponible, el almacenamiento de fondos en Escrow y la generación del comprobante PDF.
 
-En la versión Flutter se validó mediante pruebas automatizadas la navegación desde las tarjetas hacia el detalle de parcela, la edición y eliminación autenticadas mediante el backend, la selección del método de pago, la confirmación del financiamiento, el estado de fondos en Escrow y los pagos pendientes de verificación. Las capturas de ejecución en emulador deberán agregarse en esta subsección cuando las ramas sean confirmadas y revisadas, manteniendo separadas la evidencia de Android nativo y la evidencia de Flutter.
+En Flutter, WI-29 y WI-30 están **implementados, cubiertos por pruebas automatizadas (WT2-01 y WT2-02, 88 pruebas aprobadas en `develop`) e integrados** al backend de Railway. El detalle de parcela usa `GET`/`PUT`/`DELETE /api/v1/mobile/plots`; el financiamiento usa `PUT /api/v1/mobile/plots/{id}` más una caché local (`MobilePlotCache`) porque el PUT del propietario no persiste el `status` ni el `fundedByEmail` del comerciante. Los estados de Escrow son simulados (cambio de estado, no un cargo bancario). La evidencia de captura de hitos y revisión del comerciante también está implementada y cubierta por `milestone_evidence_test.dart`. Las capturas de emulador de Kotlin y Flutter se mantienen separadas; las de Flutter se documentan además en las pruebas de widgets y en el video de validación.
 
 La ejecución de la aplicación con una usuaria real se muestra en la entrevista de validación del Sprint 2, que recorre el Home, la publicación de una parcela, el registro de evidencias, la sincronización y Payments: [Video App Validation](#video-app-validation).
 
@@ -10221,7 +10224,7 @@ La ejecución de la aplicación con una usuaria real se muestra en la entrevista
 
 La aplicación móvil mantiene persistencia local de la sesión y valida la autenticación antes de consumir o modificar datos de parcelas. Durante el Sprint 2, estas reglas se aplicaron para impedir el uso de cuentas o parcelas de demostración y asegurar que cada usuario acceda únicamente a su propia información.
 
-La [Tabla 98](#tabla-98) resume los servicios y contratos relacionados con el trabajo desarrollado en la iteración.
+La <a href="#tabla-98">Tabla 98</a> resume los servicios y contratos relacionados con el trabajo desarrollado en la iteración. La <a href="#tabla-981">Tabla 98.1</a> indica, por funcionalidad y plataforma, si los datos salen del almacenamiento local, de la Fake API de Render (Sprint 1) o del backend principal en Railway, junto con el método HTTP.
 
 <p id="tabla-98"><strong>Tabla 98.</strong> Services Documentation Evidence for Sprint Review</p>
 
@@ -10237,8 +10240,24 @@ La [Tabla 98](#tabla-98) resume los servicios y contratos relacionados con el tr
 | Visit workflow | Visit proposal, acceptance and status tracking | Share the proposed date, time and message between merchant and farmer and preserve its status. | Implemented |
 | Financing workflow | Multi-stage funding, payment method and Escrow states | Review and confirm financing while handling unavailable plots and unconfirmed payments. | Implemented |
 | Receipt generation | PDF receipt from the funding success screen | Generate a downloadable financing receipt after confirmation. | Implemented |
-| Flutter plot detail | `feature/farmer-plot-detail` | Open catalog and owned plot cards, display their details, and update or delete farmer plots through authenticated backend requests. | To-Review |
-| Flutter financing | `feature/plot-financing` | Select a payment method, register financing in the backend, and distinguish funded plots from payments under verification. | To-Review |
+| Flutter plot detail | WI-29 en `develop` | Open catalog and owned plot cards, display their details, and update or delete farmer plots through authenticated backend requests. | Implemented / tested / integrated |
+| Flutter financing | WI-30 en `develop` | Select a payment method, register financing in the backend, and distinguish funded plots from payments under verification. | Implemented / tested / integrated |
+
+<p id="tabla-981"><strong>Tabla 98.1.</strong> Origen de datos, plataforma y endpoints consumidos (estado al AV2)</p>
+
+| Funcionalidad | Kotlin (`muyu-app`) | Flutter (`Muyu-app-flutter`) | Origen de datos | Endpoint y método (backend principal) |
+|---|---|---|---|---|
+| Registro e inicio de sesión | Sprint 1: Fake API. Sprint 2: sesión local + JWT cuando hay API. | Backend Railway | Fake API (S1) / Railway (S2 Flutter) | `POST /api/v1/auth/register`, `POST /api/v1/auth/login`, `GET /api/v1/auth/me` |
+| Recuperación de contraseña | Flujo de UI y PIN en Kotlin; no hay envío de correo. | Implementado en login (`feat(account): add password recovery from login`, 09/11/2026); restablecimiento local de la cuenta, **sin** token de correo del backend. | Almacenamiento local de la cuenta | No hay `POST /auth/forgot-password` en Railway |
+| Publicación y listado de parcelas | Persistencia local por usuario + API cuando está disponible | Railway + caché local | Local (Kotlin WI-18 catálogo) / Railway (Flutter) | `GET/POST /api/v1/mobile/plots`, `PUT/DELETE /api/v1/mobile/plots/{id}` |
+| Catálogo del comerciante | Carga **local** de parcelas del dispositivo (WI-18), no Fake API | `GET` Railway | Local / Railway | `GET /api/v1/mobile/plots` |
+| Financiamiento y Escrow | Flujo completo; fondos **simulados** | WI-30 integrado; `PUT` + `MobilePlotCache` | Backend + local overlay | `PUT /api/v1/mobile/plots/{id}` (estado `funded`). **No** hay endpoint de pasarela ni transferencia bancaria |
+| Evidencias de hito | Local + sincronización | Cola local y sync (WT2-06 Passed) | Local → Railway al sincronizar | Envío asociado a la parcela (`PUT` del hito / evidencia en el payload de parcela) |
+| Alertas climáticas | Open-Meteo desde el cliente | Open-Meteo (`feat(climate): load plot forecasts from Open-Meteo`) | API externa Open-Meteo | No pasa por Railway |
+| Health del backend | — | — | Railway | `GET https://muyu-backend-production.up.railway.app/health` |
+| Fake API (solo Sprint 1) | Registro, login, plots | No se usa en Flutter AV2 | Render | `GET https://muyu-fake-api.onrender.com/health`, `GET/POST /api/users`, `GET/POST/PUT /api/plots` |
+
+Base del backend principal: `https://muyu-backend-production.up.railway.app/api/v1/`.
 
 ### 4.2.2.8. Software Deployment Evidence for Sprint Review
 
@@ -10790,7 +10809,7 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 12. Las pruebas funcionales realizadas permitieron detectar y corregir problemas relacionados con el registro de usuarios, la persistencia de datos, la navegación, el cierre de sesión, el registro de evidencias y la compatibilidad entre diferentes versiones de la base de datos.
 
-13. En términos generales, el Sprint permitió obtener una primera versión funcional de los principales componentes de Muyu: Landing Page, aplicación móvil, Fake API y backend. Estos resultados proporcionan una base técnica que puede continuar evolucionando en los siguientes Sprints.
+13. En el Sprint 2, Kotlin y Flutter funcionan contra el **monolito modular .NET 8** en Railway. La Fake API de Render queda como evidencia del Sprint 1. El Escrow es simulación de estados, no una integración con un proveedor de pagos. Flutter WI-29 y WI-30 están implementados, probados e integrados.
 
 ## Recomendaciones
 
@@ -10818,7 +10837,7 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 12. Continuar realizando pruebas de usabilidad con agricultores y comerciantes reales. Esto permitirá validar si los formularios, términos utilizados, botones y flujos son comprensibles para el público objetivo.
 
-13. Optimizar la aplicación móvil para escenarios con conectividad limitada. Se recomienda implementar almacenamiento temporal, sincronización posterior y mensajes claros cuando el dispositivo se encuentre sin conexión.
+13. La cola local de evidencias y la sincronización al recuperar señal **ya están implementadas y la prueba WT2-06 se aprobó** en Flutter. Falta: (a) la misma cola robusta y mensajes de “sin conexión” en Kotlin al mismo nivel, (b) pruebas en dispositivo físico con señal real, y (c) reintentos cuando Railway no acepta el `PUT` de financiamiento del comerciante (hoy se cubre con `MobilePlotCache`).
 
 14. Mejorar la accesibilidad de la Landing Page y la aplicación móvil mediante contraste adecuado, textos alternativos, tamaños legibles, navegación clara y compatibilidad con tecnologías de asistencia.
 
