@@ -10498,6 +10498,8 @@ En esta sección se registran las entrevistas de validación realizadas al final
 
 La aplicación todavía no se encuentra publicada en una tienda de aplicaciones. Por ello, las sesiones se realizan por Google Meet: el entrevistador comparte la pantalla del emulador y el entrevistado indica en voz alta dónde tocar o qué escribir, como si tuviera el celular en la mano. Antes de cada acción se le pregunta qué espera que ocurra y, después, si el resultado era el esperado. Para los datos de tarjetas y cuentas bancarias se usan únicamente datos de prueba.
 
+Este método permite explorar la comprensión de los flujos, la terminología y la navegación, pero tiene limitaciones: el participante no toca la pantalla, por lo que no se evalúan la interacción táctil, el tamaño de los controles ni el uso de la cámara y la ubicación en su propio dispositivo, y la conexión del emulador no reproduce las condiciones de señal del campo. Por ello, estas sesiones se complementan con pruebas directas en dispositivos físicos, distribuyendo la aplicación con Firebase App Distribution.
+
 Cada sesión sigue la misma estructura para ambos segmentos: bienvenida y consentimiento para grabar, preguntas de contexto, tareas en la aplicación, preguntas posteriores a las tareas, escalas de evaluación y cierre.
 
 #### Segmento Agricultor
