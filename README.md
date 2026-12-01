@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
     <img alt="UPC logo transparente" src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png"><br>
 </div>
 
@@ -10710,10 +10710,10 @@ La [Tabla 104](#tabla-104) presenta el registro de la entrevista de validación 
 
 <table>
 <tr><th colspan="4">Entrevista de validación #2</th></tr>
-<tr><td><strong>Nombre completo</strong></td><td colspan="3">Joselin Almerco</td></tr>
+<tr><td><strong>Nombre completo</strong></td><td colspan="3">Yoselin Almerco</td></tr>
 <tr><td><strong>Edad</strong></td><td>30 años</td><td><strong>Procedencia</strong></td><td>Pasco</td></tr>
 <tr><td><strong>Ocupación</strong></td><td>Agricultora de papa blanca</td><td><strong>Fecha, inicio y fin</strong></td><td>28/11/2026 · 16:00 - 24:30</td></tr>
-<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Joselin revisó la Landing Page y consideró que explica de forma resumida para qué sirve Muyu; destacó los botones superiores, los testimonios, la información del equipo y el formulario de contacto. En la aplicación se registró como agricultora y publicó la parcela «Ruby», de papa, con 4.5 ha, un monto solicitado y un ciclo productivo, y usó la ubicación actual del dispositivo. Comprendió las solicitudes de visita, la sincronización de evidencias, los pagos y las preferencias del perfil. Valoró el orden de las pantallas, que los botones correspondan a lo que indican y que los datos se ingresen con facilidad. Indicó que hoy organiza sus actividades de forma manual y que las notificaciones le ayudarían a recordarlas sin programar alarmas. Al publicar la parcela mencionó que cultiva papa blanca, pero el formulario solo permite elegir el tipo general «Papa».</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Joselin Almerco" src="assets/images/chapter04/videos/validacion-agricultor-02.jpg" width="220"></td></tr>
+<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Yoselin revisó la Landing Page y consideró que explica de forma resumida para qué sirve Muyu; destacó los botones superiores, los testimonios, la información del equipo y el formulario de contacto. En la aplicación se registró como agricultora y publicó la parcela «Ruby», de papa, con 4.5 ha, un monto solicitado y un ciclo productivo, y usó la ubicación actual del dispositivo. Comprendió las solicitudes de visita, la sincronización de evidencias, los pagos y las preferencias del perfil. Valoró el orden de las pantallas, que los botones correspondan a lo que indican y que los datos se ingresen con facilidad. Indicó que hoy organiza sus actividades de forma manual y que las notificaciones le ayudarían a recordarlas sin programar alarmas. Al publicar la parcela mencionó que cultiva papa blanca, pero el formulario solo permite elegir el tipo general «Papa».</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Yoselin Almerco" src="assets/images/chapter04/videos/validacion-agricultor-02.jpg" width="220"></td></tr>
 </table>
 
 La [Tabla 105](#tabla-105) presenta el registro de la entrevista de validación 1 del segmento Comerciante.
@@ -10763,7 +10763,7 @@ La evaluación de las sesiones de validación sigue el formato UX Heuristics & P
 | **NRC** | 13981 |
 | **PROFESORES** | Todos |
 | **AUDITOR** | AllpaTech |
-| **CLIENTE(S)** | Joselin Almerco (segmento Agricultor) |
+| **CLIENTE(S)** | Yoselin Almerco (segmento Agricultor) |
 
 | | |
 |---|---|
@@ -10937,7 +10937,7 @@ Heurística violada: Usabilidad - Coincidencia entre el sistema y el mundo real
 
 *Problema:*
 
-Durante la publicación de la parcela «Ruby», Joselin Almerco indicó que cultiva papa blanca. El formulario permitió seleccionar únicamente el tipo general «Papa», por lo que la variedad no quedó registrada. Para un agricultor, la variedad forma parte de la descripción real del producto y puede influir en el interés, el precio y la decisión de compra del comerciante.
+Durante la publicación de la parcela «Ruby», Yoselin Almerco indicó que cultiva papa blanca. El formulario permitió seleccionar únicamente el tipo general «Papa», por lo que la variedad no quedó registrada. Para un agricultor, la variedad forma parte de la descripción real del producto y puede influir en el interés, el precio y la decisión de compra del comerciante.
 
 Aunque esta limitación no impidió terminar la publicación, reduce la precisión de la información mostrada en el catálogo.
 
@@ -11018,7 +11018,7 @@ Mantener el selector de tipo de cultivo y añadir un campo opcional «Variedad»
 
 ## Video App Validation
 
-Este video reúne las cuatro entrevistas de validación descritas en la sección [4.3. Validation Interviews](#43-validation-interviews): Lili Vera Vela, del segmento Agricultor (00:00 - 04:30); Adrián Reyna (04:30 - 10:30) y Ayrton Damian Inga (10:30 - 16:00), del segmento Comerciante; y Joselin Almerco, del segmento Agricultor (16:00 - 24:30). En todas ellas el entrevistado aparece en cámara. En cada tramo se observa el uso de la Landing Page y de la aplicación móvil Muyu, y las observaciones de los entrevistados sustentan la evaluación según heurísticas de la sección 4.3.3.
+Este video reúne las cuatro entrevistas de validación descritas en la sección [4.3. Validation Interviews](#43-validation-interviews): Lili Vera Vela, del segmento Agricultor (00:00 - 04:30); Adrián Reyna (04:30 - 10:30) y Ayrton Damian Inga (10:30 - 16:00), del segmento Comerciante; y Yoselin Almerco, del segmento Agricultor (16:00 - 24:30). En todas ellas el entrevistado aparece en cámara. En cada tramo se observa el uso de la Landing Page y de la aplicación móvil Muyu, y las observaciones de los entrevistados sustentan la evaluación según heurísticas de la sección 4.3.3.
 
 La [Figura 233](#figura-233) muestra la portada del video de validación de la aplicación.
 
