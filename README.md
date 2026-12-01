@@ -1069,11 +1069,11 @@ La [Figura 2](#figura-2) presenta lean ux canvas de muyu.
 
 ##### **1. Agricultor (Proveedor del Servicio / Agro-Service Provider)**
 
-Este segmento está conformado inicialmente por jóvenes agricultores que poseen, gestionan o trabajan terrenos agrícolas y participan en las diferentes etapas del cultivo. En Muyu podrán ofrecer sus parcelas, consultar sus tareas, presentar evidencias y conocer el estado de sus pagos.
+Este segmento está conformado por agricultores que poseen, gestionan o trabajan terrenos agrícolas y participan en las diferentes etapas del cultivo. En Muyu podrán ofrecer sus parcelas, consultar sus tareas, presentar evidencias y conocer el estado de sus pagos.
 
 **Características demográficas:**
 
-- **Edad:** Entre 20 y 30 años.
+- **Edad:** Entre 20 y 60 años. El rango inicial de 20 a 30 años se amplió a partir de las entrevistas de Needfinding y de validación, en las que participaron agricultores jóvenes (22 años) y una productora con cerca de veinte años de experiencia (52 años). Los agricultores jóvenes suelen adoptar con mayor rapidez las herramientas digitales, mientras que los productores con más experiencia son quienes toman las decisiones sobre la parcela y los acuerdos con los comerciantes; ambos perfiles necesitan registrar evidencias y conocer el estado de sus pagos.
 - **Nivel educativo:** Distintos niveles de formación, desde educación secundaria hasta estudios técnicos o universitarios.
 - **Ocupación:** Agricultores dedicados a la siembra, el cuidado y la cosecha de productos agrícolas.
 - **Ubicación:** Zonas rurales y agrícolas del Perú.
