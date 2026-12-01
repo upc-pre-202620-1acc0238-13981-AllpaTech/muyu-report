@@ -962,6 +962,14 @@ Según el INEI (2025), durante el segundo trimestre de ese año, solo el 23,6 % 
 
 Asimismo, el SENAMHI (2010) señala que la helada, dependiendo de su intensidad, duración y fase fenológica del cultivo, puede provocar graves daños a la agricultura. Por esta razón, una advertencia recibida fuera de tiempo reduce la posibilidad de evaluar medidas oportunas.
 
+##### Evidencia científica reciente
+
+Para sustentar la propuesta se revisaron cuatro artículos publicados en 2025 y 2026 en revistas indexadas en Scopus: dos sobre el dominio agrícola y dos sobre técnicas de desarrollo de aplicaciones móviles.
+
+En el dominio agrícola, Yang et al. (2026) analizaron a 1 370 productores de uva de la provincia de Liaoning, en China, y encontraron que el empoderamiento digital aumenta la participación de los agricultores en la agricultura por contrato, en parte porque amplía sus redes sociales y su disposición a innovar; el efecto fue mayor en los productores de mayor escala. Este resultado respalda que Muyu formalice desde el teléfono el acuerdo entre agricultor y comerciante, y advierte que los pequeños productores pueden necesitar acompañamiento adicional. Por su parte, Petrillo et al. (2025) proponen una aplicación móvil para la trazabilidad de la cadena de suministro del café que combina blockchain, RFID y códigos de barras, y reportan mejoras en la transparencia y en la toma de decisiones. Muyu aplica el mismo principio de trazabilidad con evidencias de cada hito que registran foto, fecha, hora y ubicación GPS.
+
+En las técnicas de desarrollo móvil, Jošt y Taneski (2025) comparan los frameworks multiplataforma vigentes a partir de encuestas a desarrolladores, datos de comunidades y ofertas laborales, y analizan las fortalezas, debilidades y tendencias de Flutter y React Native. Este análisis sustenta el uso de Flutter para la versión multiplataforma de Muyu junto con la aplicación nativa en Kotlin. Amouzadeh et al. (2025), en una revisión sistemática de 132 estudios sobre aplicaciones móviles para adultos mayores, identifican como elementos clave la navegación simplificada, los textos y áreas táctiles grandes, la interacción por voz y las interfaces tolerantes a errores, y destacan el valor del diseño participativo. Estas recomendaciones orientan el diseño de Muyu para los agricultores con menor familiaridad digital, como los productores de mayor edad del segmento.
+
 ---
 ### 1.2.2. Lean UX Process
 #### 1.2.2.1. Lean UX Problem Statements
@@ -11189,13 +11197,21 @@ Las referencias se organizan según las categorías del Anexo G del enunciado.
 
 Instituto Nacional de Estadística e Informática. (2025). *Estadísticas de las tecnologías de información y comunicación en los hogares: II trimestre 2025* (Informe técnico). https://www.inei.gob.pe/media/MenuRecursivo/boletines/informetecnico_tics_iit25.pdf
 
+Petrillo, A., Rehman, M., & De Felice, F. (2025). Optimizing coffee supply chain transparency and traceability through mobile application. *European Journal of Innovation Management, 28*(11), 267–300. https://doi.org/10.1108/EJIM-01-2025-0088
+
 Servicio Nacional de Meteorología e Hidrología del Perú y Organización de las Naciones Unidas para la Agricultura y la Alimentación. (2010). *Atlas de heladas del Perú*. SENAMHI. https://web2.senamhi.gob.pe/load/file/01404SENA-1.pdf
 
+Yang, X., Liu, J., Zhang, R., Gu, L., & Jing, Z. (2026). Study on the pathways and mechanisms of digital empowerment driving farmers' participation decisions in contract farming. *Frontiers in Sustainable Food Systems, 9*, Artículo 1724881. https://doi.org/10.3389/fsufs.2025.1724881
+
 ## Métodos y técnicas de ingeniería de software
+
+Amouzadeh, E., Dianat, I., Faradmal, J., & Babamiri, M. (2025). Optimizing mobile app design for older adults: Systematic review of age-friendly design. *Aging Clinical and Experimental Research, 37*(1), Artículo 248. https://doi.org/10.1007/s40520-025-03157-7
 
 Evans, E. (2003). *Domain-driven design: Tackling complexity in the heart of software*. Addison-Wesley.
 
 Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3.ª ed.). O'Reilly Media.
+
+Jošt, G., & Taneski, V. (2025). State-of-the-art cross-platform mobile application development frameworks: A comparative study of market and developer trends. *Informatics, 12*(2), Artículo 45. https://doi.org/10.3390/informatics12020045
 
 Schwaber, K., & Sutherland, J. (2020). *La Guía Scrum*. https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Spanish-Latin-South-American.pdf
 
