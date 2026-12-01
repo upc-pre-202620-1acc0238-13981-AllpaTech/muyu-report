@@ -10550,7 +10550,7 @@ La [Tabla 119](#tabla-119) resume las contribuciones de la iteración.
 
 ## 4.3. Validation Interviews
 
-En esta sección se registran las entrevistas de validación realizadas al finalizar el Sprint 2 con usuarios de los segmentos Agricultor y Comerciante. El objetivo es comprobar si los flujos implementados en la Landing Page y en la aplicación móvil Muyu se entienden y responden a las necesidades identificadas durante el Needfinding.
+En esta sección se registran las entrevistas de validación realizadas en los Sprints 2 y 3 con usuarios de los segmentos Agricultor y Comerciante. El objetivo es comprobar si los flujos implementados en la Landing Page y en la aplicación móvil Muyu se entienden y responden a las necesidades identificadas durante el Needfinding.
 
 ### 4.3.1. Diseño de Entrevistas
 
@@ -10643,7 +10643,7 @@ La [Tabla 102](#tabla-102) presenta las tareas que se indican al comerciante y e
 
 ### 4.3.2. Registro de Entrevistas
 
-Se realizaron cuatro entrevistas de validación: una del segmento Agricultor y tres del segmento Comerciante. Cada registro incluye los datos del entrevistado, una captura del video, el enlace del video en Google Drive con el inicio y la duración de la entrevista, y un resumen de sus principales apreciaciones sobre las tareas asignadas.
+Se realizaron cuatro entrevistas de validación con el participante visible en cámara: dos del segmento Agricultor y dos del segmento Comerciante. Cada registro incluye los datos del entrevistado, una captura del video, la fecha y la duración de la sesión, y un resumen de sus principales apreciaciones sobre las tareas asignadas. En las sesiones del Sprint 3 la pantalla del celular se transmitió desde un dispositivo aparte, por lo que en la grabación el entrevistado aparece en un recuadro lateral.
 
 La [Tabla 103](#tabla-103) presenta el registro de la entrevista de validación con la agricultora Lili Vera Vela, quien también participó en las entrevistas de Needfinding. La parte del registro de la cuenta se omitió del video para proteger sus datos personales, y su teléfono y correo aparecen difuminados.
 
@@ -10695,44 +10695,40 @@ La [Tabla 103](#tabla-103) presenta el registro de la entrevista de validación 
 
 </table>
 
-La [Tabla 104](#tabla-104) presenta el registro de la entrevista de validación 1 del segmento Comerciante.
+La [Tabla 104](#tabla-104) presenta el registro de la entrevista de validación 2 del segmento Agricultor.
 
-<p id="tabla-104"><strong>Tabla 104.</strong> Segmento: Comerciante – Entrevista de validación 1</p>
+<p id="tabla-104"><strong>Tabla 104.</strong> Segmento: Agricultor — Entrevista de validación 2</p>
+
+<table>
+<tr><th colspan="4">Entrevista de validación #2</th></tr>
+<tr><td><strong>Nombre completo</strong></td><td colspan="3">Joselin Almerco</td></tr>
+<tr><td><strong>Edad</strong></td><td>30 años</td><td><strong>Procedencia</strong></td><td>Pasco</td></tr>
+<tr><td><strong>Ocupación</strong></td><td>Agricultora de papa blanca</td><td><strong>Fecha y duración</strong></td><td>28/11/2026 · 12 minutos aproximadamente</td></tr>
+<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Joselin revisó la Landing Page y consideró que explica de forma resumida para qué sirve Muyu; destacó los botones superiores, los testimonios, la información del equipo y el formulario de contacto. En la aplicación se registró como agricultora y publicó la parcela «Ruby», de papa, con 4.5 ha, un monto solicitado y un ciclo productivo, y usó la ubicación actual del dispositivo. Comprendió las solicitudes de visita, la sincronización de evidencias, los pagos y las preferencias del perfil. Valoró el orden de las pantallas, que los botones correspondan a lo que indican y que los datos se ingresen con facilidad. Indicó que hoy organiza sus actividades de forma manual y que las notificaciones le ayudarían a recordarlas sin programar alarmas. Al publicar la parcela mencionó que cultiva papa blanca, pero el formulario solo permite elegir el tipo general «Papa».</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Joselin Almerco" src="assets/images/chapter04/videos/validacion-agricultor-02.jpg" width="220"></td></tr>
+</table>
+
+La [Tabla 105](#tabla-105) presenta el registro de la entrevista de validación 1 del segmento Comerciante.
+
+<p id="tabla-105"><strong>Tabla 105.</strong> Segmento: Comerciante — Entrevista de validación 1</p>
 
 <table>
 <tr><th colspan="4">Entrevista de validación #1</th></tr>
-<tr><td><strong>Nombre completo</strong></td><td colspan="3">Sebastián Vergara</td></tr>
-<tr><td><strong>Edad</strong></td><td>20 años</td><td><strong>Distrito</strong></td><td>San Juan de Lurigancho</td></tr>
-<tr><td><strong>Ocupación</strong></td><td>Trabaja en el rubro de gastronomía</td><td><strong>Fecha, inicio y duración</strong></td><td>2026-11-11, 6 minutos con 32 segundos</td></tr>
-<tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://drive.google.com/file/d/12kscPQP7XOiz939YWbS7KeuzVwrgqzUX/view?usp=sharing" target="_blank">Ver video de la entrevista en Google Drive</a></td></tr>
-<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Sebastián evaluó la Landing Page y la aplicación móvil desde el rol de comerciante. Consideró que la propuesta es colorida, didáctica, sencilla y fácil de usar; también destacó el tamaño legible de los textos, la variedad de métodos de pago y la utilidad del financiamiento de parcelas. Calificó la facilidad de uso con 7 u 8 sobre 10 e identificó el registro y la consulta de parcelas como las tareas más sencillas. La principal dificultad apareció al interpretar el progreso y los desembolsos asociados a las etapas de siembra, riego, fertilización y cosecha, por lo que recomendó explicar este flujo de una manera más comprensible, especialmente para personas mayores con menor familiaridad tecnológica. Indicó que utilizaría Muyu para abastecer un futuro restaurante de cocina de autor.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Sebastián Vergara" src="assets/images/chapter04/videos/validacion-comerciante-01.jpg" width="220"></td></tr>
+<tr><td><strong>Nombre completo</strong></td><td colspan="3">Adrián Reyna</td></tr>
+<tr><td><strong>Edad</strong></td><td>27 años</td><td><strong>Distrito</strong></td><td>Santiago de Surco</td></tr>
+<tr><td><strong>Ocupación</strong></td><td>Administrador del restaurante Don Lomo</td><td><strong>Fecha y duración</strong></td><td>28/11/2026 · 9 minutos aproximadamente</td></tr>
+<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Adrián evaluó la Landing Page y la aplicación móvil desde el rol de comerciante. Consideró que la propuesta se entiende con rapidez y valoró la información sobre los pagos. En la aplicación identificó el catálogo, los precios, el detalle y la ubicación de las parcelas, así como los hitos de siembra, riego, fertilización y cosecha. Comprendió que las notificaciones informan cuando el agricultor envía evidencias o solicita prórrogas, y que el monto del financiamiento se divide en desembolsos por hito. Reconoció los métodos de pago y señaló que registrar una tarjeta le permitiría pagar en el futuro sin volver a ingresarla; durante la prueba no se registraron datos de tarjeta. Describió la interfaz como didáctica y útil para tratar directamente con los agricultores, financiar parcelas y gestionar la compra de papa y otros insumos para su restaurante. Indicó que usaría y recomendaría Muyu.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Adrián Reyna" src="assets/images/chapter04/videos/validacion-comerciante-01.jpg" width="220"></td></tr>
 </table>
 
-La [Tabla 105](#tabla-105) presenta el registro de la entrevista de validación 2 del segmento Comerciante.
+La [Tabla 106](#tabla-106) presenta el registro de la entrevista de validación 2 del segmento Comerciante.
 
-<p id="tabla-105"><strong>Tabla 105.</strong> Segmento: Comerciante — Entrevista de validación 2</p>
+<p id="tabla-106"><strong>Tabla 106.</strong> Segmento: Comerciante — Entrevista de validación 2</p>
 
 <table>
 <tr><th colspan="4">Entrevista de validación #2</th></tr>
 <tr><td><strong>Nombre completo</strong></td><td colspan="3">Ayrton Damian Inga</td></tr>
-<tr><td><strong>Edad</strong></td><td>25</td><td><strong>Distrito</strong></td><td>San Juan de Lurigancho</td></tr>
-<tr><td><strong>Ocupación</strong></td><td>Comerciante con experiencia en la compra de papa y café a pequeños agricultores</td><td><strong>Fecha, inicio y duración</strong></td><td>11/11/2026 · 15:05 - 30:00</td></tr>
-<tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://drive.google.com/file/d/1fxpAkvC4cLX49EprnoG7_iBm6x2xu7df/view?usp=sharing" target="_blank">upc-pre-202620-1acc0238-13981-allpatech-validation-av2.mp4</a></td></tr>
-<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>En la entrevista, el comerciante explicó que suele reservar productos por teléfono o WhatsApp y que prefiere visitar la parcela antes de adelantar dinero a un agricultor que aún no conoce. Al probar MUYU, pudo encontrar una parcela de papa, solicitar una visita y completar el financiamiento de prueba hasta obtener el comprobante.
-Su principal duda fue cómo se libera el dinero en cada etapa y qué pasa con los fondos retenidos en Escrow si hay un atraso o un desacuerdo. También sugirió filtrar las parcelas por fecha de cosecha y mostrar cuántos kilos se pueden reservar. Para aprobar un pago, valoró contar con una foto clara, la fecha y la descripción del trabajo realizado.Calificó la facilidad de uso con 4 de 5 y la confianza con 3 de 5. Probaría MUYU con un pedido pequeño y señaló como mejora prioritaria mostrar, antes de confirmar el financiamiento, cuánto pagará, cuánto quedará retenido y cuándo se liberará cada parte.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Ayrton Damian Inga" src="assets/images/chapter04/videos/validacion-comerciante-02.jpg" width="220"></td></tr>
-</table>
-
-La [Tabla 106](#tabla-106) presenta el registro de la entrevista de validación 3 del segmento Comerciante.
-
-<p id="tabla-106"><strong>Tabla 106.</strong> Segmento: Comerciante — Entrevista de validación 3</p>
-
-<table>
-<tr><th colspan="4">Entrevista de validación #3</th></tr>
-<tr><td><strong>Nombre completo</strong></td><td colspan="3">Natalia Román Cruz</td></tr>
-<tr><td><strong>Edad</strong></td><td>21</td><td><strong>Distrito</strong></td><td>Santiago de Surco</td></tr>
-<tr><td><strong>Ocupación</strong></td><td>Comerciante</td><td><strong>Fecha, inicio y duración</strong></td><td>09/11/2026 · 10:05 - 15:05</td></tr>
-<tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://drive.google.com/file/d/1fxpAkvC4cLX49EprnoG7_iBm6x2xu7df/view?usp=sharing" target="_blank">upc-pre-202620-1acc0238-13981-allpatech-validation-av2.mp4</a></td></tr>
-<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Natalia revisó la Landing Page y el recorrido de la aplicación desde el rol de comerciante. Consideró el registro sencillo y comentó que, al terminarlo, esperaba ver la pantalla de inicio con señales de las funciones disponibles. Encontró con facilidad las parcelas y propuso un filtro por fecha de cosecha. Para decidir le ayudaron el cultivo, el precio, la ubicación y el progreso, aunque le faltó información sobre el agricultor y sus técnicas. Entendió el monto total del financiamiento, pero no cuánto se libera en cada hito; aun así, la retención del dinero en Escrow le dio seguridad. Para aprobar una evidencia valoró sobre todo la fecha y la fotografía, y pidió destacar en las notificaciones las evidencias pendientes de revisión. Calificó la facilidad de uso con 4.5 de 5 y la confianza para trabajar con agricultores con 4 de 5, y sugirió conocer mejor el perfil y la experiencia de cada agricultor.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Natalia Román Cruz" src="assets/images/chapter04/videos/validacion-comerciante-03.jpg" width="220"></td></tr>
+<tr><td><strong>Edad</strong></td><td>25 años</td><td><strong>Distrito</strong></td><td>San Juan de Lurigancho</td></tr>
+<tr><td><strong>Ocupación</strong></td><td>Comerciante con experiencia en la compra de papa y café a pequeños agricultores</td><td><strong>Fecha y duración</strong></td><td>30/11/2026 · 8 minutos aproximadamente</td></tr>
+<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Ayrton revisó la Landing Page y consideró que explica de forma general a qué se dedica Muyu y para qué sirve la aplicación. Como comerciante exploró el catálogo, abrió una parcela y revisó su ubicación, el tipo de cultivo y los pagos por hito; tras la explicación de las cuatro etapas, entendió el financiamiento como un compromiso de recibir el producto en la fecha de cosecha y valoró desembolsar solo a medida que se cumple cada etapa. El proceso de financiamiento le pareció ordenado, aunque antes de confirmar quisiera ver con más claridad cuánto dinero queda retenido y cuánto libera cada parte. Recomendaría Muyu a comerciantes que trabajan con varios agricultores, porque permite revisar parcelas, coordinar visitas y contar con un comprobante del financiamiento. Antes de usarlo para montos grandes, necesitaría saber qué sucede con el dinero si hay retrasos o un desacuerdo con el agricultor.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Ayrton Damian Inga" src="assets/images/chapter04/videos/validacion-comerciante-02.jpg" width="220"></td></tr>
 </table>
 
 ### 4.3.3. Evaluaciones según heurísticas
@@ -10758,25 +10754,25 @@ La evaluación de las sesiones de validación sigue el formato UX Heuristics & P
 | **NRC** | 13981 |
 | **PROFESORES** | Todos |
 | **AUDITOR** | AllpaTech |
+| **CLIENTE(S)** | Joselin Almerco (segmento Agricultor) |
+
+| | |
+|---|---|
+| **CARRERA** | Ingeniería de Software |
+| **CURSO** | 1acc0238 Aplicaciones para dispositivos móviles |
+| **NRC** | 13981 |
+| **PROFESORES** | Todos |
+| **AUDITOR** | AllpaTech |
+| **CLIENTE(S)** | Adrián Reyna (segmento Comerciante) |
+
+| | |
+|---|---|
+| **CARRERA** | Ingeniería de Software |
+| **CURSO** | 1acc0238 Aplicaciones para dispositivos móviles |
+| **NRC** | 13981 |
+| **PROFESORES** | Todos |
+| **AUDITOR** | AllpaTech |
 | **CLIENTE(S)** | Ayrton Damian Inga (segmento Comerciante) |
-
-| | |
-|---|---|
-| **CARRERA** | Ingeniería de Software |
-| **CURSO** | 1acc0238 Aplicaciones para dispositivos móviles |
-| **NRC** | 13981 |
-| **PROFESORES** | Todos |
-| **AUDITOR** | AllpaTech |
-| **CLIENTE(S)** | Sebastián Vergara (segmento Comerciante) |
-
-| | |
-|---|---|
-| **CARRERA** | Ingeniería de Software |
-| **CURSO** | 1acc0238 Aplicaciones para dispositivos móviles |
-| **NRC** | 13981 |
-| **PROFESORES** | Todos |
-| **AUDITOR** | AllpaTech |
-| **CLIENTE(S)** | Natalia Román Cruz (segmento Comerciante) |
 
 **SITE o APP A EVALUAR:**
 
@@ -11041,7 +11037,7 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 ## Video App Validation
 
-Este video reúne las cuatro entrevistas de validación descritas en la sección [4.3. Validation Interviews](#43-validation-interviews): Lili Vera Vela, del segmento Agricultor (00:05 - 05:05), y Sebastián Vergara (05:05 - 10:05), Natalia Román Cruz (10:05 - 15:05) y Ayrton Damian Inga (15:05 - 30:00), del segmento Comerciante. Las tres primeras duran alrededor de cinco minutos y la entrevista de Ayrton Damian Inga, realizada por Angel Guillermo Berrospi Marin, ocupa el tramo final del video. En cada tramo se observa el uso de la Landing Page y de la aplicación móvil Muyu, y las observaciones de los entrevistados sustentan la evaluación según heurísticas de la sección 4.3.3.
+Este video reúne las cuatro entrevistas de validación descritas en la sección [4.3. Validation Interviews](#43-validation-interviews): Lili Vera Vela y Joselin Almerco, del segmento Agricultor, y Adrián Reyna y Ayrton Damian Inga, del segmento Comerciante. En todas ellas el entrevistado aparece en cámara. En cada tramo se observa el uso de la Landing Page y de la aplicación móvil Muyu, y las observaciones de los entrevistados sustentan la evaluación según heurísticas de la sección 4.3.3.
 
 La [Figura 235](#figura-235) muestra la portada del video de validación de la aplicación.
 
