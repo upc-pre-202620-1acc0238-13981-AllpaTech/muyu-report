@@ -10389,7 +10389,7 @@ En `Landing-page` la estructura y el despliegue se realizaron en octubre y, en n
 
 ## 4.2.3. Sprint 3
 
-Esta sección reúne la planificación, el backlog y las evidencias del Sprint 3. Las tablas quedan preparadas para completar los datos de la iteración.
+Esta sección reúne la planificación, el backlog y las evidencias del Sprint 3, en el que se alinearon los flujos de Flutter con la aplicación Kotlin y se aplicaron las correcciones del informe para la entrega final.
 
 ### 4.2.3.1. Sprint Planning 3
 
@@ -10522,7 +10522,7 @@ La [Tabla 117](#tabla-117) resume los servicios y contratos relacionados con el 
 
 ### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
-El despliegue de la aplicación Flutter continuó mediante la generación de un APK de depuración desde la rama `develop`. La aplicación aún no está publicada en una tienda de aplicaciones. El backend y la Landing Page siguen publicados en Railway y en Netlify, y su disponibilidad se verificó el 1 de diciembre de 2026.
+El despliegue de la aplicación Flutter continuó mediante la generación de un APK desde la rama `develop`, que se distribuye directamente a los usuarios de prueba sin pasar por una tienda de aplicaciones. El backend y la Landing Page siguen publicados en Railway y en Netlify, y su disponibilidad se verificó el 1 de diciembre de 2026.
 
 La [Tabla 118](#tabla-118) resume la evidencia de despliegue del Sprint 3.
 
@@ -10563,7 +10563,7 @@ En esta sección se registran las entrevistas de validación realizadas en los S
 
 ### 4.3.1. Diseño de Entrevistas
 
-La aplicación todavía no se encuentra publicada en una tienda de aplicaciones. Por ello, las sesiones se realizan por Google Meet: el entrevistador comparte la pantalla del emulador y el entrevistado indica en voz alta dónde tocar o qué escribir, como si tuviera el celular en la mano. Antes de cada acción se le pregunta qué espera que ocurra y, después, si el resultado era el esperado. Para los datos de tarjetas y cuentas bancarias se usan únicamente datos de prueba.
+La aplicación se distribuye como APK y no mediante una tienda de aplicaciones. Por ello, las sesiones se realizan por Google Meet: el entrevistador comparte la pantalla del emulador y el entrevistado indica en voz alta dónde tocar o qué escribir, como si tuviera el celular en la mano. Antes de cada acción se le pregunta qué espera que ocurra y, después, si el resultado era el esperado. Para los datos de tarjetas y cuentas bancarias se usan únicamente datos de prueba.
 
 Este método permite explorar la comprensión de los flujos, la terminología y la navegación, pero tiene limitaciones: el participante no toca la pantalla, por lo que no se evalúan la interacción táctil, el tamaño de los controles ni el uso de la cámara y la ubicación en su propio dispositivo, y la conexión del emulador no reproduce las condiciones de señal del campo. Por ello, estas sesiones se complementan con pruebas directas en dispositivos físicos, distribuyendo la aplicación con Firebase App Distribution.
 
