@@ -944,7 +944,7 @@ La falta de información organizada puede generar consultas adicionales, demoras
 
 Según el INEI (2025), durante el segundo trimestre de ese año, solo el 23,6 % de los hogares rurales tenía acceso a Internet. Este dato evidencia una diferencia de acceso digital que debe considerarse al diseñar una aplicación dirigida al entorno rural.
 
-Asimismo, el SENAMHI señala que las heladas pueden afectar los cultivos de acuerdo con su intensidad, duración y etapa de desarrollo. Por esta razón, una advertencia recibida fuera de tiempo reduce la posibilidad de evaluar medidas oportunas.
+Asimismo, el SENAMHI (2010) señala que la helada, dependiendo de su intensidad, duración y fase fenológica del cultivo, puede provocar graves daños a la agricultura. Por esta razón, una advertencia recibida fuera de tiempo reduce la posibilidad de evaluar medidas oportunas.
 
 ---
 ### 1.2.2. Lean UX Process
@@ -11076,25 +11076,47 @@ La [Tabla 110](#tabla-110) presenta la pauta de secuencias de contenido del vide
 
 # Bibliografía
 
+Las referencias se organizan según las categorías del Anexo G del enunciado.
+
+## Dominio de negocio
+
+Instituto Nacional de Estadística e Informática. (2025). *Estadísticas de las tecnologías de información y comunicación en los hogares: II trimestre 2025* (Informe técnico). https://www.inei.gob.pe/media/MenuRecursivo/boletines/informetecnico_tics_iit25.pdf
+
+Servicio Nacional de Meteorología e Hidrología del Perú y Organización de las Naciones Unidas para la Agricultura y la Alimentación. (2010). *Atlas de heladas del Perú*. SENAMHI. https://web2.senamhi.gob.pe/load/file/01404SENA-1.pdf
+
+## Métodos y técnicas de ingeniería de software
+
+Evans, E. (2003). *Domain-driven design: Tackling complexity in the heart of software*. Addison-Wesley.
+
+Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3.ª ed.). O'Reilly Media.
+
+Schwaber, K., & Sutherland, J. (2020). *La Guía Scrum*. https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Spanish-Latin-South-American.pdf
+
+## Lenguajes, frameworks y herramientas
+
 Android Developers. (s. f.). *Android Developers documentation*. Google. Recuperado el 10 de octubre de 2026, de https://developer.android.com/docs
 
 Android Developers. (s. f.). *Jetpack Compose*. Google. Recuperado el 10 de octubre de 2026, de https://developer.android.com/compose
 
 Atlassian. (s. f.). *Trello guide*. Recuperado el 10 de octubre de 2026, de https://trello.com/guide
 
-GitHub. (s. f.). *GitHub documentation*. Recuperado el 10 de octubre de 2026, de https://docs.github.com/
+Dart. (s. f.). *Dart documentation*. Google. Recuperado el 1 de diciembre de 2026, de https://dart.dev/guides
+
+Flutter. (s. f.). *Flutter documentation*. Google. Recuperado el 1 de diciembre de 2026, de https://docs.flutter.dev/
 
 GitHub. (s. f.). *About GitHub and Git*. Recuperado el 10 de octubre de 2026, de https://docs.github.com/en/get-started/start-your-journey/about-github-and-git
+
+GitHub. (s. f.). *GitHub documentation*. Recuperado el 10 de octubre de 2026, de https://docs.github.com/
 
 Google. (s. f.). *Material Design 3*. Recuperado el 10 de octubre de 2026, de https://m3.material.io/
 
 JetBrains. (s. f.). *Kotlin documentation*. Recuperado el 10 de octubre de 2026, de https://kotlinlang.org/docs/home.html
 
+Microsoft. (s. f.). *.NET 8 documentation*. Microsoft Learn. Recuperado el 10 de octubre de 2026, de https://learn.microsoft.com/dotnet/core/whats-new/dotnet-8/overview
+
 Microsoft. (s. f.). *ASP.NET Core documentation*. Microsoft Learn. Recuperado el 10 de octubre de 2026, de https://learn.microsoft.com/aspnet/core/
 
 Microsoft. (s. f.). *ASP.NET Core Web API documentation with Swagger/OpenAPI*. Microsoft Learn. Recuperado el 10 de octubre de 2026, de https://learn.microsoft.com/aspnet/core/tutorials/web-api-help-pages-using-swagger
-
-Microsoft. (s. f.). *.NET 8 documentation*. Microsoft Learn. Recuperado el 10 de octubre de 2026, de https://learn.microsoft.com/dotnet/core/whats-new/dotnet-8/overview
 
 Microsoft. (s. f.). *Entity Framework Core documentation*. Microsoft Learn. Recuperado el 10 de octubre de 2026, de https://learn.microsoft.com/ef/core/
 
@@ -11102,16 +11124,19 @@ Microsoft. (s. f.). *SQLite database provider for Entity Framework Core*. Micros
 
 Netlify. (s. f.). *Netlify documentation*. Recuperado el 10 de octubre de 2026, de https://docs.netlify.com/
 
+Open-Meteo. (s. f.). *Weather forecast API*. Recuperado el 1 de diciembre de 2026, de https://open-meteo.com/en/docs
+
 OpenAPI Initiative. (s. f.). *OpenAPI Specification*. Recuperado el 10 de octubre de 2026, de https://spec.openapis.org/oas/latest.html
 
 Railway. (s. f.). *Railway documentation*. Recuperado el 10 de octubre de 2026, de https://docs.railway.com/
 
 Render. (s. f.). *Render documentation*. Recuperado el 10 de octubre de 2026, de https://render.com/docs
 
+Riverpod. (s. f.). *Riverpod documentation*. Recuperado el 1 de diciembre de 2026, de https://riverpod.dev/docs/introduction/getting_started
+
 SmartBear Software. (s. f.). *Swagger documentation*. Recuperado el 10 de octubre de 2026, de https://swagger.io/docs/
 
 SQLite Consortium. (s. f.). *SQLite documentation*. Recuperado el 10 de octubre de 2026, de https://www.sqlite.org/docs.html
-
 
 # Anexos
 
