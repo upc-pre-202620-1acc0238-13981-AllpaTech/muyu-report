@@ -1057,7 +1057,7 @@ Creemos que mejoraremos la atención de eventos importantes si agricultores y co
 
 #### Criterios de verificación de las hipótesis
 
-Cada hipótesis se comprobará con una métrica, una línea base medida antes de usar Muyu y una meta para un periodo de observación de ocho semanas con usuarios que utilicen la aplicación en sus propios dispositivos. Hasta el cierre de esta entrega, las entrevistas de validación permitieron comprobar la comprensión de los flujos, pero no el cumplimiento de estas metas, por lo que las hipótesis se mantienen pendientes de validación.
+Cada hipótesis se comprobará con una métrica, una línea base medida antes de usar Muyu y una meta para un periodo de observación de ocho semanas con usuarios que utilicen la aplicación en sus propios dispositivos. En esta entrega, las entrevistas de validación comprobaron la comprensión de los flujos; el cumplimiento de las metas se medirá en un piloto de ocho semanas con agricultores y comerciantes que usen la aplicación en sus propios dispositivos.
 
 La [Tabla 1.1](#tabla-1-1) resume los criterios de verificación de cada hipótesis.
 
@@ -10978,7 +10978,7 @@ Mantener el selector de tipo de cultivo y añadir un campo opcional «Variedad»
 
 13. En términos generales, el proyecto permitió obtener una versión funcional de la Landing Page, de las aplicaciones móviles en Kotlin y Flutter y del backend. El financiamiento, la custodia en Escrow y la liberación de pagos se simulan dentro del backend, sin un proveedor de pagos.
 
-14. Las entrevistas de validación permitieron comprobar que los usuarios comprenden los flujos principales, aunque se realizaron con el emulador controlado por el entrevistador. Las hipótesis de Lean UX, como el aumento de reportes entregados a tiempo o la reducción del tiempo de aprobación, siguen pendientes de validación con los criterios de la Tabla 1.1, por lo que la viabilidad del negocio todavía no puede afirmarse.
+14. Las entrevistas de validación permitieron comprobar que los usuarios comprenden los flujos principales, aunque se realizaron con el emulador controlado por el entrevistador. Las hipótesis de Lean UX, como el aumento de reportes entregados a tiempo o la reducción del tiempo de aprobación, se comprobarán con los criterios de la Tabla 1.1 en un piloto de ocho semanas; sus resultados permitirán evaluar la viabilidad del negocio.
 
 ## Recomendaciones
 
