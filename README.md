@@ -10451,21 +10451,36 @@ Los commits del 29 de noviembre de 2026 en el repositorio `AllpaTech/Muyu-app-fl
 
 ### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-La [Tabla 115](#tabla-115) resume las pruebas ejecutadas durante el Sprint 3.
+El Testing Suite del Sprint 3 comprende las pruebas unitarias y de widgets de la aplicación Flutter que se ajustaron junto con los cambios del 29 de noviembre de 2026. Las 92 pruebas de la suite se aprueban sobre la rama `develop` con `flutter test`. Las respuestas del backend se simulan en las pruebas, por lo que no verifican la integración con un backend real. La [Tabla 115](#tabla-115) relaciona cada prueba con su user story.
 
 <p id="tabla-115"><strong>Tabla 115.</strong> Testing Suite Evidence for Sprint Review</p>
 
 | Test ID | User Story / Technical Story | Test Type | Test Scenario | Expected Result | Obtained Result | Status |
 |---|---|---|---|---|---|---|
-|  |  |  |  |  |  |  |
+| WT3-01 | US03 / US20 | Flutter Unit and Widget Tests | Abrir el asistente de publicación de parcela en tres pasos y avanzar sin completar el primer paso. | Se muestran el paso 1 de 3, la foto de portada y la información de la parcela, y no se avanza con campos vacíos. | `farmer_plots_test.dart`: prueba aprobada | Passed |
+| WT3-02 | US20 / US22 | Flutter Unit and Widget Tests | Abrir una parcela propia desde Mis parcelas. | Se muestran las acciones de editar y de ver solicitudes de visita, y no aparece eliminar en el detalle, como en Kotlin. | `farmer_plots_test.dart`: prueba aprobada | Passed |
+| UT3-01 | US05 / US20 | Flutter Unit and Widget Tests | Financiar una parcela y volver a listarla cuando el servidor todavía la devuelve como disponible. | La parcela sigue financiada en la lista del agricultor y conserva el correo del comerciante que la financió. | `farmer_plots_test.dart` y `merchant_financing_test.dart`: pruebas aprobadas | Passed |
+| WT3-03 | US05 | Flutter Unit and Widget Tests | Financiar una parcela desde su detalle: continuar, elegir transferencia bancaria, aceptar el acuerdo de financiamiento en Escrow y confirmar el pago. | Se muestra el financiamiento confirmado y se guarda la parcela con estado financiado. | `home_and_catalog_test.dart`: prueba aprobada | Passed |
+| WT3-04 | US06 / US32 | Flutter Unit and Widget Tests | Aceptar una solicitud de visita como agricultor, registrar el acuerdo y volver a la parcela. | La solicitud queda aceptada y se muestra el precio acordado. | `plot_visits_test.dart`: pruebas aprobadas | Passed |
+| WT3-05 | US08 / US24 | Flutter Unit and Widget Tests | Registrar la evidencia de un hito desde las pantallas de evidencia: ubicación dentro de la parcela, insumo, dosis y continuar. | La evidencia se envía con foto, insumo y GPS, como la lee Kotlin. | `milestone_evidence_test.dart`: pruebas aprobadas | Passed |
+| WT3-06 | US10 | Flutter Unit and Widget Tests | Revisar la evidencia como comerciante y aprobarla con la opción de aprobar y liberar el pago. | El hito se aprueba y se muestra el monto liberado. | `milestone_evidence_test.dart`: pruebas aprobadas | Passed |
+| UT3-02 | US16 | Flutter Unit and Widget Tests | Redirigir a un usuario con sesión iniciada que aún no eligió rol. | Desde el login pasa a la pantalla de carga y esta no redirige de nuevo. | `app_router_test.dart`: pruebas aprobadas | Passed |
+| WT3-07 | Soporte (incidencias) | Flutter Unit and Widget Tests | Enviar un reporte de incidencia pasando por el paso de foto. | El reporte llega al backend y, si no hay conexión, la pantalla avisa y sigue abierta. | `support_test.dart`: pruebas aprobadas | Passed |
+| WT3-08 | US05 | Flutter Unit and Widget Tests | Financiar una parcela con Yape ingresando el código de aprobación de 6 dígitos. | La confirmación exige el código cuando el método de pago es Yape. | No se implementó una prueba automatizada para este flujo | Pending |
+| WT3-09 | US17 | Flutter Unit and Widget Tests | Recuperar la contraseña con el PIN de seguridad y luego la nueva contraseña. | La recuperación avanza paso a paso y solo cambia la contraseña con el PIN correcto. | No se implementó una prueba automatizada para este flujo | Pending |
 
-La [Tabla 116](#tabla-116) registra los commits de testing del Sprint 3.
+La [Tabla 116](#tabla-116) registra los commits del Sprint 3 que modificaron archivos de prueba. En ellos las pruebas se actualizaron junto con la funcionalidad, por lo que ninguno usa el prefijo `test`.
 
 <p id="tabla-116"><strong>Tabla 116.</strong> Testing Commits Evidence</p>
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-|  |  |  |  |  |  |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`39a8065`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/39a80652cd38d098695be423d06c4804f4bff1ec) | `feat(plot-approval): match farmer visit requests and plot details with Kotlin` | Open the Home plot as AvailablePlotScreen and the My plots plot as MyPlotScreen. Move delete to the My plots menu, as in Kotlin, and show the visit requests on their own screen with accept/decline and outcome actions. The visit row for the merchant reads "Funder". | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`42e3ea6`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/42e3ea6bf3f568373197958c583ff178c60667e9) | `feat(plot-financing): add merchant evidence outcomes and Yape approval` | Replace the merchant evidence dialog with the Kotlin review, verifying, rejected and unavailable screens. The funding review asks for the 6-digit approval code when the payment method is Yape, and the success screen shows the financing as confirmed. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`7d677a6`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/7d677a6ee64939aa31fcefd32318c48f12408ce7) | `feat(incidents): add photo step to the incident report` | Let the farmer attach a photo before sending an incident report, matching the Kotlin flow, and cover the new step in the support test. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`3ddfbd1`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/3ddfbd105884ea02e05e57ac0cf8b9d52d94405b) | `feat(user-management): show loading after login and reorder onboarding` | Open the loading screen only after login, as Kotlin does, instead of after choosing a role or finishing onboarding. Farmers now see the onboarding before choosing a role, and the first page has no back button. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`fedf8b4`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/fedf8b4c4792dc31c2625610439b33d6a753e2ec) | `feat(labor-execution): match farmer evidence screens with Kotlin` | Record evidence through select-milestone, photo-first GPS, cycle milestone art, and a dedicated extension request instead of per-row send forms. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`0831ae9`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/0831ae9749ce815e302369c270a014dda4c780a2) | `feat(plot-financing): keep funded plots funded on the farmer device` | Cache merchant funding locally so the farmer list matches Kotlin when the backend ignores an owner-status update. | 29/11/2026 |
 
 ### 4.2.3.6. Execution Evidence for Sprint Review
 
