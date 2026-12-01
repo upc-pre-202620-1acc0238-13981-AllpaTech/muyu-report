@@ -10488,7 +10488,7 @@ La [Tabla 119](#tabla-119) resume las contribuciones de la iteración.
 
 ## 4.3. Validation Interviews
 
-En esta sección se registran las entrevistas de validación realizadas al finalizar el Sprint 2 con usuarios de los segmentos Agricultor y Comerciante. El objetivo es comprobar si los flujos implementados en la Landing Page y en la aplicación móvil Muyu se entienden y responden a las necesidades identificadas durante el Needfinding.
+En esta sección se registran las entrevistas de validación realizadas durante el Sprint 3 con usuarios de los segmentos Agricultor y Comerciante. El objetivo es comprobar si los flujos implementados en la Landing Page y en la aplicación móvil Muyu se entienden y responden a las necesidades identificadas durante el Needfinding.
 
 La selección fue intencional y buscó participantes con experiencia relevante. Lili Vera Vela, agricultora de 52 años con cerca de veinte años de experiencia en producción de café, se incorporó para contrastar la propuesta con una usuaria experimentada y con condiciones reales de conectividad rural. Este hallazgo motivó ampliar el rango del segmento Agricultor de 20–30 a 20–55 años. Los comerciantes fueron seleccionados por su experiencia o interés comprobable en restaurantes, abastecimiento y acuerdos de compra de productos agrícolas; por ello podían evaluar catálogo, financiamiento, trazabilidad y recepción de cosecha.
 
@@ -10583,7 +10583,7 @@ La [Tabla 102](#tabla-102) presenta las tareas que se indican al comerciante y e
 
 ### 4.3.2. Registro de Entrevistas
 
-Se realizaron cuatro entrevistas de validación: una del segmento Agricultor y tres del segmento Comerciante. Cada registro incluye los datos del entrevistado, una captura del video, el enlace del video en Google Drive con el inicio y la duración de la entrevista, y un resumen de sus principales apreciaciones sobre las tareas asignadas.
+Se realizaron cinco entrevistas de validación: dos del segmento Agricultor y tres del segmento Comerciante. Cada registro presenta los datos disponibles del participante y un resumen de sus principales apreciaciones sobre las tareas asignadas. La evidencia audiovisual será incorporada posteriormente por el integrante responsable de consolidar el video de validación.
 
 La [Tabla 103](#tabla-103) presenta el registro de la entrevista de validación con la agricultora Lili Vera Vela, quien también participó en las entrevistas de Needfinding. La parte del registro de la cuenta se omitió del video para proteger sus datos personales, y su teléfono y correo aparecen difuminados.
 
@@ -10635,17 +10635,28 @@ La [Tabla 103](#tabla-103) presenta el registro de la entrevista de validación 
 
 </table>
 
+La [Tabla 103-A](#tabla-103a) presenta el registro de la segunda entrevista de validación del segmento Agricultor, realizada con Damaly.
+
+<p id="tabla-103a"><strong>Tabla 103-A.</strong> Segmento: Agricultor — Entrevista de validación 2</p>
+
+<table>
+<tr><th colspan="4">Entrevista de validación #2</th></tr>
+<tr><td><strong>Nombre completo</strong></td><td colspan="3">Damaly</td></tr>
+<tr><td><strong>Edad</strong></td><td>30 años</td><td><strong>Procedencia</strong></td><td>Pasco</td></tr>
+<tr><td><strong>Ocupación</strong></td><td>Agricultora</td><td><strong>Fecha y duración</strong></td><td>28/11/2026 · 12 minutos aproximadamente</td></tr>
+<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Damaly revisó la Landing Page y el recorrido de la aplicación desde el rol de agricultor. Consideró que la propuesta se explica de forma resumida, que los botones superiores, los testimonios, la información del equipo y el formulario de contacto facilitan comprender la finalidad de Muyu. En la aplicación completó el registro y recorrió la publicación de una parcela llamada «Ruby», destinada al cultivo de papa blanca, con una extensión aproximada de 4.25 ha. Comprendió el uso de la ubicación, el monto solicitado, el ciclo productivo, las solicitudes de visita, la sincronización de evidencias, los pagos y las preferencias del perfil. Valoró especialmente el orden de las pantallas, la correspondencia entre los textos y los botones, las notificaciones y la información climática. Indicó que la aplicación le ayudaría a mantener organizada la gestión de sus cultivos y a recordar actividades mediante avisos. Como hallazgo de la evaluación, la opción genérica «Papa» no permite registrar la variedad específica «papa blanca», información que puede ser relevante para presentar correctamente la producción agrícola.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Damaly" src="assets/images/chapter04/videos/validacion-damaly.jpg" width="220"></td></tr>
+</table>
+
 La [Tabla 104](#tabla-104) presenta el registro de la entrevista de validación 1 del segmento Comerciante.
 
 <p id="tabla-104"><strong>Tabla 104.</strong> Segmento: Comerciante – Entrevista de validación 1</p>
 
 <table>
 <tr><th colspan="4">Entrevista de validación #1</th></tr>
-<tr><td><strong>Nombre completo</strong></td><td colspan="3">Sebastián Vergara</td></tr>
-<tr><td><strong>Edad</strong></td><td>20 años</td><td><strong>Distrito</strong></td><td>San Juan de Lurigancho</td></tr>
-<tr><td><strong>Ocupación</strong></td><td>Trabaja en el rubro de gastronomía</td><td><strong>Fecha, inicio y duración</strong></td><td>2026-11-11, 6 minutos con 32 segundos</td></tr>
-<tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://drive.google.com/file/d/12kscPQP7XOiz939YWbS7KeuzVwrgqzUX/view?usp=sharing" target="_blank">Ver video de la entrevista en Google Drive</a></td></tr>
-<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Sebastián evaluó la Landing Page y la aplicación móvil desde el rol de comerciante. Consideró que la propuesta es colorida, didáctica, sencilla y fácil de usar; también destacó el tamaño legible de los textos, la variedad de métodos de pago y la utilidad del financiamiento de parcelas. Su respuesta original de 7 u 8 sobre 10 se normalizó a 4 de 5 para mantener la escala común, e identificó el registro y la consulta de parcelas como las tareas más sencillas. La principal dificultad apareció al interpretar el progreso y los desembolsos asociados a las etapas de siembra, riego, fertilización y cosecha, por lo que recomendó explicar este flujo de una manera más comprensible, especialmente para personas mayores con menor familiaridad tecnológica. Indicó que utilizaría Muyu para abastecer un futuro restaurante de cocina de autor.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Sebastián Vergara" src="assets/images/chapter04/videos/validacion-comerciante-01.jpg" width="220"></td></tr>
+<tr><td><strong>Nombre completo</strong></td><td colspan="3">Adrián Reyna</td></tr>
+<tr><td><strong>Edad</strong></td><td>27 años</td><td><strong>Distrito</strong></td><td>Santiago de Surco</td></tr>
+<tr><td><strong>Ocupación</strong></td><td>Administrador de restaurante</td><td><strong>Fecha y duración</strong></td><td>28/11/2026 · 9 minutos aproximadamente</td></tr>
+<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Adrián evaluó la Landing Page y la aplicación móvil desde el rol de comerciante. Consideró que la propuesta se entiende con rapidez y valoró la información inicial para conocer el funcionamiento de Muyu. En la aplicación identificó el catálogo, los precios, los agricultores, el detalle y la ubicación de las parcelas, así como los hitos de siembra, riego, fertilización y cosecha. También comprendió que las alertas sirven para comunicar evidencias o actividades relacionadas con las parcelas financiadas y que el monto se distribuye entre los hitos. Describió la interfaz como didáctica y útil para contactar agricultores, financiar cultivos y gestionar compras de productos para su restaurante. Indicó que usaría y recomendaría Muyu porque le permitiría organizar acuerdos directos y hacer seguimiento a la producción. La principal barrera apareció en el formulario de tarjeta: prefirió no ingresar datos durante la prueba, lo que evidencia que la pantalla debe comunicar con mayor claridad que el pago es simulado, qué información se almacena y qué medidas protegen los datos del usuario.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Adrián Reyna" src="assets/images/chapter04/videos/validacion-adrian-reyna.jpg" width="220"></td></tr>
 </table>
 
 La [Tabla 105](#tabla-105) presenta el registro de la entrevista de validación 2 del segmento Comerciante.
@@ -10706,7 +10717,16 @@ La evaluación de las sesiones de validación sigue el formato UX Heuristics & P
 | **NRC** | 13981 |
 | **PROFESORES** | Todos |
 | **AUDITOR** | AllpaTech |
-| **CLIENTE(S)** | Sebastián Vergara (segmento Comerciante) |
+| **CLIENTE(S)** | Damaly (segmento Agricultor) |
+
+| | |
+|---|---|
+| **CARRERA** | Ingeniería de Software |
+| **CURSO** | 1acc0238 Aplicaciones para dispositivos móviles |
+| **NRC** | 13981 |
+| **PROFESORES** | Todos |
+| **AUDITOR** | AllpaTech |
+| **CLIENTE(S)** | Adrián Reyna (segmento Comerciante) |
 
 | | |
 |---|---|
@@ -10768,7 +10788,8 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 | 4 | El financiamiento no explica con claridad cuánto dinero queda retenido y cuándo se libera cada parte | 3 | Usabilidad: Visibilidad del estado del sistema |
 | 5 | La landing page no explica qué ocurre con los fondos retenidos ante retrasos o desacuerdos| 2 | Coincidencia entre el sistema y el mundo real |
 | 6 | Las notificaciones no priorizan claramente las evidencias pendientes de revisión | 2 | Usabilidad: Reconocimiento antes que recuerdo |
-| 7 | La relación entre las etapas agrícolas y la liberación de los desembolsos requiere una explicación más sencilla | 2 | Usabilidad: Coincidencia entre el sistema y el mundo real |
+| 7 | El formulario de tarjeta no comunica suficientemente que el pago es simulado ni cómo se protegen los datos | 3 | Usabilidad: Prevención de errores |
+| 8 | El registro de la parcela no permite especificar la variedad del cultivo | 2 | Usabilidad: Coincidencia entre el sistema y el mundo real |
 
 **DESCRIPCIÓN DE PROBLEMAS:**
 
@@ -10892,20 +10913,35 @@ La [Figura 234](#figura-234) muestra la pantalla de notificaciones del comercian
 
 Destacar las evidencias pendientes mediante una etiqueta como “Acción requerida”, un color diferenciado y un botón directo para abrir la evidencia. Las notificaciones informativas de clima o actividad pueden mantenerse en una sección secundaria.
 
-**PROBLEMA #7: La relación entre las etapas agrícolas y la liberación de los desembolsos requiere una explicación más sencilla**
+**PROBLEMA #7: El formulario de tarjeta no comunica suficientemente que el pago es simulado ni cómo se protegen los datos**
+
+Severidad: 3<br>
+Heurística violada: Usabilidad - Prevención de errores
+
+*Problema:*
+
+Durante la entrevista de validación, Adrián Reyna comprendió el catálogo, el detalle de las parcelas, los hitos y la distribución general del financiamiento. Al llegar al registro de la tarjeta manifestó que no ingresaría sus datos durante la prueba. La pantalla solicita número, titular, vencimiento y CVV, pero la explicación visible no le permitió distinguir con suficiente confianza si se trataba de una simulación ni qué información quedaría almacenada.
+
+La falta de contexto antes de solicitar datos financieros puede detener el flujo de financiamiento incluso cuando el usuario comprende y valora el resto de la propuesta. También incrementa el riesgo de que se introduzcan datos reales innecesariamente en un prototipo académico.
+
+*Recomendación:*
+
+Mostrar antes del formulario un aviso visible que indique que el pago es simulado y que deben utilizarse datos de prueba. Explicar qué campos se conservan, ocultar la información sensible y ofrecer una tarjeta de demostración o un botón para completar datos de prueba sin exponer información financiera real.
+
+**PROBLEMA #8: El registro de la parcela no permite especificar la variedad del cultivo**
 
 Severidad: 2<br>
 Heurística violada: Usabilidad - Coincidencia entre el sistema y el mundo real
 
 *Problema:*
 
-Durante la entrevista de validación, Sebastián Vergara comprendió el registro, la consulta de parcelas y la selección de los métodos de pago. Sin embargo, desde el minuto 5:44 indicó que se confundió al interpretar el progreso de siembra, riego, fertilización y cosecha. Aunque pudo continuar después de recibir una explicación verbal, la relación entre cada etapa agrícola y la liberación progresiva del financiamiento no resultó suficientemente clara por sí sola.
+Durante la publicación de la parcela «Ruby», Damaly indicó que cultivaba papa blanca. El formulario permitió seleccionar únicamente el tipo general «Papa», por lo que la variedad específica no quedó registrada. Para un agricultor, la variedad forma parte de la descripción real del producto y puede influir en el interés, precio y decisión de compra del comerciante.
 
-Esta dificultad puede afectar especialmente a comerciantes que no conocen el proceso agrícola y a personas mayores con menor familiaridad tecnológica, quienes podrían necesitar ayuda externa para comprender cuándo avanza una etapa y cuándo corresponde liberar un desembolso.
+Aunque esta limitación no impidió terminar la publicación, reduce la precisión de la información mostrada en el catálogo y obliga al usuario a simplificar un dato relevante de su producción.
 
 *Recomendación:*
 
-Incorporar una línea de progreso numerada con una explicación breve de cada etapa, la actividad que debe completarse y el desembolso relacionado. Se recomienda utilizar lenguaje sencillo, iconos reconocibles y ayudas contextuales que permitan comprender el flujo sin abandonar la pantalla de financiamiento.
+Mantener el selector de tipo de cultivo y añadir un campo opcional «Variedad» con sugerencias frecuentes y la posibilidad de escribir otra opción. El catálogo y el detalle de la parcela deben mostrar ambos datos, por ejemplo, «Papa · variedad blanca».
 
 # Conclusiones y Recomendaciones
 
