@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
     <img alt="UPC logo transparente" src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png"><br>
 </div>
 
@@ -144,7 +144,11 @@
 | TB2 | 29-11-2026 | Orellana Rodriguez, Mel Andree | Paso de foto en el reporte de incidencias del agricultor. |
 | TB2 | 29-11-2026 | Orellana Rodriguez, Mel Andree | Detalle de parcela sin financiamiento igual a Kotlin (desde Inicio y desde Mis Parcelas), solicitudes de visita en pantalla completa con aceptar, rechazar y registrar resultado, y selección de hora por chips. |
 | TB2 | 30-11-2026 | Orellana Rodriguez, Mel Andree | Actualización del Registro de Versiones, Project Report Collaboration Insights y Student Outcome 7 con mis aportes de TB2. |
+| TB2 | 30-11-2026 | Berrospi Marin, Angel Guillermo | Actualización del Registro de Versiones. |
+| TB2 | 30-11-2026 | Berrospi Marin, Angel Guillermo | Actualización del Project Report Collaboration Insights. |
+| TB2 | 30-11-2026 | Berrospi Marin, Angel Guillermo | Desarrollo de Student Outcome 7 y cambios en el reporte. |
 | TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Correcciones de la retroalimentación de AV2: carátula de Informe de Trabajo Final, diagramas C4 y Tactical-Level DDD según el monolito modular implementado, origen de los datos y endpoints por plataforma (Tabla 98.1), alcance simulado del financiamiento y Escrow, estado integrado de WI-29 y WI-30, segmento agricultor de 20 a 60 años, criterios de verificación de las hipótesis (Tabla 1.1), limitaciones del método de validación, conclusiones, recomendaciones y bibliografía por categorías con INEI y SENAMHI. |
+| TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Integración de la evidencia del Sprint 3 y registro de las cuatro entrevistas de validación con los participantes en cámara. |
 </div>
 
 ## Project Report Collaboration Insights
@@ -153,11 +157,11 @@
 
 | Integrante | Tareas Asignadas |
 |---|---|
-| Angel Guillermo Berrospi Marin | Desarrollo de la actualización de las User stories y creación de su estructura, Desarrollo de la actualización del Impact Mapping, Desarrollo de Entrevistas, Desarrollo de la actualización del Porduct Backlog y su estructura, Desarrollo de Mobile Applications . |
+| Angel Guillermo Berrospi Marin | Desarrollo de la actualización de las User stories y creación de su estructura, Desarrollo de la actualización del Impact Mapping, Desarrollo de Entrevistas, Desarrollo de la actualización del Product Backlog y su estructura, Desarrollo de Mobile Applications, Desarrollo de los diseños de la aplicación, Cambios en el report, Actualizaciones en el android studio.|
 | Mel Andree Orellana Rodriguez | Creación e inicialización de la estructura técnica del reporte, desarrollo de la sección de obtención de requisitos, priorización del Product Backlog, diseño y desarrollo de diagramas de EventStorming (Big Picture), Bounded Context Canvases, Context Map, Desarrollo de la Estructura del Frontend, Implementación Responsive en el Landing Page, Correcciones en el Backend, Correcciones del Impact Mapping, Implementación del Bounded Context Users y diagramas de arquitectura de software C4 (Contexto, Contenedor y Despliegue). Para TB2, desarrollo de la aplicación Flutter en el repositorio `Muyu-app-flutter`: navegación y perfiles por rol, catálogo, Mis Parcelas, publicación de parcelas con mapa, financiamiento con recibo de escrow y código de aprobación para Yape, evidencias de hito y su revisión, visitas, alertas climáticas, recuperación de contraseña e incidencias, alineados con Kotlin y Figma; además, actualización de estas secciones del informe. |
 | Arroyo Gonzales, Emily Juliette | Desarrollo de la edición y organización del informe correspondiente al primer entregable, redacción y revisión del Capítulo I, diseño de pantallas seleccionadas para el mockup de la aplicación móvil, organización visual de los flujos del Agricultor y del Comerciante, redacción de los Wireflow Diagrams, y documentación de los User Flow Diagrams con sus respectivos Happy Paths y Unhappy Paths.|
 | Jennifer Yamilet Riveros Vera | Diseño y registro de entrevistas para los segmentos Agricultor y Comerciante / Comprador; elaboración y actualización de User Personas, User Task Matrix, User Journey Maps y Empathy Maps; análisis de entrevistas y dispositivos móviles; participación en Big Picture Event Storming y Ubiquitous Language. Para TB1, desarrollo del diseño UI/UX del Capítulo III, incluyendo Style Guidelines, Information Architecture, Landing Page Wireframe y Mock-up, diseño responsive, mock-ups de la aplicación móvil, Wireflows y User Flow Diagrams para los flujos de Agricultor y Comerciante, además de la organización de componentes y assets visuales del producto. Para AV2, implementación del Home del agricultor según Figma, persistencia de sesión y aislamiento de datos por usuario, historial de pagos desde los hitos, y redacción del Sprint 2 en el Capítulo IV. |
-|Gonzalo Samuel Quintanilla Pozo | Desarrollo del diseño táctico de la arquitectura de software mediante Domain-Driven Design (Capítulo 2.6). Lideré la estructuración de las capas de Dominio, Interfaz, Aplicación e Infraestructura, así como la elaboración de los diagramas de componentes, diagramas de clases de dominio y diseño de esquemas de base de datos para los Bounded Contexts: Contract & Escrow Service, Parcel Management Service, Implementación del Backend, Implementación de la Fake Api, Correcciones del Frontend en la parte de Evidencias, Implementación de la Estructura de la Landing, Despliegue de la Landing, Despliegue del Frontend, Despliegue de la Fake Api, Despliegue del Backend y MUYU Mobile Offline Sync Context.|
+| Gonzalo Samuel Quintanilla Pozo | Desarrollo del diseño táctico mediante DDD, arquitectura de monolito modular .NET 8, backend y despliegues iniciales. En Android implementó catálogo, detalle, visitas, financiamiento, estados alternativos y comprobante PDF; en Flutter inició la migración del detalle y financiamiento. Para TB2 revisó la arquitectura, eliminó referencias tecnológicas inconsistentes, documentó la integración real con Railway, delimitó la simulación de Escrow, actualizó Sprint 3, validación, métricas, conclusiones, bibliografía y trazabilidad del release. |
 </div>
 
 
@@ -201,6 +205,7 @@ El Student Outcome 7 establece que el estudiante debe ser capaz de adquirir y ap
             <li><b> AV1 - Angel Guillermo Berrospi Marin:</b> Fomenté comunicación con el grupo para tener un buen entendimiento del proyecto realizado, asi mismo ayude en la realización de diferentes puntos del proyecto, por ejemplo el capítulo 2 con el impact mapping, user stories y entrevistas, de esa forma avance el trabajo. </li>
             <li><b> TB1 - Angel Guillermo Berrospi Marin:</b> Fomenté interacciones grupales para tener un buen entendimiento del proyecto realizado y progreso del mismo, asi mismo ayude en la realización de diferentes puntos del proyecto, por ejemplo en la corrección de el capítulo 2 con el impact mapping, user stories, product backlog entre otros, de esa forma avance el trabajo. </li>
             <li><b> AV2 - Angel Guillermo Berrospi Marin:</b> Mantuve una comunicación constante con el equipo para coordinar las mejoras de la aplicación MUYU según el prototipo de Figma. Contribuí al desarrollo de las pantallas y la navegación del agricultor, ajusté los encabezados e implementé los flujos visuales de cambio de contraseña y PIN. </li>                        
+            <li><b> TB2 - Angel Guillermo Berrospi Marin:</b> Mantuve  comunicación con el equipo para el desarrollo de mejoras de la aplicación y el reporte. Contribuí al desarrollo del reporte y las falencias que habían. </li>                        
             <li><b> AV1 - Mel Andree Orellana Rodriguez:</b> Investigué e implementé conceptos clave de Domain-Driven Design (DDD) y arquitectura de software C4 para estructurar el informe del proyecto Muyu. Además, configuré la estructura inicial del reporte, redacté la sección de obtención de requisitos, prioricé el Product Backlog y desarrollé los diagramas de contexto, contenedores, despliegue y Bounded Context Canvases.</li>
               <li><b> TB1 - Mel Andree Orellana Rodriguez:</b> Profundicé en el desarrollo de aplicaciones web responsivas e investigación de arquitecturas frontend, así como en la estructuración de la interfaz en torno a Bounded Contexts. Apliqué estos conceptos en la construcción de la estructura del frontend, la adaptación responsive del Landing Page, la implementación del Bounded Context de Users y la realización de correcciones tácticas en el backend y en el Impact Mapping.</li>
               <li><b>AV2 - Mel Andree Orellana Rodriguez:</b> Actualicé y apliqué conocimientos de Android nativo con Kotlin y Jetpack Compose para alinear la experiencia del comerciante con Figma. Implementé el restyle del catálogo, My Plots, perfil y notificaciones, el flujo de revisión, aprobación y rechazo de evidencias de hito, el detalle de parcela financiada con CTA de fondeo, el historial de pagos vinculado a la parcela seleccionada y la corrección del flujo de publicación para no completar ubicación ni monto por defecto. Organicé estos cambios en commits pequeños por tema en <code>develop</code> y documenté los work items WI-23 a WI-28, la evidencia de desarrollo y los insights de colaboración, reconociendo que el aprendizaje aplicado también implica dejar trazabilidad verificable cuando los Insights de <code>main</code> no reflejan el trabajo de esa rama.</li>
@@ -221,6 +226,7 @@ El Student Outcome 7 establece que el estudiante debe ser capaz de adquirir y ap
             <li><b>AV1 - Gonzalo Samuel Quintanilla Pozo:</b> Asumí el liderazgo técnico en el diseño táctico de la arquitectura (Domain-Driven Design) desde la sección 2.6. Me encargué de estructurar las capas de Dominio, Aplicación e Infraestructura, y elaboré los diagramas de componentes, clases y diseño de base de datos (relacional y local) para los Bounded Contexts del proyecto.</li>
               <li><b> TB1 - Gonzalo Samuel Quintanilla Pozo:</b> Investigué y apliqué conceptos avanzados de arquitectura de software en .NET 8 (CQRS, monolito modular) e integración continua para servicios web. Implementé la arquitectura base del backend, construí y desplegué la Fake API, realicé correcciones en el flujo de evidencias del frontend y gestioné el despliegue en entornos de producción para la Landing Page, la Fake API y el servicio Backend.</li>
               <li><b>AV2 - Gonzalo Samuel Quintanilla Pozo:</b> Actualicé y apliqué conocimientos de Android nativo con Kotlin y Jetpack Compose para completar el flujo del comerciante. Implementé la carga y filtrado del catálogo, el detalle con ubicación dinámica, la solicitud y confirmación de visitas entre roles, el financiamiento por etapas, los estados de pago no confirmado y parcela no disponible, la generación de comprobantes PDF y la navegación al historial de transacciones. Además, ajusté el inicio de sesión para mantener la autenticación mediante <code>LoginUseCase</code> y retirar opciones sociales que no forman parte del alcance.</li>
+              <li><b>TB2 - Gonzalo Samuel Quintanilla Pozo:</b> Contrasté la documentación con el código actualizado de Android, Flutter y backend. Apliqué conocimientos de trazabilidad de APIs, arquitectura .NET 8 y evaluación de releases para unificar el monolito modular, documentar endpoints y fuentes de datos, diferenciar Escrow simulado de una integración financiera real, y completar las evidencias del Sprint 3 sin presentar como aprobadas pruebas o distribuciones que todavía requieren corrección.</li>
           </ul>
         </td>
         <td style="border: 1px solid #dddddd; padding: 10px; vertical-align: top;">
@@ -236,6 +242,7 @@ El Student Outcome 7 establece que el estudiante debe ser capaz de adquirir y ap
             <li><b> AV1 - Angel Guillermo Berrospi Marin:</b> Participé activamente en el desarrollo del proyecto, tanto en la realización de tareas cómo entrar a las reuniones programadas para la coordinación de diferentes puntos, establecí mi propia métrica con respecto a los puntos que me tocaron y de esa forma pude desempeñar un buen rendimiento tanto en ayuda para el grupo cómo para la finalización del proyecto. </li>
             <li><b> TB1 - Angel Guillermo Berrospi Marin:</b> Participé en el desarrollo del proyecto, en la realización de tareas cómo integrarme a las reuniones programadas para la coordinación de los puntos que necesitaban corrección, establecí una métrica con respecto a los puntos que me tocaron y que se me asignaron para su respectivo desarrollo, de esa forma pude desempeñar un buen rendimiento tanto en ayuda para el grupo cómo para la finalización del proyecto. </li>
             <li><b> AV2 - Angel Guillermo Berrospi Marin:</b> Participé activamente en el desarrollo de la aplicación MUYU, organizando mis tareas en avances concretos y verificables mediante commits. Implementé mejoras en las pantallas y la navegación del agricultor, así como los flujos visuales de cambio de contraseña y PIN, siguiendo el diseño de Figma. Trabajé en una rama independiente y comprobé la compilación de la aplicación para facilitar la revisión y posterior integración de mis aportes con el trabajo del equipo. </li>            
+            <li><b> TB2 - Angel Guillermo Berrospi Marin:</b> Participé activamente en el desarrollo de la aplicación MUYU, organizando mis tareas. Implementé mejoras en las pantallas y la navegación del agricultor. Trabajé en una rama independiente y comprobé las mejoras en el reporte. </li>            
             <li><b> AV1 - Mel Andree Orellana Rodriguez:</b> Asumí el rol de mantener la coherencia técnica de la documentación del proyecto, aprendiendo dinámicamente sobre la técnica EventStorming (Big Picture) para modelar adecuadamente el dominio, además de integrar continuamente mejoras en el backlog y en los assets visuales del repositorio dentro del flujo de trabajo del equipo.</li>
               <li><b> TB1 - Mel Andree Orellana Rodriguez:</b> Evalué de forma continua los requisitos visuales y funcionales planteados en el informe para asegurar su correcta traducción al código, identificando áreas de mejora en el Impact Mapping y en la gestión de usuarios que requirieron refactorizaciones en el backend y ajustes de maquetación en el frontend para lograr una plataforma completamente responsiva.</li>
               <li><b>AV2 - Mel Andree Orellana Rodriguez:</b> Durante el Sprint 2 revisé de forma continua las diferencias entre Figma y la implementación móvil, ajusté copy bilingüe, navegación y estados vacíos, y validé que el detalle, la evidencia y los pagos correspondieran a la parcela seleccionada. Este proceso me permitió reconocer que el aprendizaje permanente incluye corregir datos por defecto, mantener commits temáticos y actualizar el informe para que las contribuciones del equipo sean comprobables.</li>
@@ -698,11 +705,9 @@ La numeración de figuras y tablas inicia en el Capítulo I y abarca el contenid
 - [Figura 230](#figura-230) — Formulario de ubicación de la parcela
 - [Figura 231](#figura-231) — Pantalla Cuenta bancaria con billeteras digitales
 - [Figura 232](#figura-232) — Pantalla de financiamiento
-- [Figura 233](#figura-233) — Catálogo de parcelas y opciones de filtro
-- [Figura 234](#figura-234) — Notificaciones del comerciante
-- [Figura 235](#figura-235) — Video App Validation
-- [Figura 236](#figura-236) — Video About the product
-- [Figura 237](#figura-237) — Video About the team
+- [Figura 233](#figura-233) — Video App Validation
+- [Figura 234](#figura-234) — Video About the product
+- [Figura 235](#figura-235) — Video About the team
 - [Tabla 97.1](#tabla-971) — Testing Commits Evidence
 - [Tabla 98.1](#tabla-981) — Origen de los datos por funcionalidad y plataforma
 ### Tablas
@@ -813,6 +818,7 @@ La numeración de figuras y tablas inicia en el Capítulo I y abarca el contenid
 - [Anexo A](#anexo-a-reporte-de-análisis-de-entrevistas-en-power-bi) — Reporte de análisis de entrevistas en Power BI
 - [Anexo B](#anexo-b-needfinding) — Materiales de Needfinding
 - [Anexo C](#anexo-c-video-de-presentación-de-tb1) — Video de presentación de TB1
+- [Anexo D](#anexo-d-verificación-de-release-tb2) — Verificación de release TB2
 
 <div style="page-break-before: always;"></div>
 
@@ -10394,27 +10400,31 @@ La [Tabla 111](#tabla-111) organiza la información correspondiente al Sprint Pl
 | Sprint #3 | |
 |---|---|
 | **Sprint Planning Background** | |
-| **Date** | |
-| **Time** | |
-| **Location** | |
-| **Prepared By** | |
-| **Attendees (to planning meeting)** | |
-| **Sprint 2 Review Summary** | |
-| **Sprint 2 Retrospective Summary** | |
-| **Sprint Goal & User Stories** | |
-| **Sprint 3 Goal** | |
-| **Sprint 3 Velocity** | |
-| **Sum of Story Points** | |
+| **Date** | 2026-11-29 |
+| **Time** | 12:13 PM |
+| **Location** | Reunión virtual mediante Google Meet |
+| **Prepared By** | Riveros Vera, Jennifer Yamilet |
+| **Attendees (to planning meeting)** | Orellana Rodriguez, Mel Andree / Berrospi Marin, Angel Guillermo / Arroyo Gonzales, Emily Juliette / Riveros Vera, Jennifer Yamilet / Quintanilla Pozo, Gonzalo Samuel |
+| **Sprint 2 Review Summary** | En el Sprint 2 se publicaron y gestionaron las parcelas del agricultor, el catálogo y el detalle del comerciante, el financiamiento y la revisión de evidencias. La aplicación Flutter avanzó en perfiles, navegación, pagos y evidencias. La revisión del informe dejó observaciones que esta planificación incorpora. |
+| **Sprint 2 Retrospective Summary** | La revisión pidió describir una sola arquitectura, el monolito modular en .NET 8, sin microservicios ni JpaRepository, y alinear los diagramas con los componentes reales. Cada funcionalidad debe indicar si usa almacenamiento local, Fake API o el backend principal, con su endpoint y método HTTP. En financiamiento y Escrow hay que aclarar si los estados se simulan o si existe una integración de prueba. En Flutter se debe separar lo implementado, probado, revisado e integrado; WI-29 y WI-30 quedaron integrados en `develop` mediante los Pull Requests del 11 y 12 de noviembre. Las recomendaciones deben coincidir con lo ya registrado, como la recuperación de contraseña y la sincronización sin conexión, y precisar lo pendiente en cada plataforma. También se corrigen la cronología del Sprint 2, los tiempos del video de validación, la justificación de los entrevistados, la escala de evaluación, las metas de las hipótesis, las fuentes de INEI y SENAMHI, las referencias que el PDF muestra sin procesar y el nombre de la entrega en la portada. |
+| **Sprint Goal & User Stories** | US03, US05, US06, US32, US08, US10, US17 y US18, junto con las tareas técnicas de documentación y validación del release TB2. |
+| **Sprint 3 Goal** | **Our focus is on** aligning the Flutter flows with the Kotlin application and correcting the report so the architecture, data sources, financing, validation and recommendations match the implementation.<br><br>**We believe it delivers** the same visit, funding, evidence, incident and account-recovery behavior on Flutter, and a report that states what is implemented, simulated or still pending.<br><br>**This will be confirmed when** those Flutter screens follow the Kotlin flow and each documented function names its data source, HTTP method and endpoint. |
+| **Sprint 3 Velocity** | 35 Story Points |
+| **Sum of Story Points** | 35 Story Points (US03: 5, US05: 5, US06: 5, US32: 5, US08: 5, US10: 5, US17: 3, US18: 2). |
 
 ### 4.2.3.2. Aspect Leaders and Collaborators
 
-La [Tabla 112](#tabla-112) presenta la asignación de líderes y colaboradores para los aspectos de esta iteración.
+Para el Sprint 3 se mantiene la misma distribución de liderazgo y colaboración del Sprint 2. La [Tabla 112](#tabla-112) presenta esa asignación.
 
 <p id="tabla-112"><strong>Tabla 112.</strong> Aspect Leaders and Collaborators</p>
 
 | Team Member (Last Name, First Name) | GitHub Username | Mobile Application (L/C) | Services & Deployment (L/C) | Landing Page (L/C) | UI/UX & Documentation (L/C) |
 |---|---|---|---|---|---|
-|  |  |  |  |  |  |
+| Orellana Rodriguez, Mel Andree | melandree8 | C | C | L | C |
+| Berrospi Marin, Angel Guillermo | Guille-berrs | C | C | C | C |
+| Arroyo Gonzales, Emily Juliette | Em2920 | C | C | C | L |
+| Riveros Vera, Jennifer Yamilet | Jennivz | L | C | C | L |
+| Quintanilla Pozo, Gonzalo Samuel | GoldQP | L | C | C | C |
 
 ### 4.2.3.3. Sprint Backlog 3
 
@@ -10426,35 +10436,70 @@ La [Tabla 113](#tabla-113) registra los work items del Sprint 3.
 |---|---|---|---|---|---|---|---|
 | **User Story** |  | **Work-Item / Task** |  |  |  |  |  |
 | **Id** | **Title** | **Id** | **Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
-|  |  |  |  |  |  |  |  |
+| US03 | Publicación de nueva parcela | WI-31 | Publicación en tres pasos con mapa OSM | Rehacer la publicación y edición de parcelas como un formulario de tres pasos y mostrar la ubicación en un mapa OSM, como en Kotlin. | 6 | Orellana, Mel Andree | Done |
+| US05 | Financiamiento directo de parcela | WI-32 | Parcela sin financiamiento y revisión con Yape | Mostrar al agricultor y la nota de Escrow en parcelas sin financiar y pedir el código de aprobación de 6 dígitos cuando el método de pago es Yape. | 5 | Orellana, Mel Andree | Done |
+| US05 | Financiamiento directo de parcela | WI-33 | Parcelas financiadas en el dispositivo del agricultor | Conservar el estado financiado de la parcela en la lista del agricultor cuando el backend todavía la devuelve como disponible. | 3 | Orellana, Mel Andree | Done |
+| US06 | Solicitud de visita presencial a la parcela | WI-34 | Selección de hora por chips | Elegir la hora de la visita mediante chips en lugar de un único botón. | 2 | Orellana, Mel Andree | Done |
+| US32 | Respuesta del agricultor a una solicitud de visita | WI-35 | Solicitudes de visita en pantalla completa | Mostrar las solicitudes en su propia pantalla con aceptar, rechazar y registrar el resultado. | 4 | Orellana, Mel Andree | Done |
+| US08 | Registro fotográfico de evidencia | WI-36 | Pantallas de evidencia del agricultor | Registrar la evidencia eligiendo el hito, tomando primero la foto con GPS y solicitando prórroga en una pantalla propia. | 5 | Orellana, Mel Andree | Done |
+| US10 | Aprobación de evidencia y orden de liberación de pago | WI-37 | Revisión de evidencias del comerciante | Reemplazar el diálogo de revisión por las pantallas de Kotlin: evidencia, aprobar o rechazar, confirmación, verificación y motivo de rechazo. | 5 | Orellana, Mel Andree | Done |
+| US17 | Recuperación segura de contraseña | WI-38 | PIN de seguridad y recuperación por pasos | Recuperar la contraseña pasando por el PIN de seguridad y luego la nueva contraseña. | 4 | Orellana, Mel Andree | Done |
+| US18 | Recorrido de bienvenida según el rol | WI-39 | Carga tras el inicio de sesión y orden del onboarding | Mostrar la pantalla de carga solo después del inicio de sesión y presentar el onboarding antes de elegir el rol. | 2 | Orellana, Mel Andree | Done |
+| TS | Soporte | WI-40 | Foto en el reporte de incidencias | Permitir que el agricultor adjunte una foto antes de enviar una incidencia. | 2 | Orellana, Mel Andree | Done |
+| TS | Documentación TB2 | WI-41 | Correcciones del informe | Aplicar la retroalimentación de AV2: arquitectura, origen de datos, alcance de Escrow, hipótesis medibles, referencias, conclusiones y recomendaciones. | 8 | Riveros, Jennifer | Done |
+| TS | Validación TB2 | WI-42 | Entrevistas de validación con cámara | Realizar y registrar las entrevistas de validación del Sprint 3 con los participantes visibles en cámara. | 4 | Quintanilla, Gonzalo / Berrospi, Angel | Done |
 
 ### 4.2.3.4. Development Evidence for Sprint Review
 
-La [Tabla 114](#tabla-114) presenta los commits asociados al trabajo de esta iteración.
+Los commits del 29 de noviembre de 2026 en el repositorio `AllpaTech/Muyu-app-flutter` quedaron integrados en la rama `develop`. Registran las solicitudes de visita, el detalle de parcela sin financiamiento, la revisión de evidencias y el código de aprobación de Yape, la foto en el reporte de incidencias, el PIN y la recuperación de contraseña, la pantalla de carga y el onboarding, las evidencias de hito, el guardado local de parcelas fondeadas y la publicación con mapa OSM. La [Tabla 114](#tabla-114) presenta esos commits.
 
 <p id="tabla-114"><strong>Tabla 114.</strong> Development Evidence for Sprint Review</p>
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-|  |  |  |  |  |  |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`39a8065`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/39a80652cd38d098695be423d06c4804f4bff1ec) | `feat(plot-approval): match farmer visit requests and plot details with Kotlin` | Open the Home plot as AvailablePlotScreen and the My plots plot as MyPlotScreen. Move delete to the My plots menu, as in Kotlin, and show the visit requests on their own screen with accept/decline and outcome actions. The visit row for the merchant reads "Funder". | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`7f338b3`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/7f338b34e83e414ba61867781c31732133f94725) | `feat(plot-financing): align unfunded merchant plot detail and visit request` | Show the farmer and the escrow note on unfunded plots, hide the financial status until the plot is funded, and pick the visit time from chips instead of cycling through a single button. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`42e3ea6`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/42e3ea6bf3f568373197958c583ff178c60667e9) | `feat(plot-financing): add merchant evidence outcomes and Yape approval` | Replace the merchant evidence dialog with the Kotlin review, verifying, rejected and unavailable screens. The funding review asks for the 6-digit approval code when the payment method is Yape, and the success screen shows the financing as confirmed. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`7d677a6`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/7d677a6ee64939aa31fcefd32318c48f12408ce7) | `feat(incidents): add photo step to the incident report` | Let the farmer attach a photo before sending an incident report, matching the Kotlin flow, and cover the new step in the support test. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`86b4df1`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/86b4df104f138c26c9423948b8bd8ab93684301c) | `feat(user-management): add safety PIN and step-by-step password recovery` | Walk the password recovery through the safety PIN, then the new password, as Kotlin does. Remove the safety PIN entries from the profile screens, which keep only change password and change PIN. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`3ddfbd1`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/3ddfbd105884ea02e05e57ac0cf8b9d52d94405b) | `feat(user-management): show loading after login and reorder onboarding` | Open the loading screen only after login, as Kotlin does, instead of after choosing a role or finishing onboarding. Farmers now see the onboarding before choosing a role, and the first page has no back button. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`ff63b0a`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/ff63b0a695cdc3753325a6bcf9416e63fcf8d4e2) | `feat(plot-financing): replace the merchant evidence dialog with Kotlin review screens` | Walk merchants through milestone evidence, approve-or-reject, confirmation, and a rejection reason instead of an alert dialog. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`fedf8b4`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/fedf8b4c4792dc31c2625610439b33d6a753e2ec) | `feat(labor-execution): match farmer evidence screens with Kotlin` | Record evidence through select-milestone, photo-first GPS, cycle milestone art, and a dedicated extension request instead of per-row send forms. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`0831ae9`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/0831ae9749ce815e302369c270a014dda4c780a2) | `feat(plot-financing): keep funded plots funded on the farmer device` | Cache merchant funding locally so the farmer list matches Kotlin when the backend ignores an owner-status update. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`aec478a`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/aec478a56b2f7d1f7237989dd7c830fd7a49334b) | `feat(plot-approval): align the publish wizard and OSM plot map with Kotlin` | Rebuild the farmer publish/edit flow as a three-step form, clip photos with rounded frames, and preview the plot on an OSM embed instead of blocked tiles. | 29/11/2026 |
 
 ### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-La [Tabla 115](#tabla-115) resume las pruebas ejecutadas durante el Sprint 3.
+El Testing Suite del Sprint 3 comprende las pruebas unitarias y de widgets de la aplicación Flutter que se ajustaron junto con los cambios del 29 de noviembre de 2026. Las 92 pruebas de la suite se aprueban sobre la rama `develop` con `flutter test`. Las respuestas del backend se simulan en las pruebas, por lo que no verifican la integración con un backend real. La [Tabla 115](#tabla-115) relaciona cada prueba con su user story.
 
 <p id="tabla-115"><strong>Tabla 115.</strong> Testing Suite Evidence for Sprint Review</p>
 
 | Test ID | User Story / Technical Story | Test Type | Test Scenario | Expected Result | Obtained Result | Status |
 |---|---|---|---|---|---|---|
-|  |  |  |  |  |  |  |
+| WT3-01 | US03 / US20 | Flutter Unit and Widget Tests | Abrir el asistente de publicación de parcela en tres pasos y avanzar sin completar el primer paso. | Se muestran el paso 1 de 3, la foto de portada y la información de la parcela, y no se avanza con campos vacíos. | `farmer_plots_test.dart`: prueba aprobada | Passed |
+| WT3-02 | US20 / US22 | Flutter Unit and Widget Tests | Abrir una parcela propia desde Mis parcelas. | Se muestran las acciones de editar y de ver solicitudes de visita, y no aparece eliminar en el detalle, como en Kotlin. | `farmer_plots_test.dart`: prueba aprobada | Passed |
+| UT3-01 | US05 / US20 | Flutter Unit and Widget Tests | Financiar una parcela y volver a listarla cuando el servidor todavía la devuelve como disponible. | La parcela sigue financiada en la lista del agricultor y conserva el correo del comerciante que la financió. | `farmer_plots_test.dart` y `merchant_financing_test.dart`: pruebas aprobadas | Passed |
+| WT3-03 | US05 | Flutter Unit and Widget Tests | Financiar una parcela desde su detalle: continuar, elegir transferencia bancaria, aceptar el acuerdo de financiamiento en Escrow y confirmar el pago. | Se muestra el financiamiento confirmado y se guarda la parcela con estado financiado. | `home_and_catalog_test.dart`: prueba aprobada | Passed |
+| WT3-04 | US06 / US32 | Flutter Unit and Widget Tests | Aceptar una solicitud de visita como agricultor, registrar el acuerdo y volver a la parcela. | La solicitud queda aceptada y se muestra el precio acordado. | `plot_visits_test.dart`: pruebas aprobadas | Passed |
+| WT3-05 | US08 / US24 | Flutter Unit and Widget Tests | Registrar la evidencia de un hito desde las pantallas de evidencia: ubicación dentro de la parcela, insumo, dosis y continuar. | La evidencia se envía con foto, insumo y GPS, como la lee Kotlin. | `milestone_evidence_test.dart`: pruebas aprobadas | Passed |
+| WT3-06 | US10 | Flutter Unit and Widget Tests | Revisar la evidencia como comerciante y aprobarla con la opción de aprobar y liberar el pago. | El hito se aprueba y se muestra el monto liberado. | `milestone_evidence_test.dart`: pruebas aprobadas | Passed |
+| UT3-02 | US16 | Flutter Unit and Widget Tests | Redirigir a un usuario con sesión iniciada que aún no eligió rol. | Desde el login pasa a la pantalla de carga y esta no redirige de nuevo. | `app_router_test.dart`: pruebas aprobadas | Passed |
+| WT3-07 | Soporte (incidencias) | Flutter Unit and Widget Tests | Enviar un reporte de incidencia pasando por el paso de foto. | El reporte llega al backend y, si no hay conexión, la pantalla avisa y sigue abierta. | `support_test.dart`: pruebas aprobadas | Passed |
+| WT3-08 | US05 | Flutter Unit and Widget Tests | Financiar una parcela con Yape ingresando el código de aprobación de 6 dígitos. | La confirmación exige el código cuando el método de pago es Yape. | No se implementó una prueba automatizada para este flujo | Pending |
+| WT3-09 | US17 | Flutter Unit and Widget Tests | Recuperar la contraseña con el PIN de seguridad y luego la nueva contraseña. | La recuperación avanza paso a paso y solo cambia la contraseña con el PIN correcto. | No se implementó una prueba automatizada para este flujo | Pending |
 
-La [Tabla 116](#tabla-116) registra los commits de testing del Sprint 3.
+La [Tabla 116](#tabla-116) registra los commits del Sprint 3 que modificaron archivos de prueba. En ellos las pruebas se actualizaron junto con la funcionalidad, por lo que ninguno usa el prefijo `test`.
 
 <p id="tabla-116"><strong>Tabla 116.</strong> Testing Commits Evidence</p>
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-|  |  |  |  |  |  |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`39a8065`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/39a80652cd38d098695be423d06c4804f4bff1ec) | `feat(plot-approval): match farmer visit requests and plot details with Kotlin` | Open the Home plot as AvailablePlotScreen and the My plots plot as MyPlotScreen. Move delete to the My plots menu, as in Kotlin, and show the visit requests on their own screen with accept/decline and outcome actions. The visit row for the merchant reads "Funder". | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`42e3ea6`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/42e3ea6bf3f568373197958c583ff178c60667e9) | `feat(plot-financing): add merchant evidence outcomes and Yape approval` | Replace the merchant evidence dialog with the Kotlin review, verifying, rejected and unavailable screens. The funding review asks for the 6-digit approval code when the payment method is Yape, and the success screen shows the financing as confirmed. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`7d677a6`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/7d677a6ee64939aa31fcefd32318c48f12408ce7) | `feat(incidents): add photo step to the incident report` | Let the farmer attach a photo before sending an incident report, matching the Kotlin flow, and cover the new step in the support test. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`3ddfbd1`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/3ddfbd105884ea02e05e57ac0cf8b9d52d94405b) | `feat(user-management): show loading after login and reorder onboarding` | Open the loading screen only after login, as Kotlin does, instead of after choosing a role or finishing onboarding. Farmers now see the onboarding before choosing a role, and the first page has no back button. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`fedf8b4`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/fedf8b4c4792dc31c2625610439b33d6a753e2ec) | `feat(labor-execution): match farmer evidence screens with Kotlin` | Record evidence through select-milestone, photo-first GPS, cycle milestone art, and a dedicated extension request instead of per-row send forms. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`0831ae9`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/0831ae9749ce815e302369c270a014dda4c780a2) | `feat(plot-financing): keep funded plots funded on the farmer device` | Cache merchant funding locally so the farmer list matches Kotlin when the backend ignores an owner-status update. | 29/11/2026 |
 
 ### 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -10468,9 +10513,16 @@ La [Tabla 117](#tabla-117) resume los servicios y contratos relacionados con el 
 
 | Component | Evidence | Expected Behavior | Sprint 3 Result |
 |---|---|---|---|
-|  |  |  |  |
+| Authentication | Railway backend: `POST /api/v1/auth/register`, `POST /api/v1/auth/login`, `POST /api/v1/auth/change-password` | Create session and protect authenticated routes with JWT. | Integrated |
+| Mobile plots | `GET /api/v1/mobile/plots`, `PUT/DELETE /api/v1/mobile/plots/{id}` | Load real user plots and persist edits/deletions. | Integrated |
+| Plot visits | `GET /api/v1/mobile/visits`, `PUT /api/v1/mobile/visits/{id}` | Share request and outcome between roles. | Integrated |
+| Incidents and contracts | `POST/GET /api/v1/mobile/incidents`, `GET /api/v1/mobile/contracts/finished` | Persist support incidents and list finished contracts. | Integrated |
+| Financing / Escrow | Internal prototype state and receipt | Model verification and staged release without moving real funds. | Integrated simulation; external provider not implemented |
+| API documentation | Railway Swagger/OpenAPI and `/health` | Publicly document contracts and report service availability. | Available |
 
 ### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+El despliegue de la aplicación Flutter continuó mediante la generación de un APK de depuración desde la rama `develop`. La aplicación aún no está publicada en una tienda de aplicaciones. El backend y la Landing Page siguen publicados en Railway y en Netlify, y su disponibilidad se verificó el 1 de diciembre de 2026.
 
 La [Tabla 118](#tabla-118) resume la evidencia de despliegue del Sprint 3.
 
@@ -10478,7 +10530,18 @@ La [Tabla 118](#tabla-118) resume la evidencia de despliegue del Sprint 3.
 
 | Repository | Branch | Deployment or Build Artifact | Verification |
 |---|---|---|---|
-|  |  |  |  |
+| `AllpaTech/Muyu-app-flutter` | `develop` | APK de depuración de la aplicación Flutter (`app-debug.apk`) | `flutter build apk --debug` exitoso (tarea `assembleDebug`). |
+| `AllpaTech/Muyu-app-flutter` | `develop` | Versión multiplataforma en Flutter conectada al backend | `flutter analyze` sin errores, con 2 avisos informativos, y 92 pruebas automatizadas aprobadas. |
+| `AllpaTech/muyu-backend` | `main` | API REST en .NET desplegada en Railway (`https://muyu-backend-production.up.railway.app/api/v1/`) | `/health` responde 200. |
+| `AllpaTech/Landing-page` | `main` | Landing Page desplegada en Netlify (`https://allpatech.netlify.app`) | La página responde 200. |
+
+Los repositorios del proyecto pueden consultarse directamente en los siguientes enlaces:
+
+- Aplicación móvil en Kotlin: [AllpaTech/muyu-app](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/muyu-app)
+- Aplicación móvil en Flutter: [AllpaTech/Muyu-app-flutter](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter)
+- Backend: [AllpaTech/muyu-backend](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/muyu-backend)
+- Landing Page: [AllpaTech/Landing-page](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Landing-page)
+- Informe: [AllpaTech/muyu-report](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/muyu-report)
 
 ### 4.2.3.9. Team Collaboration Insights during Sprint
 
@@ -10488,11 +10551,15 @@ La [Tabla 119](#tabla-119) resume las contribuciones de la iteración.
 
 | Team Member | Main Sprint 3 Contributions |
 |---|---|
-|  |  |
+| Orellana Rodriguez, Mel Andree | Alineación Flutter–Kotlin de catálogo, publicación con mapa, detalle, visitas, financiamiento, evidencias, recuperación de contraseña e incidencias; integración en `develop`. |
+| Berrospi Marin, Angel Guillermo | Revisión de flujos del agricultor, calificaciones e incidencias, y aportes a validación y documentación. |
+| Arroyo Gonzales, Emily Juliette | Modelado y pruebas previas de Home, onboarding, hitos, pagos, clima y recuperación de contraseña en Flutter. |
+| Riveros Vera, Jennifer Yamilet | Correcciones del Home, My Plots, sincronización, traducción de estados y visualización de imágenes procedentes del backend. |
+| Quintanilla Pozo, Gonzalo Samuel | Integración inicial de detalle de parcelas y financiamiento en Flutter; revisión de arquitectura, integración backend, alcance de escrow, trazabilidad de Sprint 3 y correcciones TB2 del informe. |
 
 ## 4.3. Validation Interviews
 
-En esta sección se registran las entrevistas de validación realizadas al finalizar el Sprint 2 con usuarios de los segmentos Agricultor y Comerciante. El objetivo es comprobar si los flujos implementados en la Landing Page y en la aplicación móvil Muyu se entienden y responden a las necesidades identificadas durante el Needfinding.
+En esta sección se registran las entrevistas de validación realizadas en los Sprints 2 y 3 con usuarios de los segmentos Agricultor y Comerciante. El objetivo es comprobar si los flujos implementados en la Landing Page y en la aplicación móvil Muyu se entienden y responden a las necesidades identificadas durante el Needfinding.
 
 ### 4.3.1. Diseño de Entrevistas
 
@@ -10585,7 +10652,7 @@ La [Tabla 102](#tabla-102) presenta las tareas que se indican al comerciante y e
 
 ### 4.3.2. Registro de Entrevistas
 
-Se realizaron cuatro entrevistas de validación: una del segmento Agricultor y tres del segmento Comerciante. Cada registro incluye los datos del entrevistado, una captura del video, el enlace del video en Google Drive con el inicio y la duración de la entrevista, y un resumen de sus principales apreciaciones sobre las tareas asignadas.
+Se realizaron cuatro entrevistas de validación con el participante visible en cámara: dos del segmento Agricultor y dos del segmento Comerciante. Cada registro incluye los datos del entrevistado, una captura del video, la fecha, el tramo que ocupa en el video de validación y su enlace, y un resumen de sus principales apreciaciones sobre las tareas asignadas. En las sesiones del Sprint 3 la pantalla del celular se transmitió desde un dispositivo aparte, por lo que en la grabación el entrevistado aparece en un recuadro lateral.
 
 La [Tabla 103](#tabla-103) presenta el registro de la entrevista de validación con la agricultora Lili Vera Vela, quien también participó en las entrevistas de Needfinding. La parte del registro de la cuenta se omitió del video para proteger sus datos personales, y su teléfono y correo aparecen difuminados.
 
@@ -10611,14 +10678,14 @@ La [Tabla 103](#tabla-103) presenta el registro de la entrevista de validación 
   <td><strong>Ocupación</strong></td>
   <td>Agricultora de café</td>
   <td><strong>Fecha, inicio y duración</strong></td>
-  <td>06/11/2026 · 00:05 - 05:05</td>
+  <td>06/11/2026 · 00:00 - 04:30</td>
 </tr>
 
 <tr>
   <td><strong>Enlace</strong></td>
   <td colspan="3">
-    <a href="https://drive.google.com/file/d/1fxpAkvC4cLX49EprnoG7_iBm6x2xu7df/view?usp=sharing">
-      upc-pre-202620-1acc0238-13981-allpatech-validation-av2.mp4
+    <a href="https://1drv.ms/v/c/083af2ec73c53b69/IQASa8EduxmTSLRTKY7GfBcfAS3o22Cah6HZqQU5IWqUT1Y?e=CZP88i">
+      upc-pre-202620-1acc0238-13981-allpatech-validation-tb2.mp4
     </a>
   </td>
 </tr>
@@ -10637,44 +10704,43 @@ La [Tabla 103](#tabla-103) presenta el registro de la entrevista de validación 
 
 </table>
 
-La [Tabla 104](#tabla-104) presenta el registro de la entrevista de validación 1 del segmento Comerciante.
+La [Tabla 104](#tabla-104) presenta el registro de la entrevista de validación 2 del segmento Agricultor.
 
-<p id="tabla-104"><strong>Tabla 104.</strong> Segmento: Comerciante – Entrevista de validación 1</p>
+<p id="tabla-104"><strong>Tabla 104.</strong> Segmento: Agricultor — Entrevista de validación 2</p>
+
+<table>
+<tr><th colspan="4">Entrevista de validación #2</th></tr>
+<tr><td><strong>Nombre completo</strong></td><td colspan="3">Yoselin Almerco</td></tr>
+<tr><td><strong>Edad</strong></td><td>30 años</td><td><strong>Procedencia</strong></td><td>Pasco</td></tr>
+<tr><td><strong>Ocupación</strong></td><td>Agricultora de papa blanca</td><td><strong>Fecha, inicio y fin</strong></td><td>28/11/2026 · 16:00 - 24:30</td></tr>
+<tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://1drv.ms/v/c/083af2ec73c53b69/IQASa8EduxmTSLRTKY7GfBcfAS3o22Cah6HZqQU5IWqUT1Y?e=CZP88i" target="_blank">upc-pre-202620-1acc0238-13981-allpatech-validation-tb2.mp4</a></td></tr>
+<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Yoselin revisó la Landing Page y consideró que explica de forma resumida para qué sirve Muyu; destacó los botones superiores, los testimonios, la información del equipo y el formulario de contacto. En la aplicación se registró como agricultora y publicó la parcela «Ruby», de papa, con 4.5 ha, un monto solicitado y un ciclo productivo, y usó la ubicación actual del dispositivo. Comprendió las solicitudes de visita, la sincronización de evidencias, los pagos y las preferencias del perfil. Valoró el orden de las pantallas, que los botones correspondan a lo que indican y que los datos se ingresen con facilidad. Indicó que hoy organiza sus actividades de forma manual y que las notificaciones le ayudarían a recordarlas sin programar alarmas. Al publicar la parcela mencionó que cultiva papa blanca, pero el formulario solo permite elegir el tipo general «Papa».</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Yoselin Almerco" src="assets/images/chapter04/videos/validacion-agricultor-02.jpg" width="220"></td></tr>
+</table>
+
+La [Tabla 105](#tabla-105) presenta el registro de la entrevista de validación 1 del segmento Comerciante.
+
+<p id="tabla-105"><strong>Tabla 105.</strong> Segmento: Comerciante — Entrevista de validación 1</p>
 
 <table>
 <tr><th colspan="4">Entrevista de validación #1</th></tr>
-<tr><td><strong>Nombre completo</strong></td><td colspan="3">Sebastián Vergara</td></tr>
-<tr><td><strong>Edad</strong></td><td>20 años</td><td><strong>Distrito</strong></td><td>San Juan de Lurigancho</td></tr>
-<tr><td><strong>Ocupación</strong></td><td>Trabaja en el rubro de gastronomía</td><td><strong>Fecha, inicio y duración</strong></td><td>2026-11-11, 6 minutos con 32 segundos</td></tr>
-<tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://drive.google.com/file/d/12kscPQP7XOiz939YWbS7KeuzVwrgqzUX/view?usp=sharing" target="_blank">Ver video de la entrevista en Google Drive</a></td></tr>
-<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Sebastián evaluó la Landing Page y la aplicación móvil desde el rol de comerciante. Consideró que la propuesta es colorida, didáctica, sencilla y fácil de usar; también destacó el tamaño legible de los textos, la variedad de métodos de pago y la utilidad del financiamiento de parcelas. Calificó la facilidad de uso con 7 u 8 sobre 10 e identificó el registro y la consulta de parcelas como las tareas más sencillas. La principal dificultad apareció al interpretar el progreso y los desembolsos asociados a las etapas de siembra, riego, fertilización y cosecha, por lo que recomendó explicar este flujo de una manera más comprensible, especialmente para personas mayores con menor familiaridad tecnológica. Indicó que utilizaría Muyu para abastecer un futuro restaurante de cocina de autor.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Sebastián Vergara" src="assets/images/chapter04/videos/validacion-comerciante-01.jpg" width="220"></td></tr>
+<tr><td><strong>Nombre completo</strong></td><td colspan="3">Adrián Reyna</td></tr>
+<tr><td><strong>Edad</strong></td><td>27 años</td><td><strong>Distrito</strong></td><td>Santiago de Surco</td></tr>
+<tr><td><strong>Ocupación</strong></td><td>Administrador del restaurante Don Lomo</td><td><strong>Fecha, inicio y fin</strong></td><td>28/11/2026 · 04:30 - 10:30</td></tr>
+<tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://1drv.ms/v/c/083af2ec73c53b69/IQASa8EduxmTSLRTKY7GfBcfAS3o22Cah6HZqQU5IWqUT1Y?e=CZP88i" target="_blank">upc-pre-202620-1acc0238-13981-allpatech-validation-tb2.mp4</a></td></tr>
+<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Adrián evaluó la Landing Page y la aplicación móvil desde el rol de comerciante. Consideró que la propuesta se entiende con rapidez y valoró la información sobre los pagos. En la aplicación identificó el catálogo, los precios, el detalle y la ubicación de las parcelas, así como los hitos de siembra, riego, fertilización y cosecha. Comprendió que las notificaciones informan cuando el agricultor envía evidencias o solicita prórrogas, y que el monto del financiamiento se divide en desembolsos por hito. Reconoció los métodos de pago y señaló que registrar una tarjeta le permitiría pagar en el futuro sin volver a ingresarla; durante la prueba no se registraron datos de tarjeta. Describió la interfaz como didáctica y útil para tratar directamente con los agricultores, financiar parcelas y gestionar la compra de papa y otros insumos para su restaurante. Indicó que usaría y recomendaría Muyu.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Adrián Reyna" src="assets/images/chapter04/videos/validacion-comerciante-01.jpg" width="220"></td></tr>
 </table>
 
-La [Tabla 105](#tabla-105) presenta el registro de la entrevista de validación 2 del segmento Comerciante.
+La [Tabla 106](#tabla-106) presenta el registro de la entrevista de validación 2 del segmento Comerciante.
 
-<p id="tabla-105"><strong>Tabla 105.</strong> Segmento: Comerciante — Entrevista de validación 2</p>
+<p id="tabla-106"><strong>Tabla 106.</strong> Segmento: Comerciante — Entrevista de validación 2</p>
 
 <table>
 <tr><th colspan="4">Entrevista de validación #2</th></tr>
 <tr><td><strong>Nombre completo</strong></td><td colspan="3">Ayrton Damian Inga</td></tr>
-<tr><td><strong>Edad</strong></td><td>25</td><td><strong>Distrito</strong></td><td>San Juan de Lurigancho</td></tr>
-<tr><td><strong>Ocupación</strong></td><td>Comerciante con experiencia en la compra de papa y café a pequeños agricultores</td><td><strong>Fecha, inicio y duración</strong></td><td>11/11/2026 · 15:05 - 30:00</td></tr>
-<tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://drive.google.com/file/d/1fxpAkvC4cLX49EprnoG7_iBm6x2xu7df/view?usp=sharing" target="_blank">upc-pre-202620-1acc0238-13981-allpatech-validation-av2.mp4</a></td></tr>
-<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>En la entrevista, el comerciante explicó que suele reservar productos por teléfono o WhatsApp y que prefiere visitar la parcela antes de adelantar dinero a un agricultor que aún no conoce. Al probar MUYU, pudo encontrar una parcela de papa, solicitar una visita y completar el financiamiento de prueba hasta obtener el comprobante.
-Su principal duda fue cómo se libera el dinero en cada etapa y qué pasa con los fondos retenidos en Escrow si hay un atraso o un desacuerdo. También sugirió filtrar las parcelas por fecha de cosecha y mostrar cuántos kilos se pueden reservar. Para aprobar un pago, valoró contar con una foto clara, la fecha y la descripción del trabajo realizado.Calificó la facilidad de uso con 4 de 5 y la confianza con 3 de 5. Probaría MUYU con un pedido pequeño y señaló como mejora prioritaria mostrar, antes de confirmar el financiamiento, cuánto pagará, cuánto quedará retenido y cuándo se liberará cada parte.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Ayrton Damian Inga" src="assets/images/chapter04/videos/validacion-comerciante-02.jpg" width="220"></td></tr>
-</table>
-
-La [Tabla 106](#tabla-106) presenta el registro de la entrevista de validación 3 del segmento Comerciante.
-
-<p id="tabla-106"><strong>Tabla 106.</strong> Segmento: Comerciante — Entrevista de validación 3</p>
-
-<table>
-<tr><th colspan="4">Entrevista de validación #3</th></tr>
-<tr><td><strong>Nombre completo</strong></td><td colspan="3">Natalia Román Cruz</td></tr>
-<tr><td><strong>Edad</strong></td><td>21</td><td><strong>Distrito</strong></td><td>Santiago de Surco</td></tr>
-<tr><td><strong>Ocupación</strong></td><td>Comerciante</td><td><strong>Fecha, inicio y duración</strong></td><td>09/11/2026 · 10:05 - 15:05</td></tr>
-<tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://drive.google.com/file/d/1fxpAkvC4cLX49EprnoG7_iBm6x2xu7df/view?usp=sharing" target="_blank">upc-pre-202620-1acc0238-13981-allpatech-validation-av2.mp4</a></td></tr>
-<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Natalia revisó la Landing Page y el recorrido de la aplicación desde el rol de comerciante. Consideró el registro sencillo y comentó que, al terminarlo, esperaba ver la pantalla de inicio con señales de las funciones disponibles. Encontró con facilidad las parcelas y propuso un filtro por fecha de cosecha. Para decidir le ayudaron el cultivo, el precio, la ubicación y el progreso, aunque le faltó información sobre el agricultor y sus técnicas. Entendió el monto total del financiamiento, pero no cuánto se libera en cada hito; aun así, la retención del dinero en Escrow le dio seguridad. Para aprobar una evidencia valoró sobre todo la fecha y la fotografía, y pidió destacar en las notificaciones las evidencias pendientes de revisión. Calificó la facilidad de uso con 4.5 de 5 y la confianza para trabajar con agricultores con 4 de 5, y sugirió conocer mejor el perfil y la experiencia de cada agricultor.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Natalia Román Cruz" src="assets/images/chapter04/videos/validacion-comerciante-03.jpg" width="220"></td></tr>
+<tr><td><strong>Edad</strong></td><td>25 años</td><td><strong>Distrito</strong></td><td>San Juan de Lurigancho</td></tr>
+<tr><td><strong>Ocupación</strong></td><td>Comerciante con experiencia en la compra de papa y café a pequeños agricultores</td><td><strong>Fecha, inicio y fin</strong></td><td>30/11/2026 · 10:30 - 16:00</td></tr>
+<tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://1drv.ms/v/c/083af2ec73c53b69/IQASa8EduxmTSLRTKY7GfBcfAS3o22Cah6HZqQU5IWqUT1Y?e=CZP88i" target="_blank">upc-pre-202620-1acc0238-13981-allpatech-validation-tb2.mp4</a></td></tr>
+<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>Ayrton revisó la Landing Page y consideró que explica de forma general a qué se dedica Muyu y para qué sirve la aplicación. Como comerciante exploró el catálogo, abrió una parcela y revisó su ubicación, el tipo de cultivo y los pagos por hito; tras la explicación de las cuatro etapas, entendió el financiamiento como un compromiso de recibir el producto en la fecha de cosecha y valoró desembolsar solo a medida que se cumple cada etapa. El proceso de financiamiento le pareció ordenado, aunque antes de confirmar quisiera ver con más claridad cuánto dinero queda retenido y cuánto libera cada parte. Recomendaría Muyu a comerciantes que trabajan con varios agricultores, porque permite revisar parcelas, coordinar visitas y contar con un comprobante del financiamiento. Antes de usarlo para montos grandes, necesitaría saber qué sucede con el dinero si hay retrasos o un desacuerdo con el agricultor.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Ayrton Damian Inga" src="assets/images/chapter04/videos/validacion-comerciante-02.jpg" width="220"></td></tr>
 </table>
 
 ### 4.3.3. Evaluaciones según heurísticas
@@ -10700,25 +10766,25 @@ La evaluación de las sesiones de validación sigue el formato UX Heuristics & P
 | **NRC** | 13981 |
 | **PROFESORES** | Todos |
 | **AUDITOR** | AllpaTech |
+| **CLIENTE(S)** | Yoselin Almerco (segmento Agricultor) |
+
+| | |
+|---|---|
+| **CARRERA** | Ingeniería de Software |
+| **CURSO** | 1acc0238 Aplicaciones para dispositivos móviles |
+| **NRC** | 13981 |
+| **PROFESORES** | Todos |
+| **AUDITOR** | AllpaTech |
+| **CLIENTE(S)** | Adrián Reyna (segmento Comerciante) |
+
+| | |
+|---|---|
+| **CARRERA** | Ingeniería de Software |
+| **CURSO** | 1acc0238 Aplicaciones para dispositivos móviles |
+| **NRC** | 13981 |
+| **PROFESORES** | Todos |
+| **AUDITOR** | AllpaTech |
 | **CLIENTE(S)** | Ayrton Damian Inga (segmento Comerciante) |
-
-| | |
-|---|---|
-| **CARRERA** | Ingeniería de Software |
-| **CURSO** | 1acc0238 Aplicaciones para dispositivos móviles |
-| **NRC** | 13981 |
-| **PROFESORES** | Todos |
-| **AUDITOR** | AllpaTech |
-| **CLIENTE(S)** | Sebastián Vergara (segmento Comerciante) |
-
-| | |
-|---|---|
-| **CARRERA** | Ingeniería de Software |
-| **CURSO** | 1acc0238 Aplicaciones para dispositivos móviles |
-| **NRC** | 13981 |
-| **PROFESORES** | Todos |
-| **AUDITOR** | AllpaTech |
-| **CLIENTE(S)** | Natalia Román Cruz (segmento Comerciante) |
 
 **SITE o APP A EVALUAR:**
 
@@ -10768,10 +10834,9 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 | 1 | El botón Publicar no se distingue lo suficiente en Mis parcelas | 2 | Information Architecture: Is it findable? |
 | 2 | La ubicación no permite especificar la provincia y el distrito reales del agricultor | 3 | Usability: Coincidencia entre el sistema y el mundo real |
 | 3 | Yape y Plin aparecen junto a la cuenta bancaria aunque su límite no cubre los desembolsos | 2 | Usability: Coincidencia entre el sistema y el mundo real |
-| 4 | El financiamiento no muestra con suficiente claridad el monto retenido y la liberación de pagos por etapa | 2 | Usabilidad: Visibilidad del estado del sistema |
-| 5 | Los filtros del catálogo no permiten buscar parcelas según la semana o fecha estimada de cosecha | 2 | Information Architecture: Is it findable? |
-| 6 | Las notificaciones no priorizan claramente las evidencias pendientes de revisión | 2 | Usabilidad: Reconocimiento antes que recuerdo |
-| 7 | La relación entre las etapas agrícolas y la liberación de los desembolsos requiere una explicación más sencilla | 2 | Usabilidad: Coincidencia entre el sistema y el mundo real |
+| 4 | El financiamiento no explica con claridad cuánto dinero queda retenido y cuándo se libera cada parte | 3 | Usabilidad: Visibilidad del estado del sistema |
+| 5 | La aplicación no explica qué ocurre con los fondos retenidos ante retrasos o desacuerdos | 2 | Usabilidad: Coincidencia entre el sistema y el mundo real |
+| 6 | El registro de la parcela no permite especificar la variedad del cultivo | 2 | Usabilidad: Coincidencia entre el sistema y el mundo real |
 
 **DESCRIPCIÓN DE PROBLEMAS:**
 
@@ -10832,18 +10897,18 @@ La [Figura 231](#figura-231) muestra la pantalla Cuenta bancaria.
 
 Presentar la cuenta bancaria como método principal de cobro y mostrar Yape y Plin como opción secundaria para montos pequeños, manteniendo el aviso del límite de S/ 500 por transferencia.
 
-**PROBLEMA #4: El financiamiento no muestra con suficiente claridad el monto retenido y la liberación de pagos por etapa**
+**PROBLEMA #4: El financiamiento no explica con claridad cuánto dinero queda retenido y cuándo se libera cada parte**
 
-Severidad: 2<br>
+Severidad: 3<br>
 Heurística violada: Usabilidad - Visibilidad del estado del sistema
 
 *Problema:*
 
-Durante la prueba, el comerciante pudo completar el financiamiento y llegar al comprobante. Sin embargo, indicó que tuvo dudas sobre cuánto dinero quedaba retenido en Escrow, cuánto se liberaría en cada hito y qué ocurriría con los fondos si la cosecha se retrasaba o existía un desacuerdo.
+Después de ingresar como comerciante y revisar el financiamiento de una parcela, Ayrton Damian Inga indicó que el proceso le pareció ordenado. Sin embargo, antes de confirmar quisiera conocer con mayor claridad cuánto dinero permanece retenido y cuánto se libera en cada parte del pago.
 
-La información del monto total está disponible, pero el comerciante necesita comprender cómo se distribuye el dinero durante el proceso antes de confirmar el financiamiento. Esta incertidumbre puede afectar su decisión de financiar una parcela.
+La pantalla permite completar el financiamiento, pero no presenta un resumen de la distribución del dinero por hitos. Esta información es necesaria para que el comerciante tome una decisión informada antes de una compra anticipada.
 
-La [Figura 232](#figura-232) muestra el flujo de financiamiento antes de confirmar el pago.
+La [Figura 232](#figura-232) muestra la pantalla de financiamiento de una parcela.
 
 <p id="figura-232"><strong>Figura 232.</strong> Pantalla de financiamiento</p>
 
@@ -10851,64 +10916,37 @@ La [Figura 232](#figura-232) muestra el flujo de financiamiento antes de confirm
 
 *Recomendación:*
 
-Mostrar un resumen antes de confirmar el financiamiento con el monto total, el importe retenido en Escrow, los hitos asociados y el importe que se liberará al aprobar cada uno. También se debe incluir una explicación breve sobre el tratamiento de los fondos ante un retraso o desacuerdo.
+Incluir un resumen antes de confirmar el financiamiento que muestre el monto total, el importe retenido, los hitos asociados y el monto que se liberará al aprobar cada etapa.
 
-**PROBLEMA #5: Los filtros del catálogo no permiten buscar parcelas según la semana o fecha estimada de cosecha**
-
-Severidad: 2<br>
-Heurística violada: Information Architecture - Is it findable?
-
-*Problema:*
-
-El comerciante logró encontrar una parcela de papa mediante los filtros disponibles. Sin embargo, señaló que para planificar sus compras necesita conocer qué parcelas estarán listas en una semana determinada. La fecha de cosecha aparece dentro del detalle de cada parcela, por lo que debe abrir varias opciones para comparar su disponibilidad.
-
-La ausencia de un filtro por fecha o semana estimada de cosecha incrementa el tiempo necesario para localizar parcelas adecuadas para un pedido específico.
-
-La [Figura 233](#figura-233) muestra el catálogo de parcelas y las opciones de filtro disponibles.
-
-<p id="figura-233"><strong>Figura 233.</strong> Catálogo de parcelas y opciones de filtro</p>
-
-<p align="center"><img src="assets/images/chapter04/validation/heuristica-06-filter-plot.png" alt="Catálogo de parcelas y opciones de filtro" width="300"/></p>
-
-*Recomendación:*
-
-Agregar filtros por rango de fecha, semana o mes estimado de cosecha. También se puede mostrar la fecha de disponibilidad en cada tarjeta del catálogo para facilitar la comparación entre parcelas.
-
-**PROBLEMA #6: Las notificaciones no priorizan claramente las evidencias pendientes de revisión**
-
-Severidad: 2<br>
-Heurística violada: Usabilidad - Reconocimiento antes que recuerdo
-
-*Problema:*
-
-Al revisar las notificaciones, el comerciante pudo identificar avisos relacionados con cultivos, pagos y clima. No obstante, indicó que el aviso más importante para su actividad es saber cuándo existe una evidencia pendiente de revisar, ya que esta revisión determina si debe aprobar o rechazar la liberación de un pago.
-
-Las notificaciones comparten una presentación similar y no distinguen visualmente aquellas que requieren una acción inmediata. El comerciante debe revisar cada aviso para identificar qué tarea tiene pendiente.
-
-La [Figura 234](#figura-234) muestra la pantalla de notificaciones del comerciante.
-
-<p id="figura-234"><strong>Figura 234.</strong> Notificaciones del comerciante</p>
-
-<p align="center"><img src="assets/images/chapter04/validation/heuristica-07-notification.png" alt="Pantalla de Notificaciones del comerciante" width="300"/></p>
-
-*Recomendación:*
-
-Destacar las evidencias pendientes mediante una etiqueta como “Acción requerida”, un color diferenciado y un botón directo para abrir la evidencia. Las notificaciones informativas de clima o actividad pueden mantenerse en una sección secundaria.
-
-**PROBLEMA #7: La relación entre las etapas agrícolas y la liberación de los desembolsos requiere una explicación más sencilla**
+**PROBLEMA #5: La aplicación no explica qué ocurre con los fondos retenidos ante retrasos o desacuerdos**
 
 Severidad: 2<br>
 Heurística violada: Usabilidad - Coincidencia entre el sistema y el mundo real
 
 *Problema:*
 
-Durante la entrevista de validación, Sebastián Vergara comprendió el registro, la consulta de parcelas y la selección de los métodos de pago. Sin embargo, desde el minuto 5:44 indicó que se confundió al interpretar el progreso de siembra, riego, fertilización y cosecha. Aunque pudo continuar después de recibir una explicación verbal, la relación entre cada etapa agrícola y la liberación progresiva del financiamiento no resultó suficientemente clara por sí sola.
+Ayrton Damian Inga consideró útil revisar parcelas, coordinar visitas y contar con un comprobante del financiamiento. No obstante, señaló que, antes de usar Muyu para montos grandes, necesitaría saber qué sucede con el dinero invertido si se retrasa la cosecha o existe un desacuerdo con el agricultor.
 
-Esta dificultad puede afectar especialmente a comerciantes que no conocen el proceso agrícola y a personas mayores con menor familiaridad tecnológica, quienes podrían necesitar ayuda externa para comprender cuándo avanza una etapa y cuándo corresponde liberar un desembolso.
+Para un comerciante que realiza compras anticipadas, las condiciones del acuerdo y la protección de sus fondos forman parte de su proceso habitual de negociación. La aplicación no comunica cómo se tratan los fondos retenidos en esos casos.
 
 *Recomendación:*
 
-Incorporar una línea de progreso numerada con una explicación breve de cada etapa, la actividad que debe completarse y el desembolso relacionado. Se recomienda utilizar lenguaje sencillo, iconos reconocibles y ayudas contextuales que permitan comprender el flujo sin abandonar la pantalla de financiamiento.
+Agregar una explicación breve sobre la protección de fondos en el detalle del financiamiento y en la Landing Page, indicando que el dinero se mantiene retenido mientras se cumplen los hitos y qué opciones existen cuando hay un retraso o un desacuerdo entre las partes.
+
+**PROBLEMA #6: El registro de la parcela no permite especificar la variedad del cultivo**
+
+Severidad: 2<br>
+Heurística violada: Usabilidad - Coincidencia entre el sistema y el mundo real
+
+*Problema:*
+
+Durante la publicación de la parcela «Ruby», Yoselin Almerco indicó que cultiva papa blanca. El formulario permitió seleccionar únicamente el tipo general «Papa», por lo que la variedad no quedó registrada. Para un agricultor, la variedad forma parte de la descripción real del producto y puede influir en el interés, el precio y la decisión de compra del comerciante.
+
+Aunque esta limitación no impidió terminar la publicación, reduce la precisión de la información mostrada en el catálogo.
+
+*Recomendación:*
+
+Mantener el selector de tipo de cultivo y añadir un campo opcional «Variedad» con sugerencias frecuentes y la posibilidad de escribir otra opción. El catálogo y el detalle de la parcela deben mostrar ambos datos, por ejemplo, «Papa · variedad blanca».
 
 # Conclusiones y Recomendaciones
 
@@ -10983,28 +11021,28 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 ## Video App Validation
 
-Este video reúne las cuatro entrevistas de validación descritas en la sección [4.3. Validation Interviews](#43-validation-interviews): Lili Vera Vela, del segmento Agricultor (00:05 - 05:05), y Sebastián Vergara (05:05 - 10:05), Natalia Román Cruz (10:05 - 15:05) y Ayrton Damian Inga (15:05 - 30:00), del segmento Comerciante. Las tres primeras duran alrededor de cinco minutos y la entrevista de Ayrton Damian Inga, realizada por Angel Guillermo Berrospi Marin, ocupa el tramo final del video. En cada tramo se observa el uso de la Landing Page y de la aplicación móvil Muyu, y las observaciones de los entrevistados sustentan la evaluación según heurísticas de la sección 4.3.3.
+Este video reúne las cuatro entrevistas de validación descritas en la sección [4.3. Validation Interviews](#43-validation-interviews): Lili Vera Vela, del segmento Agricultor (00:00 - 04:30); Adrián Reyna (04:30 - 10:30) y Ayrton Damian Inga (10:30 - 16:00), del segmento Comerciante; y Yoselin Almerco, del segmento Agricultor (16:00 - 24:30). En todas ellas el entrevistado aparece en cámara. En cada tramo se observa el uso de la Landing Page y de la aplicación móvil Muyu, y las observaciones de los entrevistados sustentan la evaluación según heurísticas de la sección 4.3.3.
 
-La [Figura 235](#figura-235) muestra la portada del video de validación de la aplicación.
+La [Figura 233](#figura-233) muestra la portada del video de validación de la aplicación.
 
-<p id="figura-235"><strong>Figura 235.</strong> Video App Validation</p>
+<p id="figura-233"><strong>Figura 233.</strong> Video App Validation</p>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1fxpAkvC4cLX49EprnoG7_iBm6x2xu7df/view?usp=sharing">
+  <a href="https://1drv.ms/v/c/083af2ec73c53b69/IQASa8EduxmTSLRTKY7GfBcfAS3o22Cah6HZqQU5IWqUT1Y?e=CZP88i">
     <img src="assets/images/chapter04/videos/video-app-validation.jpg" alt="Video App Validation de Muyu" width="700"/>
   </a>
 </p>
 
-URL del video en Google Drive: [upc-pre-202620-1acc0238-13981-allpatech-validation-av2.mp4](https://drive.google.com/file/d/1fxpAkvC4cLX49EprnoG7_iBm6x2xu7df/view?usp=sharing)<br>
-Duración: 20:07
+URL del video en OneDrive: [upc-pre-202620-1acc0238-13981-allpatech-validation-tb2.mp4](https://1drv.ms/v/c/083af2ec73c53b69/IQASa8EduxmTSLRTKY7GfBcfAS3o22Cah6HZqQU5IWqUT1Y?e=CZP88i)<br>
+Duración: 24:30
 
 ## Video About the product
 
 Este video promocional presenta Muyu en poco más de un minuto. Resume el modelo de negocio, que conecta a agricultores y comerciantes mediante acuerdos de producción por hitos, explica que los fondos permanecen en Escrow hasta que se verifica el avance con evidencias con GPS y hora, y muestra escenas de la aplicación móvil y de la Landing Page. Termina con la invitación a descargar la aplicación desde la Landing Page.
 
-La [Figura 236](#figura-236) muestra la portada del video About the product.
+La [Figura 234](#figura-234) muestra la portada del video About the product.
 
-<p id="figura-236"><strong>Figura 236.</strong> Video About the product</p>
+<p id="figura-234"><strong>Figura 234.</strong> Video About the product</p>
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1ccmfcCLATUGSs0QEagjixJ9FvvpDmQIp/view?usp=sharing">
@@ -11039,9 +11077,9 @@ La [Tabla 109](#tabla-109) presenta la pauta de secuencias de contenido del vide
 
 Este video resume el proceso de trabajo del equipo AllpaTech durante el desarrollo de Muyu. Muestra la organización con Scrum y Trello, las reuniones virtuales, las entrevistas con agricultores y comerciantes, el diseño centrado en el usuario, el desarrollo con GitHub, un fragmento de la entrevista de validación y la retrospectiva del equipo, con narración en voz en off. Al final, cada integrante presenta ante cámara las actividades que realizó, cómo contribuyó al logro del student outcome y las competencias que desarrolló.
 
-La [Figura 237](#figura-237) muestra un cuadro representativo del video About the team.
+La [Figura 235](#figura-235) muestra un cuadro representativo del video About the team.
 
-<p id="figura-237"><strong>Figura 237.</strong> Video About the team</p>
+<p id="figura-235"><strong>Figura 235.</strong> Video About the team</p>
 
 <p align="center">
   <a href="https://1drv.ms/v/c/083af2ec73c53b69/IQA9eCfQtyv-SYgs7xCf50DWAZtqoDBKBfOuV-n0ym0zRmI?e=eVXsxO">
@@ -11143,7 +11181,7 @@ SQLite Consortium. (s. f.). *SQLite documentation*. Recuperado el 10 de octubre 
 
 # Anexos
 
-El material complementario se organiza en el [Anexo A](#anexo-a-reporte-de-análisis-de-entrevistas-en-power-bi), que reúne el reporte de entrevistas; el [Anexo B](#anexo-b-needfinding), que contiene los materiales de Needfinding; y el [Anexo C](#anexo-c-video-de-presentación-de-tb1), que presenta el video de la entrega TB1.
+El material complementario se organiza en el [Anexo A](#anexo-a-reporte-de-análisis-de-entrevistas-en-power-bi), que reúne el reporte de entrevistas; el [Anexo B](#anexo-b-needfinding), que contiene los materiales de Needfinding; el [Anexo C](#anexo-c-video-de-presentación-de-tb1), que presenta el video de la entrega TB1; y el [Anexo D](#anexo-d-verificación-de-release-tb2), que resume las condiciones verificadas y pendientes del release TB2.
 
 El Anexo A complementa el análisis principal y presenta el reporte completo de entrevistas desarrollado en Power BI, así como los materiales relacionados que respaldan la validación de hallazgos.
 
@@ -11161,3 +11199,16 @@ Se incluye el reporte elaborado en Power BI y los archivos relacionados con el p
 Este anexo contiene el video correspondiente a la presentación de la entrega TB1 del proyecto Muyu. En la exposición se presentan y explican los principales avances realizados por el equipo durante esta etapa del proyecto, incluyendo el diseño de la solución, los artefactos UI/UX, los flujos de usuario y los avances relacionados con la implementación del producto.
 
 [Acceder al video de presentación de TB1](https://youtu.be/I2mho2Nnh34)
+
+## Anexo D. Verificación de release TB2
+
+| Elemento requerido | Evidencia | Estado al 01/12/2026 |
+|---|---|---|
+| Landing Page pública | [allpatech.netlify.app](https://allpatech.netlify.app) | Disponible |
+| Backend público y documentación | [Railway API](https://muyu-backend-production.up.railway.app) y Swagger/OpenAPI | Disponible |
+| Integración móvil con backend | Tabla 98.1 y contratos de la Tabla 117 | Integrada en los flujos documentados |
+| Suite Flutter completa | `flutter test` sobre `develop`: 92 pruebas aprobadas | Aprobada |
+| Aplicación distribuida | APK de depuración generado desde `develop`; enlace de Firebase App Distribution | Distribución pendiente de incorporar |
+| Video final de validación | [Video App Validation](#video-app-validation) con las cuatro entrevistas en cámara | Disponible |
+| Video About the product | [Video About the product](#video-about-the-product) | Disponible e incrustado en Landing Page |
+| Video About the team | [Video About the team](#video-about-the-team) | Disponible e incrustado en Landing Page |
