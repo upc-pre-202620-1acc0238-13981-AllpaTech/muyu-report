@@ -10498,13 +10498,26 @@ La [Tabla 117](#tabla-117) resume los servicios y contratos relacionados con el 
 
 ### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
+El despliegue de la aplicación Flutter continuó mediante la generación de un APK de depuración desde la rama `develop`. La aplicación aún no está publicada en una tienda de aplicaciones. El backend y la Landing Page siguen publicados en Railway y en Netlify, y su disponibilidad se verificó el 1 de diciembre de 2026.
+
 La [Tabla 118](#tabla-118) resume la evidencia de despliegue del Sprint 3.
 
 <p id="tabla-118"><strong>Tabla 118.</strong> Software Deployment Evidence for Sprint Review</p>
 
 | Repository | Branch | Deployment or Build Artifact | Verification |
 |---|---|---|---|
-|  |  |  |  |
+| `AllpaTech/Muyu-app-flutter` | `develop` | APK de depuración de la aplicación Flutter (`app-debug.apk`) | `flutter build apk --debug` exitoso (tarea `assembleDebug`). |
+| `AllpaTech/Muyu-app-flutter` | `develop` | Versión multiplataforma en Flutter conectada al backend | `flutter analyze` sin errores, con 2 avisos informativos, y 92 pruebas automatizadas aprobadas. |
+| `AllpaTech/muyu-backend` | `main` | API REST en .NET desplegada en Railway (`https://muyu-backend-production.up.railway.app/api/v1/`) | `/health` responde 200. |
+| `AllpaTech/Landing-page` | `main` | Landing Page desplegada en Netlify (`https://allpatech.netlify.app`) | La página responde 200. |
+
+Los repositorios del proyecto pueden consultarse directamente en los siguientes enlaces:
+
+- Aplicación móvil en Kotlin: [AllpaTech/muyu-app](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/muyu-app)
+- Aplicación móvil en Flutter: [AllpaTech/Muyu-app-flutter](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter)
+- Backend: [AllpaTech/muyu-backend](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/muyu-backend)
+- Landing Page: [AllpaTech/Landing-page](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Landing-page)
+- Informe: [AllpaTech/muyu-report](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/muyu-report)
 
 ### 4.2.3.9. Team Collaboration Insights during Sprint
 
