@@ -704,11 +704,9 @@ La numeración de figuras y tablas inicia en el Capítulo I y abarca el contenid
 - [Figura 230](#figura-230) — Formulario de ubicación de la parcela
 - [Figura 231](#figura-231) — Pantalla Cuenta bancaria con billeteras digitales
 - [Figura 232](#figura-232) — Pantalla de financiamiento
-- [Figura 233](#figura-233) — Catálogo de parcelas y opciones de filtro
-- [Figura 234](#figura-234) — Notificaciones del comerciante
-- [Figura 235](#figura-235) — Video App Validation
-- [Figura 236](#figura-236) — Video About the product
-- [Figura 237](#figura-237) — Video About the team
+- [Figura 233](#figura-233) — Video App Validation
+- [Figura 234](#figura-234) — Video About the product
+- [Figura 235](#figura-235) — Video About the team
 - [Tabla 97.1](#tabla-971) — Testing Commits Evidence
 - [Tabla 98.1](#tabla-981) — Origen de los datos por funcionalidad y plataforma
 ### Tablas
@@ -10822,10 +10820,9 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 | 1 | El botón Publicar no se distingue lo suficiente en Mis parcelas | 2 | Information Architecture: Is it findable? |
 | 2 | La ubicación no permite especificar la provincia y el distrito reales del agricultor | 3 | Usability: Coincidencia entre el sistema y el mundo real |
 | 3 | Yape y Plin aparecen junto a la cuenta bancaria aunque su límite no cubre los desembolsos | 2 | Usability: Coincidencia entre el sistema y el mundo real |
-| 4 | El financiamiento no muestra con suficiente claridad el monto retenido y la liberación de pagos por etapa | 2 | Usabilidad: Visibilidad del estado del sistema |
-| 5 | Los filtros del catálogo no permiten buscar parcelas según la semana o fecha estimada de cosecha | 2 | Information Architecture: Is it findable? |
-| 6 | Las notificaciones no priorizan claramente las evidencias pendientes de revisión | 2 | Usabilidad: Reconocimiento antes que recuerdo |
-| 7 | La relación entre las etapas agrícolas y la liberación de los desembolsos requiere una explicación más sencilla | 2 | Usabilidad: Coincidencia entre el sistema y el mundo real |
+| 4 | El financiamiento no explica con claridad cuánto dinero queda retenido y cuándo se libera cada parte | 3 | Usabilidad: Visibilidad del estado del sistema |
+| 5 | La aplicación no explica qué ocurre con los fondos retenidos ante retrasos o desacuerdos | 2 | Usabilidad: Coincidencia entre el sistema y el mundo real |
+| 6 | El registro de la parcela no permite especificar la variedad del cultivo | 2 | Usabilidad: Coincidencia entre el sistema y el mundo real |
 
 **DESCRIPCIÓN DE PROBLEMAS:**
 
@@ -10886,18 +10883,18 @@ La [Figura 231](#figura-231) muestra la pantalla Cuenta bancaria.
 
 Presentar la cuenta bancaria como método principal de cobro y mostrar Yape y Plin como opción secundaria para montos pequeños, manteniendo el aviso del límite de S/ 500 por transferencia.
 
-**PROBLEMA #4: El financiamiento no muestra con suficiente claridad el monto retenido y la liberación de pagos por etapa**
+**PROBLEMA #4: El financiamiento no explica con claridad cuánto dinero queda retenido y cuándo se libera cada parte**
 
-Severidad: 2<br>
+Severidad: 3<br>
 Heurística violada: Usabilidad - Visibilidad del estado del sistema
 
 *Problema:*
 
-Durante la prueba, el comerciante pudo completar el financiamiento y llegar al comprobante. Sin embargo, indicó que tuvo dudas sobre cuánto dinero quedaba retenido en Escrow, cuánto se liberaría en cada hito y qué ocurriría con los fondos si la cosecha se retrasaba o existía un desacuerdo.
+Después de ingresar como comerciante y revisar el financiamiento de una parcela, Ayrton Damian Inga indicó que el proceso le pareció ordenado. Sin embargo, antes de confirmar quisiera conocer con mayor claridad cuánto dinero permanece retenido y cuánto se libera en cada parte del pago.
 
-La información del monto total está disponible, pero el comerciante necesita comprender cómo se distribuye el dinero durante el proceso antes de confirmar el financiamiento. Esta incertidumbre puede afectar su decisión de financiar una parcela.
+La pantalla permite completar el financiamiento, pero no presenta un resumen de la distribución del dinero por hitos. Esta información es necesaria para que el comerciante tome una decisión informada antes de una compra anticipada.
 
-La [Figura 232](#figura-232) muestra el flujo de financiamiento antes de confirmar el pago.
+La [Figura 232](#figura-232) muestra la pantalla de financiamiento de una parcela.
 
 <p id="figura-232"><strong>Figura 232.</strong> Pantalla de financiamiento</p>
 
@@ -10905,64 +10902,37 @@ La [Figura 232](#figura-232) muestra el flujo de financiamiento antes de confirm
 
 *Recomendación:*
 
-Mostrar un resumen antes de confirmar el financiamiento con el monto total, el importe retenido en Escrow, los hitos asociados y el importe que se liberará al aprobar cada uno. También se debe incluir una explicación breve sobre el tratamiento de los fondos ante un retraso o desacuerdo.
+Incluir un resumen antes de confirmar el financiamiento que muestre el monto total, el importe retenido, los hitos asociados y el monto que se liberará al aprobar cada etapa.
 
-**PROBLEMA #5: Los filtros del catálogo no permiten buscar parcelas según la semana o fecha estimada de cosecha**
-
-Severidad: 2<br>
-Heurística violada: Information Architecture - Is it findable?
-
-*Problema:*
-
-El comerciante logró encontrar una parcela de papa mediante los filtros disponibles. Sin embargo, señaló que para planificar sus compras necesita conocer qué parcelas estarán listas en una semana determinada. La fecha de cosecha aparece dentro del detalle de cada parcela, por lo que debe abrir varias opciones para comparar su disponibilidad.
-
-La ausencia de un filtro por fecha o semana estimada de cosecha incrementa el tiempo necesario para localizar parcelas adecuadas para un pedido específico.
-
-La [Figura 233](#figura-233) muestra el catálogo de parcelas y las opciones de filtro disponibles.
-
-<p id="figura-233"><strong>Figura 233.</strong> Catálogo de parcelas y opciones de filtro</p>
-
-<p align="center"><img src="assets/images/chapter04/validation/heuristica-06-filter-plot.png" alt="Catálogo de parcelas y opciones de filtro" width="300"/></p>
-
-*Recomendación:*
-
-Agregar filtros por rango de fecha, semana o mes estimado de cosecha. También se puede mostrar la fecha de disponibilidad en cada tarjeta del catálogo para facilitar la comparación entre parcelas.
-
-**PROBLEMA #6: Las notificaciones no priorizan claramente las evidencias pendientes de revisión**
-
-Severidad: 2<br>
-Heurística violada: Usabilidad - Reconocimiento antes que recuerdo
-
-*Problema:*
-
-Al revisar las notificaciones, el comerciante pudo identificar avisos relacionados con cultivos, pagos y clima. No obstante, indicó que el aviso más importante para su actividad es saber cuándo existe una evidencia pendiente de revisar, ya que esta revisión determina si debe aprobar o rechazar la liberación de un pago.
-
-Las notificaciones comparten una presentación similar y no distinguen visualmente aquellas que requieren una acción inmediata. El comerciante debe revisar cada aviso para identificar qué tarea tiene pendiente.
-
-La [Figura 234](#figura-234) muestra la pantalla de notificaciones del comerciante.
-
-<p id="figura-234"><strong>Figura 234.</strong> Notificaciones del comerciante</p>
-
-<p align="center"><img src="assets/images/chapter04/validation/heuristica-07-notification.png" alt="Pantalla de Notificaciones del comerciante" width="300"/></p>
-
-*Recomendación:*
-
-Destacar las evidencias pendientes mediante una etiqueta como “Acción requerida”, un color diferenciado y un botón directo para abrir la evidencia. Las notificaciones informativas de clima o actividad pueden mantenerse en una sección secundaria.
-
-**PROBLEMA #7: La relación entre las etapas agrícolas y la liberación de los desembolsos requiere una explicación más sencilla**
+**PROBLEMA #5: La aplicación no explica qué ocurre con los fondos retenidos ante retrasos o desacuerdos**
 
 Severidad: 2<br>
 Heurística violada: Usabilidad - Coincidencia entre el sistema y el mundo real
 
 *Problema:*
 
-Durante la entrevista de validación, Sebastián Vergara comprendió el registro, la consulta de parcelas y la selección de los métodos de pago. Sin embargo, desde el minuto 5:44 indicó que se confundió al interpretar el progreso de siembra, riego, fertilización y cosecha. Aunque pudo continuar después de recibir una explicación verbal, la relación entre cada etapa agrícola y la liberación progresiva del financiamiento no resultó suficientemente clara por sí sola.
+Ayrton Damian Inga consideró útil revisar parcelas, coordinar visitas y contar con un comprobante del financiamiento. No obstante, señaló que, antes de usar Muyu para montos grandes, necesitaría saber qué sucede con el dinero invertido si se retrasa la cosecha o existe un desacuerdo con el agricultor.
 
-Esta dificultad puede afectar especialmente a comerciantes que no conocen el proceso agrícola y a personas mayores con menor familiaridad tecnológica, quienes podrían necesitar ayuda externa para comprender cuándo avanza una etapa y cuándo corresponde liberar un desembolso.
+Para un comerciante que realiza compras anticipadas, las condiciones del acuerdo y la protección de sus fondos forman parte de su proceso habitual de negociación. La aplicación no comunica cómo se tratan los fondos retenidos en esos casos.
 
 *Recomendación:*
 
-Incorporar una línea de progreso numerada con una explicación breve de cada etapa, la actividad que debe completarse y el desembolso relacionado. Se recomienda utilizar lenguaje sencillo, iconos reconocibles y ayudas contextuales que permitan comprender el flujo sin abandonar la pantalla de financiamiento.
+Agregar una explicación breve sobre la protección de fondos en el detalle del financiamiento y en la Landing Page, indicando que el dinero se mantiene retenido mientras se cumplen los hitos y qué opciones existen cuando hay un retraso o un desacuerdo entre las partes.
+
+**PROBLEMA #6: El registro de la parcela no permite especificar la variedad del cultivo**
+
+Severidad: 2<br>
+Heurística violada: Usabilidad - Coincidencia entre el sistema y el mundo real
+
+*Problema:*
+
+Durante la publicación de la parcela «Ruby», Joselin Almerco indicó que cultiva papa blanca. El formulario permitió seleccionar únicamente el tipo general «Papa», por lo que la variedad no quedó registrada. Para un agricultor, la variedad forma parte de la descripción real del producto y puede influir en el interés, el precio y la decisión de compra del comerciante.
+
+Aunque esta limitación no impidió terminar la publicación, reduce la precisión de la información mostrada en el catálogo.
+
+*Recomendación:*
+
+Mantener el selector de tipo de cultivo y añadir un campo opcional «Variedad» con sugerencias frecuentes y la posibilidad de escribir otra opción. El catálogo y el detalle de la parcela deben mostrar ambos datos, por ejemplo, «Papa · variedad blanca».
 
 # Conclusiones y Recomendaciones
 
@@ -11039,9 +11009,9 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 Este video reúne las cuatro entrevistas de validación descritas en la sección [4.3. Validation Interviews](#43-validation-interviews): Lili Vera Vela y Joselin Almerco, del segmento Agricultor, y Adrián Reyna y Ayrton Damian Inga, del segmento Comerciante. En todas ellas el entrevistado aparece en cámara. En cada tramo se observa el uso de la Landing Page y de la aplicación móvil Muyu, y las observaciones de los entrevistados sustentan la evaluación según heurísticas de la sección 4.3.3.
 
-La [Figura 235](#figura-235) muestra la portada del video de validación de la aplicación.
+La [Figura 233](#figura-233) muestra la portada del video de validación de la aplicación.
 
-<p id="figura-235"><strong>Figura 235.</strong> Video App Validation</p>
+<p id="figura-233"><strong>Figura 233.</strong> Video App Validation</p>
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1fxpAkvC4cLX49EprnoG7_iBm6x2xu7df/view?usp=sharing">
@@ -11056,9 +11026,9 @@ Duración: 20:07
 
 Este video promocional presenta Muyu en poco más de un minuto. Resume el modelo de negocio, que conecta a agricultores y comerciantes mediante acuerdos de producción por hitos, explica que los fondos permanecen en Escrow hasta que se verifica el avance con evidencias con GPS y hora, y muestra escenas de la aplicación móvil y de la Landing Page. Termina con la invitación a descargar la aplicación desde la Landing Page.
 
-La [Figura 236](#figura-236) muestra la portada del video About the product.
+La [Figura 234](#figura-234) muestra la portada del video About the product.
 
-<p id="figura-236"><strong>Figura 236.</strong> Video About the product</p>
+<p id="figura-234"><strong>Figura 234.</strong> Video About the product</p>
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1ccmfcCLATUGSs0QEagjixJ9FvvpDmQIp/view?usp=sharing">
@@ -11093,9 +11063,9 @@ La [Tabla 109](#tabla-109) presenta la pauta de secuencias de contenido del vide
 
 Este video resume el proceso de trabajo del equipo AllpaTech durante el desarrollo de Muyu. Muestra la organización con Scrum y Trello, las reuniones virtuales, las entrevistas con agricultores y comerciantes, el diseño centrado en el usuario, el desarrollo con GitHub, un fragmento de la entrevista de validación y la retrospectiva del equipo, con narración en voz en off. Al final, cada integrante presenta ante cámara las actividades que realizó, cómo contribuyó al logro del student outcome y las competencias que desarrolló.
 
-La [Figura 237](#figura-237) muestra un cuadro representativo del video About the team.
+La [Figura 235](#figura-235) muestra un cuadro representativo del video About the team.
 
-<p id="figura-237"><strong>Figura 237.</strong> Video About the team</p>
+<p id="figura-235"><strong>Figura 235.</strong> Video About the team</p>
 
 <p align="center">
   <a href="https://1drv.ms/v/c/083af2ec73c53b69/IQA9eCfQtyv-SYgs7xCf50DWAZtqoDBKBfOuV-n0ym0zRmI?e=eVXsxO">
