@@ -701,13 +701,22 @@ La numeración de figuras y tablas inicia en el Capítulo I y abarca el contenid
 - [Figura 226](#figura-226) — GitHub Contributors del backend
 - [Figura 227](#figura-227) — GitHub Insights de la Landing Page
 - [Figura 228](#figura-228) — GitHub Contributors de la Landing Page
-- [Figura 229](#figura-229) — Botón Publicar en Mis parcelas
-- [Figura 230](#figura-230) — Formulario de ubicación de la parcela
-- [Figura 231](#figura-231) — Pantalla Cuenta bancaria con billeteras digitales
-- [Figura 232](#figura-232) — Pantalla de financiamiento
-- [Figura 233](#figura-233) — Video App Validation
-- [Figura 234](#figura-234) — Video About the product
-- [Figura 235](#figura-235) — Video About the team
+- [Figura 229](#figura-229) — Paso 1 de la publicación de parcela
+- [Figura 230](#figura-230) — Paso 2 de la publicación con mapa OSM
+- [Figura 231](#figura-231) — Detalle de una parcela sin financiar para el comerciante
+- [Figura 232](#figura-232) — Solicitud de visita con selección de hora
+- [Figura 233](#figura-233) — Solicitud de visita recibida por el agricultor
+- [Figura 234](#figura-234) — Confirmación del financiamiento con código Yape simulado
+- [Figura 235](#figura-235) — Registro de evidencia del hito de Siembra
+- [Figura 236](#figura-236) — Paso de foto del reporte de incidencia
+- [Figura 237](#figura-237) — PIN de seguridad en la recuperación de contraseña
+- [Figura 238](#figura-238) — Botón Publicar en Mis parcelas
+- [Figura 239](#figura-239) — Formulario de ubicación de la parcela
+- [Figura 240](#figura-240) — Pantalla Cuenta bancaria con billeteras digitales
+- [Figura 241](#figura-241) — Pantalla de financiamiento
+- [Figura 242](#figura-242) — Video App Validation
+- [Figura 243](#figura-243) — Video About the product
+- [Figura 244](#figura-244) — Video About the team
 - [Tabla 97.1](#tabla-971) — Testing Commits Evidence
 - [Tabla 98.1](#tabla-981) — Origen de los datos por funcionalidad y plataforma
 ### Tablas
@@ -10506,7 +10515,61 @@ La [Tabla 116](#tabla-116) registra los commits del Sprint 3 que modificaron arc
 
 ### 4.2.3.6. Execution Evidence for Sprint Review
 
-Las capturas de ejecución del Sprint 3 se incorporarán en esta sección.
+La ejecución del Sprint 3 se verificó con la aplicación Flutter de la rama `develop` en un emulador Pixel 8, con cuentas de prueba de agricultor y comerciante. El recorrido cubre la publicación de una parcela, la consulta y la solicitud de visita del comerciante, el financiamiento simulado con Yape, el registro de evidencia, el reporte de incidencias y la recuperación de contraseña. Los pagos son simulados y no se usaron datos bancarios reales.
+
+La [Figura 229](#figura-229) muestra el primer paso del asistente de publicación, con la foto de portada, el nombre, el cultivo, el área y la cosecha estimada.
+
+<p id="figura-229"><strong>Figura 229.</strong> Paso 1 de la publicación de parcela</p>
+
+<p align="center"><img src="assets/images/chapter04/sprint-3/execution/publicar-paso-1.jpg" alt="Paso 1 de la publicación de parcela" width="300"/></p>
+
+La [Figura 230](#figura-230) muestra el segundo paso de la publicación, con la ubicación actual del dispositivo en el mapa de OpenStreetMap, la región, la provincia, el distrito y la referencia.
+
+<p id="figura-230"><strong>Figura 230.</strong> Paso 2 de la publicación con mapa OSM</p>
+
+<p align="center"><img src="assets/images/chapter04/sprint-3/execution/publicar-paso-2-mapa.jpg" alt="Paso 2 de la publicación con mapa OSM" width="300"/></p>
+
+La [Figura 231](#figura-231) muestra el detalle de una parcela disponible desde el catálogo del comerciante, con el agricultor y la nota de que los fondos se retienen en Escrow hasta aprobar cada hito.
+
+<p id="figura-231"><strong>Figura 231.</strong> Detalle de una parcela sin financiar para el comerciante</p>
+
+<p align="center"><img src="assets/images/chapter04/sprint-3/execution/comerciante-detalle-sin-financiar.jpg" alt="Detalle de una parcela sin financiar para el comerciante" width="300"/></p>
+
+La [Figura 232](#figura-232) muestra la solicitud de visita del comerciante, en la que la hora preferida se elige mediante chips.
+
+<p id="figura-232"><strong>Figura 232.</strong> Solicitud de visita con selección de hora</p>
+
+<p align="center"><img src="assets/images/chapter04/sprint-3/execution/comerciante-solicitar-visita.jpg" alt="Solicitud de visita con selección de hora" width="300"/></p>
+
+La [Figura 233](#figura-233) muestra el detalle de la parcela financiada desde el rol agricultor, con los hitos del ciclo y la solicitud de visita del financiador para aceptarla o rechazarla.
+
+<p id="figura-233"><strong>Figura 233.</strong> Solicitud de visita recibida por el agricultor</p>
+
+<p align="center"><img src="assets/images/chapter04/sprint-3/execution/agricultor-solicitud-visita.jpg" alt="Solicitud de visita recibida por el agricultor" width="300"/></p>
+
+La [Figura 234](#figura-234) muestra la revisión del financiamiento con billetera digital. La pantalla pide un código de aprobación de 6 dígitos e indica que el monto queda retenido en Escrow de forma simulada, sin cargo bancario real.
+
+<p id="figura-234"><strong>Figura 234.</strong> Confirmación del financiamiento con código Yape simulado</p>
+
+<p align="center"><img src="assets/images/chapter04/sprint-3/execution/financiamiento-yape-simulado.jpg" alt="Confirmación del financiamiento con código Yape simulado" width="300"/></p>
+
+La [Figura 235](#figura-235) muestra el registro de evidencia del agricultor: primero se elige el hito y se toma la foto, que guarda la fecha, la hora y la ubicación GPS.
+
+<p id="figura-235"><strong>Figura 235.</strong> Registro de evidencia del hito de Siembra</p>
+
+<p align="center"><img src="assets/images/chapter04/sprint-3/execution/agricultor-registrar-evidencia.jpg" alt="Registro de evidencia del hito de Siembra" width="300"/></p>
+
+La [Figura 236](#figura-236) muestra el paso en el que el agricultor puede adjuntar una foto antes de enviar un reporte de incidencia.
+
+<p id="figura-236"><strong>Figura 236.</strong> Paso de foto del reporte de incidencia</p>
+
+<p align="center"><img src="assets/images/chapter04/sprint-3/execution/agricultor-incidencia-foto.jpg" alt="Paso de foto del reporte de incidencia" width="300"/></p>
+
+La [Figura 237](#figura-237) muestra el PIN de seguridad de 4 dígitos que se solicita al recuperar la contraseña desde el inicio de sesión.
+
+<p id="figura-237"><strong>Figura 237.</strong> PIN de seguridad en la recuperación de contraseña</p>
+
+<p align="center"><img src="assets/images/chapter04/sprint-3/execution/recuperar-contrasena-pin.jpg" alt="PIN de seguridad en la recuperación de contraseña" width="300"/></p>
 
 ### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -10852,9 +10915,9 @@ Heurística violada: Information Architecture - Is it findable?
 
 Cuando se le pidió publicar una parcela, la usuaria buscó primero la opción en su perfil. El botón Publicar se encuentra en la cabecera de Mis parcelas, pero su tamaño y contraste no lo destacan frente al resto de la pantalla.
 
-La [Figura 229](#figura-229) muestra la pantalla Mis parcelas con el botón Publicar.
+La [Figura 238](#figura-238) muestra la pantalla Mis parcelas con el botón Publicar.
 
-<p id="figura-229"><strong>Figura 229.</strong> Botón Publicar en Mis parcelas</p>
+<p id="figura-238"><strong>Figura 238.</strong> Botón Publicar en Mis parcelas</p>
 
 <p align="center"><img src="assets/images/chapter04/validation/heuristica-01-publicar.jpg" alt="Pantalla Mis parcelas con el botón Publicar" width="300"/></p>
 
@@ -10871,9 +10934,9 @@ Heurística violada: Usabilidad - Coincidencia entre el sistema y el mundo real
 
 La parcela de la usuaria se encuentra en el distrito de Camporredondo, provincia de Luya. Como la prueba se hizo en un emulador, el formulario tomó la ubicación del dispositivo (provincia y distrito de Chachapoyas) y el distrito real tuvo que escribirse en la dirección de referencia. La usuaria señaló que faltaría poder especificar más provincias.
 
-La [Figura 230](#figura-230) muestra el formulario de ubicación de la parcela.
+La [Figura 239](#figura-239) muestra el formulario de ubicación de la parcela.
 
-<p id="figura-230"><strong>Figura 230.</strong> Formulario de ubicación de la parcela</p>
+<p id="figura-239"><strong>Figura 239.</strong> Formulario de ubicación de la parcela</p>
 
 <p align="center"><img src="assets/images/chapter04/validation/heuristica-02-ubicacion.jpg" alt="Formulario de ubicación de la parcela" width="300"/></p>
 
@@ -10890,9 +10953,9 @@ Heurística violada: Usabilidad - Coincidencia entre el sistema y el mundo real
 
 La usuaria indicó que Yape y Plin no le parecen adecuados para recibir los desembolsos porque tienen un límite por transferencia y que prefiere una cuenta bancaria. En la pantalla Cuenta bancaria, las billeteras digitales tienen el mismo peso visual que la cuenta.
 
-La [Figura 231](#figura-231) muestra la pantalla Cuenta bancaria.
+La [Figura 240](#figura-240) muestra la pantalla Cuenta bancaria.
 
-<p id="figura-231"><strong>Figura 231.</strong> Pantalla Cuenta bancaria con billeteras digitales</p>
+<p id="figura-240"><strong>Figura 240.</strong> Pantalla Cuenta bancaria con billeteras digitales</p>
 
 <p align="center"><img src="assets/images/chapter04/validation/heuristica-04-cuenta-bancaria.jpg" alt="Pantalla Cuenta bancaria con Yape y Plin" width="300"/></p>
 
@@ -10911,9 +10974,9 @@ Después de ingresar como comerciante y revisar el financiamiento de una parcela
 
 La pantalla permite completar el financiamiento, pero no presenta un resumen de la distribución del dinero por hitos. Esta información es necesaria para que el comerciante tome una decisión informada antes de una compra anticipada.
 
-La [Figura 232](#figura-232) muestra la pantalla de financiamiento de una parcela.
+La [Figura 241](#figura-241) muestra la pantalla de financiamiento de una parcela.
 
-<p id="figura-232"><strong>Figura 232.</strong> Pantalla de financiamiento</p>
+<p id="figura-241"><strong>Figura 241.</strong> Pantalla de financiamiento</p>
 
 <p align="center"><img src="assets/images/chapter04/validation/heuristica-05-fund-plot.png" alt="Pantalla de financiamiento de una parcela" width="300"/></p>
 
@@ -11026,9 +11089,9 @@ Mantener el selector de tipo de cultivo y añadir un campo opcional «Variedad»
 
 Este video reúne las cuatro entrevistas de validación descritas en la sección [4.3. Validation Interviews](#43-validation-interviews): Lili Vera Vela, del segmento Agricultor (00:00 - 04:30); Adrián Reyna (04:30 - 10:30) y Ayrton Damian Inga (10:30 - 16:00), del segmento Comerciante; y Yoselin Almerco, del segmento Agricultor (16:00 - 24:30). En todas ellas el entrevistado aparece en cámara. En cada tramo se observa el uso de la Landing Page y de la aplicación móvil Muyu, y las observaciones de los entrevistados sustentan la evaluación según heurísticas de la sección 4.3.3.
 
-La [Figura 233](#figura-233) muestra la portada del video de validación de la aplicación.
+La [Figura 242](#figura-242) muestra la portada del video de validación de la aplicación.
 
-<p id="figura-233"><strong>Figura 233.</strong> Video App Validation</p>
+<p id="figura-242"><strong>Figura 242.</strong> Video App Validation</p>
 
 <p align="center">
   <a href="https://1drv.ms/v/c/083af2ec73c53b69/IQASa8EduxmTSLRTKY7GfBcfAS3o22Cah6HZqQU5IWqUT1Y?e=CZP88i">
@@ -11043,9 +11106,9 @@ Duración: 24:30
 
 Este video promocional presenta Muyu en poco más de un minuto. Resume el modelo de negocio, que conecta a agricultores y comerciantes mediante acuerdos de producción por hitos, explica que los fondos permanecen en Escrow hasta que se verifica el avance con evidencias con GPS y hora, y muestra escenas de la aplicación móvil y de la Landing Page. Termina con la invitación a descargar la aplicación desde la Landing Page.
 
-La [Figura 234](#figura-234) muestra la portada del video About the product.
+La [Figura 243](#figura-243) muestra la portada del video About the product.
 
-<p id="figura-234"><strong>Figura 234.</strong> Video About the product</p>
+<p id="figura-243"><strong>Figura 243.</strong> Video About the product</p>
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1ccmfcCLATUGSs0QEagjixJ9FvvpDmQIp/view?usp=sharing">
@@ -11080,9 +11143,9 @@ La [Tabla 109](#tabla-109) presenta la pauta de secuencias de contenido del vide
 
 Este video resume el proceso de trabajo del equipo AllpaTech durante el desarrollo de Muyu. Muestra la organización con Scrum y Trello, las reuniones virtuales, las entrevistas con agricultores y comerciantes, el diseño centrado en el usuario, el desarrollo con GitHub, un fragmento de la entrevista de validación y la retrospectiva del equipo, con narración en voz en off. Al final, cada integrante presenta ante cámara las actividades que realizó, cómo contribuyó al logro del student outcome y las competencias que desarrolló.
 
-La [Figura 235](#figura-235) muestra un cuadro representativo del video About the team.
+La [Figura 244](#figura-244) muestra un cuadro representativo del video About the team.
 
-<p id="figura-235"><strong>Figura 235.</strong> Video About the team</p>
+<p id="figura-244"><strong>Figura 244.</strong> Video About the team</p>
 
 <p align="center">
   <a href="https://1drv.ms/v/c/083af2ec73c53b69/IQA9eCfQtyv-SYgs7xCf50DWAZtqoDBKBfOuV-n0ym0zRmI?e=eVXsxO">
