@@ -149,6 +149,12 @@
 | TB2 | 30-11-2026 | Berrospi Marin, Angel Guillermo | Desarrollo de Student Outcome 7 y cambios en el reporte. |
 | TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Correcciones de la retroalimentación de AV2: carátula de Informe de Trabajo Final, diagramas C4 y Tactical-Level DDD según el monolito modular implementado, origen de los datos y endpoints por plataforma (Tabla 98.1), alcance simulado del financiamiento y Escrow, estado integrado de WI-29 y WI-30, segmento agricultor de 20 a 60 años, criterios de verificación de las hipótesis (Tabla 1.1), limitaciones del método de validación, conclusiones, recomendaciones y bibliografía por categorías con INEI y SENAMHI. |
 | TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Integración de la evidencia del Sprint 3 y registro de las cuatro entrevistas de validación con los participantes en cámara. |
+| TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Pruebas automatizadas del código de aprobación de Yape y de la recuperación de contraseña con PIN en Flutter, pruebas unitarias del dominio de parcelas y escenarios de aceptación BDD del backend, y su registro en el Testing Suite del Sprint 3. |
+| TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Captura de la evidencia de ejecución del Sprint 3 (4.2.3.6) con la aplicación Flutter en un emulador y renumeración de las figuras siguientes. |
+| TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Corrección en Flutter de la evidencia que el comerciante veía sin fecha ni insumo y de los textos en inglés del detalle de la parcela del agricultor. |
+| TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Términos y condiciones y Política de privacidad en páginas propias enlazadas desde el footer de la Landing Page. |
+| TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Evidencia científica reciente con cuatro artículos, justificación de los participantes de validación y documentación del feature de aprendizaje autónomo (4.2.4). |
+| TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Actualización de Student Outcome 7 y de Project Report Collaboration Insights con los aportes de TB2. |
 </div>
 
 ## Project Report Collaboration Insights
