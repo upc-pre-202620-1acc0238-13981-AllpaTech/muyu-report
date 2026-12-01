@@ -148,6 +148,7 @@
 | TB2 | 30-11-2026 | Berrospi Marin, Angel Guillermo | Actualización del Project Report Collaboration Insights. |
 | TB2 | 30-11-2026 | Berrospi Marin, Angel Guillermo | Desarrollo de Student Outcome 7 y cambios en el reporte. |
 | TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Correcciones de la retroalimentación de AV2: carátula de Informe de Trabajo Final, diagramas C4 y Tactical-Level DDD según el monolito modular implementado, origen de los datos y endpoints por plataforma (Tabla 98.1), alcance simulado del financiamiento y Escrow, estado integrado de WI-29 y WI-30, segmento agricultor de 20 a 60 años, criterios de verificación de las hipótesis (Tabla 1.1), limitaciones del método de validación, conclusiones, recomendaciones y bibliografía por categorías con INEI y SENAMHI. |
+| TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Integración de la evidencia del Sprint 3 y registro de las cuatro entrevistas de validación con los participantes en cámara. |
 </div>
 
 ## Project Report Collaboration Insights
