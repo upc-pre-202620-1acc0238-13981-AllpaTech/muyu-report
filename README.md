@@ -817,6 +817,7 @@ La numeración de figuras y tablas inicia en el Capítulo I y abarca el contenid
 - [Anexo A](#anexo-a-reporte-de-análisis-de-entrevistas-en-power-bi) — Reporte de análisis de entrevistas en Power BI
 - [Anexo B](#anexo-b-needfinding) — Materiales de Needfinding
 - [Anexo C](#anexo-c-video-de-presentación-de-tb1) — Video de presentación de TB1
+- [Anexo D](#anexo-d-verificación-de-release-tb2) — Verificación de release TB2
 
 <div style="page-break-before: always;"></div>
 
@@ -10511,7 +10512,12 @@ La [Tabla 117](#tabla-117) resume los servicios y contratos relacionados con el 
 
 | Component | Evidence | Expected Behavior | Sprint 3 Result |
 |---|---|---|---|
-|  |  |  |  |
+| Authentication | Railway backend: `POST /api/v1/auth/register`, `POST /api/v1/auth/login`, `POST /api/v1/auth/change-password` | Create session and protect authenticated routes with JWT. | Integrated |
+| Mobile plots | `GET /api/v1/mobile/plots`, `PUT/DELETE /api/v1/mobile/plots/{id}` | Load real user plots and persist edits/deletions. | Integrated |
+| Plot visits | `GET /api/v1/mobile/visits`, `PUT /api/v1/mobile/visits/{id}` | Share request and outcome between roles. | Integrated |
+| Incidents and contracts | `POST/GET /api/v1/mobile/incidents`, `GET /api/v1/mobile/contracts/finished` | Persist support incidents and list finished contracts. | Integrated |
+| Financing / Escrow | Internal prototype state and receipt | Model verification and staged release without moving real funds. | Integrated simulation; external provider not implemented |
+| API documentation | Railway Swagger/OpenAPI and `/health` | Publicly document contracts and report service availability. | Available |
 
 ### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
@@ -10544,7 +10550,11 @@ La [Tabla 119](#tabla-119) resume las contribuciones de la iteración.
 
 | Team Member | Main Sprint 3 Contributions |
 |---|---|
-|  |  |
+| Orellana Rodriguez, Mel Andree | Alineación Flutter–Kotlin de catálogo, publicación con mapa, detalle, visitas, financiamiento, evidencias, recuperación de contraseña e incidencias; integración en `develop`. |
+| Berrospi Marin, Angel Guillermo | Revisión de flujos del agricultor, calificaciones e incidencias, y aportes a validación y documentación. |
+| Arroyo Gonzales, Emily Juliette | Modelado y pruebas previas de Home, onboarding, hitos, pagos, clima y recuperación de contraseña en Flutter. |
+| Riveros Vera, Jennifer Yamilet | Correcciones del Home, My Plots, sincronización, traducción de estados y visualización de imágenes procedentes del backend. |
+| Quintanilla Pozo, Gonzalo Samuel | Integración inicial de detalle de parcelas y financiamiento en Flutter; revisión de arquitectura, integración backend, alcance de escrow, trazabilidad de Sprint 3 y correcciones TB2 del informe. |
 
 ## 4.3. Validation Interviews
 
@@ -11167,7 +11177,7 @@ SQLite Consortium. (s. f.). *SQLite documentation*. Recuperado el 10 de octubre 
 
 # Anexos
 
-El material complementario se organiza en el [Anexo A](#anexo-a-reporte-de-análisis-de-entrevistas-en-power-bi), que reúne el reporte de entrevistas; el [Anexo B](#anexo-b-needfinding), que contiene los materiales de Needfinding; y el [Anexo C](#anexo-c-video-de-presentación-de-tb1), que presenta el video de la entrega TB1.
+El material complementario se organiza en el [Anexo A](#anexo-a-reporte-de-análisis-de-entrevistas-en-power-bi), que reúne el reporte de entrevistas; el [Anexo B](#anexo-b-needfinding), que contiene los materiales de Needfinding; el [Anexo C](#anexo-c-video-de-presentación-de-tb1), que presenta el video de la entrega TB1; y el [Anexo D](#anexo-d-verificación-de-release-tb2), que resume las condiciones verificadas y pendientes del release TB2.
 
 El Anexo A complementa el análisis principal y presenta el reporte completo de entrevistas desarrollado en Power BI, así como los materiales relacionados que respaldan la validación de hallazgos.
 
@@ -11185,3 +11195,16 @@ Se incluye el reporte elaborado en Power BI y los archivos relacionados con el p
 Este anexo contiene el video correspondiente a la presentación de la entrega TB1 del proyecto Muyu. En la exposición se presentan y explican los principales avances realizados por el equipo durante esta etapa del proyecto, incluyendo el diseño de la solución, los artefactos UI/UX, los flujos de usuario y los avances relacionados con la implementación del producto.
 
 [Acceder al video de presentación de TB1](https://youtu.be/I2mho2Nnh34)
+
+## Anexo D. Verificación de release TB2
+
+| Elemento requerido | Evidencia | Estado al 01/12/2026 |
+|---|---|---|
+| Landing Page pública | [allpatech.netlify.app](https://allpatech.netlify.app) | Disponible |
+| Backend público y documentación | [Railway API](https://muyu-backend-production.up.railway.app) y Swagger/OpenAPI | Disponible |
+| Integración móvil con backend | Tabla 98.1 y contratos de la Tabla 117 | Integrada en los flujos documentados |
+| Suite Flutter completa | `flutter test` sobre `develop`: 92 pruebas aprobadas | Aprobada |
+| Aplicación distribuida | APK de depuración generado desde `develop`; enlace de Firebase App Distribution | Distribución pendiente de incorporar |
+| Video final de validación | [Video App Validation](#video-app-validation) con las cuatro entrevistas en cámara | Pendiente del compilado final |
+| Video About the product | [Video About the product](#video-about-the-product) | Disponible e incrustado en Landing Page |
+| Video About the team | [Video About the team](#video-about-the-team) | Disponible e incrustado en Landing Page |
