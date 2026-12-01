@@ -10497,7 +10497,7 @@ Los commits del 29 de noviembre de 2026 en el repositorio `AllpaTech/Muyu-app-fl
 
 ### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-El Testing Suite del Sprint 3 comprende las pruebas unitarias y de widgets de la aplicación Flutter que se ajustaron junto con los cambios del 29 de noviembre de 2026. Las 95 pruebas de la suite se aprueban sobre la rama `develop` con `flutter test`; en ellas las respuestas del backend se simulan. En el backend se agregaron pruebas unitarias del dominio de parcelas con xUnit y escenarios de aceptación BDD escritos en Gherkin y ejecutados con Reqnroll contra la API real con una base de datos temporal; junto con las pruebas de integración, las 23 pruebas del backend se aprueban sobre la rama `develop` con `dotnet test`. La [Tabla 115](#tabla-115) relaciona cada prueba con su user story.
+El Testing Suite del Sprint 3 comprende las pruebas unitarias y de widgets de la aplicación Flutter que se ajustaron junto con los cambios del 29 de noviembre de 2026. Las 98 pruebas de la suite se aprueban sobre la rama `develop` con `flutter test`; en ellas las respuestas del backend se simulan. En el backend se agregaron pruebas unitarias del dominio de parcelas con xUnit y escenarios de aceptación BDD escritos en Gherkin y ejecutados con Reqnroll contra la API real con una base de datos temporal; junto con las pruebas de integración, las 23 pruebas del backend se aprueban sobre la rama `develop` con `dotnet test`. La [Tabla 115](#tabla-115) relaciona cada prueba con su user story.
 
 <p id="tabla-115"><strong>Tabla 115.</strong> Testing Suite Evidence for Sprint Review</p>
 
@@ -10617,7 +10617,8 @@ La [Tabla 118](#tabla-118) resume la evidencia de despliegue del Sprint 3.
 | Repository | Branch | Deployment or Build Artifact | Verification |
 |---|---|---|---|
 | `AllpaTech/Muyu-app-flutter` | `develop` | APK de depuración de la aplicación Flutter (`app-debug.apk`) | `flutter build apk --debug` exitoso (tarea `assembleDebug`). |
-| `AllpaTech/Muyu-app-flutter` | `develop` | Versión multiplataforma en Flutter conectada al backend | `flutter analyze` sin errores, con 2 avisos informativos, y 95 pruebas automatizadas aprobadas. |
+| `AllpaTech/Muyu-app-flutter` | `develop` | Versión multiplataforma en Flutter conectada al backend | `flutter analyze` sin errores, con 2 avisos informativos, y 98 pruebas automatizadas aprobadas. |
+| `AllpaTech/Muyu-app-flutter` | `develop` | Compilación iOS en modo Release sin firma (`Runner.app`, arm64, 25.4 MB) y compilación para el simulador de iPhone | Generadas el 1 de diciembre de 2026 en una Mac con Apple Silicon, con Flutter 3.50.1, Dart 3.14.0 y Xcode 27.2; la aplicación se abrió en el simulador de iPhone. La instalación en un iPhone físico requiere firmar la aplicación con el equipo de desarrollo de Apple en Xcode. |
 | `AllpaTech/muyu-backend` | `main` | API REST en .NET desplegada en Railway (`https://muyu-backend-production.up.railway.app/api/v1/`) | `/health` responde 200. |
 | `AllpaTech/Landing-page` | `main` | Landing Page desplegada en Netlify (`https://allpatech.netlify.app`) | La página responde 200. |
 
@@ -11319,7 +11320,7 @@ Este anexo contiene el video correspondiente a la presentación de la entrega TB
 | Landing Page pública | [allpatech.netlify.app](https://allpatech.netlify.app) | Disponible |
 | Backend público y documentación | [Railway API](https://muyu-backend-production.up.railway.app) y Swagger/OpenAPI | Disponible |
 | Integración móvil con backend | Tabla 98.1 y contratos de la Tabla 117 | Integrada en los flujos documentados |
-| Suite Flutter completa | `flutter test` sobre `develop`: 95 pruebas aprobadas | Aprobada |
+| Suite Flutter completa | `flutter test` sobre `develop`: 98 pruebas aprobadas | Aprobada |
 | Aplicación distribuida | APK de depuración generado desde `develop`; enlace de Firebase App Distribution | Distribución pendiente de incorporar |
 | Video final de validación | [Video App Validation](#video-app-validation) con las cuatro entrevistas en cámara | Disponible |
 | Video About the product | [Video About the product](#video-about-the-product) | Disponible e incrustado en Landing Page |
