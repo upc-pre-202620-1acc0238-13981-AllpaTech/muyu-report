@@ -10911,7 +10911,7 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 ## Conclusiones
 
-1. El desarrollo de Muyu permitió validar la viabilidad de una solución digital orientada a facilitar la conexión entre agricultores y comerciantes, centralizando procesos como el registro de parcelas, la búsqueda de financiamiento, la gestión de acuerdos, el seguimiento de hitos productivos y la presentación de evidencias.
+1. El desarrollo de Muyu permitió construir y probar con usuarios una primera versión de una solución digital orientada a facilitar la conexión entre agricultores y comerciantes, centralizando procesos como el registro de parcelas, la búsqueda de financiamiento, la gestión de acuerdos, el seguimiento de hitos productivos y la presentación de evidencias.
 
 2. Las entrevistas y actividades de Needfinding permitieron identificar que los agricultores necesitan mecanismos más accesibles y transparentes para presentar sus parcelas y solicitar financiamiento. Asimismo, los comerciantes requieren información verificable sobre el terreno, el productor y el avance de cada etapa agrícola antes de comprometer sus recursos.
 
@@ -10929,17 +10929,19 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 9. La implementación de autenticación mediante JWT y autorización basada en roles permitió restringir las operaciones del sistema. De esta manera, cada usuario solamente puede acceder a los servicios correspondientes a su rol dentro de Muyu.
 
-10. La Fake API desplegada en Render permitió probar inicialmente la comunicación de la aplicación móvil con un servicio remoto. Esta estrategia facilitó la validación de los flujos mientras se continuaba desarrollando y estabilizando el backend principal.
+10. La Fake API desplegada en Render permitió probar en el Sprint 1 la comunicación de la aplicación móvil con un servicio remoto. Desde el Sprint 2, las aplicaciones en Kotlin y Flutter consumen el backend principal desplegado en Railway, como detalla la Tabla 98.1.
 
 11. El uso de Git y GitHub permitió mantener un historial de cambios, trabajar mediante ramas y consolidar los aportes realizados por los integrantes. Trello permitió organizar las historias de usuario y tareas de acuerdo con su estado dentro del Sprint.
 
 12. Las pruebas funcionales realizadas permitieron detectar y corregir problemas relacionados con el registro de usuarios, la persistencia de datos, la navegación, el cierre de sesión, el registro de evidencias y la compatibilidad entre diferentes versiones de la base de datos.
 
-13. En términos generales, el Sprint permitió obtener una primera versión funcional de los principales componentes de Muyu: Landing Page, aplicación móvil, Fake API y backend. Estos resultados proporcionan una base técnica que puede continuar evolucionando en los siguientes Sprints.
+13. En términos generales, el proyecto permitió obtener una versión funcional de la Landing Page, de las aplicaciones móviles en Kotlin y Flutter y del backend. El financiamiento, la custodia en Escrow y la liberación de pagos se simulan dentro del backend, sin un proveedor de pagos.
+
+14. Las entrevistas de validación permitieron comprobar que los usuarios comprenden los flujos principales, aunque se realizaron con el emulador controlado por el entrevistador. Las hipótesis de Lean UX, como el aumento de reportes entregados a tiempo o la reducción del tiempo de aprobación, siguen pendientes de validación con los criterios de la Tabla 1.1, por lo que la viabilidad del negocio todavía no puede afirmarse.
 
 ## Recomendaciones
 
-1. Completar progresivamente la integración de la aplicación móvil con el backend principal, reemplazando los servicios simulados de la Fake API por los endpoints desplegados en Railway.
+1. Completar las rutas del backend que aún faltan: guardar la calificación del comerciante al finalizar un acuerdo (Flutter ya lista los contratos finalizados, pero no la guarda) y enviar desde Kotlin los reportes de incidencias, que hoy no llegan al backend.
 
 2. Incorporar una base de datos administrada, como PostgreSQL, cuando el sistema pase a un entorno con mayor cantidad de usuarios. SQLite resulta suficiente para el prototipo, pero una base de datos cliente-servidor ofrecerá mejores posibilidades de escalabilidad, concurrencia, respaldo y administración.
 
@@ -10951,7 +10953,7 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 6. Fortalecer la validación de identidad de los usuarios mediante servicios externos oficiales o especializados. Esto permitiría comprobar de manera más confiable el DNI de los agricultores y el RUC de los comerciantes.
 
-7. Implementar mecanismos de recuperación de contraseña mediante correo electrónico y tokens temporales, evitando exponer información sensible y permitiendo que el usuario recupere el acceso de manera segura.
+7. Completar la recuperación de contraseña sin sesión. En Kotlin y Flutter ya existe el flujo de pantallas desde el inicio de sesión y el cambio de contraseña con sesión activa funciona contra `auth/change-password`, pero la recuperación todavía no envía un correo ni valida un token temporal; falta implementar ese envío en el backend.
 
 8. Mantener las claves JWT, credenciales y configuraciones sensibles exclusivamente como variables de entorno. Estos valores no deben almacenarse directamente en el código fuente ni publicarse en GitHub.
 
@@ -10963,13 +10965,17 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 12. Continuar realizando pruebas de usabilidad con agricultores y comerciantes reales. Esto permitirá validar si los formularios, términos utilizados, botones y flujos son comprensibles para el público objetivo.
 
-13. Optimizar la aplicación móvil para escenarios con conectividad limitada. Se recomienda implementar almacenamiento temporal, sincronización posterior y mensajes claros cuando el dispositivo se encuentre sin conexión.
+13. Extender el modo sin conexión. Flutter ya guarda en el teléfono las evidencias registradas sin señal y las envía desde la pestaña Sincronizar, con pruebas automatizadas aprobadas, y Kotlin conserva la cola en el estado del usuario. Falta aplicar el mismo criterio a la publicación de parcelas y a la revisión de evidencias, y probarlo en dispositivos físicos con conectividad real.
 
 14. Mejorar la accesibilidad de la Landing Page y la aplicación móvil mediante contraste adecuado, textos alternativos, tamaños legibles, navegación clara y compatibilidad con tecnologías de asistencia.
 
 15. Mantener actualizados los Términos y Condiciones y la Política de Privacidad, indicando claramente qué información se recopila, para qué se utiliza y cómo puede el usuario solicitar su modificación o eliminación.
 
 16. Continuar utilizando GitHub y Trello para documentar el trabajo del equipo. Se recomienda mantener commits descriptivos, Pull Requests revisados y tareas correctamente asignadas para conservar la trazabilidad del proyecto.
+
+17. Integrar un proveedor de pagos en modo de prueba (sandbox) antes de manejar dinero real. Hoy el financiamiento, la custodia en Escrow y la liberación de pagos son estados simulados y el `PaymentGateway` del backend solo es un adaptador de desarrollo.
+
+18. Distribuir las aplicaciones con Firebase App Distribution y repetir la validación con usuarios que utilicen sus propios dispositivos, para evaluar la interacción táctil, la cámara, la ubicación y el uso con conectividad real.
 
 
 ## Video App Validation
