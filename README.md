@@ -4311,7 +4311,7 @@ La [Figura 29](#figura-29) presenta mapeo y descomposición del timeline de proc
 <p id="figura-29"><strong>Figura 29.</strong> Mapeo y Descomposición del Timeline de Procesos</p>
 
 1. **Financiación de parcelas:** Negociación y acuerdo inicial entre el agricultor y el comerciante.
-2. **Custodia de capital en depósito en garantía:** Proceso de retención de fondos en la pasarela Escrow.
+2. **Custodia de capital en depósito en garantía:** Proceso de retención de fondos en Escrow, simulado en esta versión.
 3. **Liberación de pago en depósito en garantía:** Reglas financieras para la transferencia parcial de capital.
 4. **Ejecución de labores agrícolas:** Seguimiento de las actividades operativas en el campo.
 5. **Presentación de pruebas:** Captura, almacenamiento y adjunto de evidencias fotográficas.
@@ -4356,7 +4356,7 @@ La [Figura 33](#figura-33) presenta consolidación e interconexión de bounded c
 
 1. **Gestión y Aprobación de Parcelas (*Parcel Management Service*):** Bounded Context enfocado en el catálogo de terrenos, geolocalización por coordenadas GPS, tipo de suelo y estado de disponibilidad de la parcela.
 2. **Financiamiento y Contratación (*Agreements / Contract Service*):** Bounded Context responsable de gestionar las ofertas de abastecimiento, la negociación de volúmenes y la formalización de contratos agrícolas digitales.
-3. **Custodia de Fondos en Escrow (*Escrow & Payments Service*):** Bounded Context encargado de la integración con pasarelas financieras para la retención en garantía de capital y las órdenes de desembolso parcial por hito.
+3. **Custodia de Fondos en Escrow (*Escrow & Payments Service*):** Bounded Context encargado de registrar la retención en garantía del capital y las órdenes de desembolso parcial por hito. En esta versión los movimientos se simulan y no se integran con una pasarela financiera.
 4. **Ejecución Agrícola y Evidencias (*Tracking & Evidence Service*):** Bounded Context dedicado a la captura/sincronización offline de fotos georreferenciadas, revisión de entregables y aprobación o rechazo de hitos agrícolas.
 5. **Monitoreo Climático y Riesgos (*Alerts Management Service*):** Bounded Context encargado de la ingesta de datos desde APIs externas (OpenWeather) para la emisión y distribución de alertas climáticas preventivas.
 
@@ -6290,7 +6290,7 @@ La [Figura 150](#figura-150) muestra wireframe comerciante plot.
 </p>
 
 **Pagos y Financiamiento (Payment)**
-Pasarela y gestión de transacciones para que el comerciante pueda realizar los pagos de las cuotas o desembolsos de los contratos de escrow.
+Gestión de transacciones para que el comerciante registre los pagos y desembolsos de los contratos en Escrow. En el producto implementado estas operaciones son simuladas: no se cobra ni se transfiere dinero real.
 La [Figura 151](#figura-151) muestra wireframe comerciante payment.
 
 <p id="figura-151"><strong>Figura 151.</strong> Wireframe Comerciante Payment</p>
