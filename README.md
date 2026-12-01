@@ -10279,7 +10279,7 @@ La [Tabla 98.1](#tabla-981) indica, por funcionalidad y plataforma, de dónde pr
 | Revisión de evidencias y recepción de la cosecha | Backend principal | Backend principal | `PUT mobile/plots/{id}` |
 | Notificaciones, preferencias, historial y calificaciones | Backend principal (estado del usuario) | Almacenamiento local | `GET mobile/state`, `PUT mobile/state` (Kotlin) |
 | Reporte de incidencias | Formulario sin envío al backend | Backend principal | `POST mobile/incidents`, `GET mobile/incidents` (Flutter) |
-| Contratos finalizados para calificar | — | Backend principal; la calificación aún no se guarda | `GET mobile/contracts/finished` |
+| Contratos finalizados para calificar | — | Backend principal para listar los contratos; la calificación se confirma en la pantalla del dispositivo | `GET mobile/contracts/finished` |
 | Clima y alertas | Servicio externo Open-Meteo | Servicio externo Open-Meteo | `GET https://api.open-meteo.com/v1/forecast` |
 | Mapa y nombre del lugar | OpenStreetMap (mapa embebido) | Open-Meteo Geocoding y Nominatim | Servicios externos |
 
@@ -10994,7 +10994,7 @@ Mantener el selector de tipo de cultivo y añadir un campo opcional «Variedad»
 
 6. Fortalecer la validación de identidad de los usuarios mediante servicios externos oficiales o especializados. Esto permitiría comprobar de manera más confiable el DNI de los agricultores y el RUC de los comerciantes.
 
-7. Completar la recuperación de contraseña sin sesión. En Kotlin y Flutter ya existe el flujo de pantallas desde el inicio de sesión y el cambio de contraseña con sesión activa funciona contra `auth/change-password`, pero la recuperación todavía no envía un correo ni valida un token temporal; falta implementar ese envío en el backend.
+7. Ampliar la recuperación de contraseña sin sesión con el envío de un correo y un token temporal desde el backend. En Kotlin y Flutter la recuperación se realiza mediante el correo de la cuenta y el PIN de seguridad, y el cambio de contraseña con sesión activa funciona contra `auth/change-password`.
 
 8. Mantener las claves JWT, credenciales y configuraciones sensibles exclusivamente como variables de entorno. Estos valores no deben almacenarse directamente en el código fuente ni publicarse en GitHub.
 
@@ -11181,7 +11181,7 @@ SQLite Consortium. (s. f.). *SQLite documentation*. Recuperado el 10 de octubre 
 
 # Anexos
 
-El material complementario se organiza en el [Anexo A](#anexo-a-reporte-de-análisis-de-entrevistas-en-power-bi), que reúne el reporte de entrevistas; el [Anexo B](#anexo-b-needfinding), que contiene los materiales de Needfinding; el [Anexo C](#anexo-c-video-de-presentación-de-tb1), que presenta el video de la entrega TB1; y el [Anexo D](#anexo-d-verificación-de-release-tb2), que resume las condiciones verificadas y pendientes del release TB2.
+El material complementario se organiza en el [Anexo A](#anexo-a-reporte-de-análisis-de-entrevistas-en-power-bi), que reúne el reporte de entrevistas; el [Anexo B](#anexo-b-needfinding), que contiene los materiales de Needfinding; el [Anexo C](#anexo-c-video-de-presentación-de-tb1), que presenta el video de la entrega TB1; y el [Anexo D](#anexo-d-verificación-de-release-tb2), que resume las condiciones verificadas del release TB2.
 
 El Anexo A complementa el análisis principal y presenta el reporte completo de entrevistas desarrollado en Power BI, así como los materiales relacionados que respaldan la validación de hallazgos.
 
