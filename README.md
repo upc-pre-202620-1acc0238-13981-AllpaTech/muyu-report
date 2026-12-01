@@ -703,6 +703,7 @@ La numeración de figuras y tablas inicia en el Capítulo I y abarca el contenid
 - [Figura 236](#figura-236) — Video About the product
 - [Figura 237](#figura-237) — Video About the team
 - [Tabla 97.1](#tabla-971) — Testing Commits Evidence
+- [Tabla 98.1](#tabla-981) — Origen de los datos por funcionalidad y plataforma
 ### Tablas
 - [Tabla 1](#tabla-1) — Perfiles de los integrantes del equipo
 - [Tabla 2](#tabla-2) — Competidores
@@ -10233,6 +10234,29 @@ La [Tabla 98](#tabla-98) resume los servicios y contratos relacionados con el tr
 | Receipt generation | PDF receipt from the funding success screen | Generate a downloadable financing receipt after confirmation. | Implemented |
 | Flutter plot detail | `feature/farmer-plot-detail`, merged into `develop` (PR #9) | Open catalog and owned plot cards, display their details, and update or delete farmer plots through authenticated backend requests. | Implemented, tested and merged |
 | Flutter financing | `feature/merchant-financing`, merged into `develop` (PR #10) | Select a payment method, register financing in the backend, and distinguish funded plots from payments under verification. Payment states are simulated. | Implemented, tested and merged |
+
+La [Tabla 98.1](#tabla-981) indica, por funcionalidad y plataforma, de dónde provienen los datos y qué endpoints del backend principal se consumen. Todas las rutas parten de `https://muyu-backend-production.up.railway.app/api/v1/` y requieren el token JWT, salvo el registro y el inicio de sesión. La Fake API desplegada en Render solo se utilizó en el Sprint 1; desde el Sprint 2 ninguna de las dos aplicaciones la consume.
+
+<p id="tabla-981"><strong>Tabla 98.1.</strong> Origen de los datos por funcionalidad y plataforma</p>
+
+| Funcionalidad | Kotlin | Flutter | Endpoints consumidos (método HTTP) |
+|---|---|---|---|
+| Registro e inicio de sesión | Backend principal | Backend principal | `POST auth/register`, `POST auth/login` |
+| Sesión del usuario | Almacenamiento local (SharedPreferences) | Almacenamiento local (shared_preferences) | — |
+| Cambio de contraseña con sesión activa | Backend principal | Backend principal | `POST auth/change-password` |
+| Recuperación de contraseña sin sesión | Solo interfaz: no envía correo | Solo interfaz: no envía correo | — |
+| Publicación, edición y eliminación de parcelas | Backend principal | Backend principal | `GET mobile/plots`, `PUT mobile/plots/{id}`, `DELETE mobile/plots/{id}` |
+| Catálogo y detalle de parcelas | Backend principal | Backend principal | `GET mobile/plots` |
+| Solicitud y respuesta de visitas | Backend principal | Backend principal | `GET mobile/visits`, `PUT mobile/visits/{id}` |
+| Financiamiento y custodia en Escrow | Backend principal, con estados simulados | Backend principal, con estados simulados | `PUT mobile/plots/{id}` |
+| Evidencias de hito con foto y GPS | Backend principal | Backend principal | `PUT mobile/plots/{id}` |
+| Evidencias registradas sin señal | Cola guardada en el estado del usuario | Cola en almacenamiento local, enviada desde Sincronizar | `GET mobile/state`, `PUT mobile/state` (Kotlin); `PUT mobile/plots/{id}` al sincronizar (Flutter) |
+| Revisión de evidencias y recepción de la cosecha | Backend principal | Backend principal | `PUT mobile/plots/{id}` |
+| Notificaciones, preferencias, historial y calificaciones | Backend principal (estado del usuario) | Almacenamiento local | `GET mobile/state`, `PUT mobile/state` (Kotlin) |
+| Reporte de incidencias | Formulario sin envío al backend | Backend principal | `POST mobile/incidents`, `GET mobile/incidents` (Flutter) |
+| Contratos finalizados para calificar | — | Backend principal; la calificación aún no se guarda | `GET mobile/contracts/finished` |
+| Clima y alertas | Servicio externo Open-Meteo | Servicio externo Open-Meteo | `GET https://api.open-meteo.com/v1/forecast` |
+| Mapa y nombre del lugar | OpenStreetMap (mapa embebido) | Open-Meteo Geocoding y Nominatim | Servicios externos |
 
 ### 4.2.2.8. Software Deployment Evidence for Sprint Review
 
