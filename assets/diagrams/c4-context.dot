@@ -1,0 +1,21 @@
+// C4 Model - System Context: Muyu as implemented for TB2.
+digraph C4Context {
+  graph [bgcolor="#111111", rankdir=LR, pad=0.5, nodesep=0.6, ranksep=1.4, fontname="Segoe UI", fontcolor="#e5e5e5", labelloc=b, label="System Context View: Plataforma Muyu (implementación TB2)", fontsize=14];
+  node [shape=box, style="rounded,filled", fontname="Segoe UI", fontsize=11, fontcolor="white", color="#2b2b2b", width=2.6, margin="0.2,0.12"];
+  edge [color="#9a9a9a", fontcolor="#d0d0d0", fontname="Segoe UI", fontsize=9, style=dashed, arrowsize=0.7];
+
+  agricultor [label=<<b>Agricultor</b><br/><font point-size="8">[Person]</font><br/><br/>Publica parcelas, registra evidencias<br/>de hitos con foto y GPS (también sin<br/>señal) y responde solicitudes de visita.>, fillcolor="#0b2a4a"];
+  comerciante [label=<<b>Comerciante</b><br/><font point-size="8">[Person]</font><br/><br/>Explora el catálogo, solicita visitas,<br/>financia parcelas (estados simulados),<br/>revisa evidencias y recibe la cosecha.>, fillcolor="#0b2a4a"];
+
+  muyu [label=<<b>Plataforma Muyu</b><br/><font point-size="8">[Software System]</font><br/><br/>Landing Page, aplicaciones móviles<br/>Kotlin y Flutter y API REST .NET 8.<br/>Financiamiento y Escrow simulados.>, fillcolor="#1168bd", width=3.2];
+
+  meteo [label=<<b>Open-Meteo</b><br/><font point-size="8">[Software System - externo]</font><br/><br/>Pronóstico y temperatura actual;<br/>geocodificación inversa.>, fillcolor="#4b5563"];
+  osm [label=<<b>OpenStreetMap / Nominatim</b><br/><font point-size="8">[Software System - externo]</font><br/><br/>Mapa embebido de la parcela y<br/>nombre del lugar a partir del GPS.>, fillcolor="#4b5563"];
+  gps [label=<<b>GPS y cámara del dispositivo</b><br/><font point-size="8">[Recurso del dispositivo]</font><br/><br/>Ubicación y fotografía<br/>de cada evidencia.>, fillcolor="#4b5563"];
+
+  agricultor -> muyu [label="Publica parcelas y\nregistra evidencias\n[HTTPS]"];
+  comerciante -> muyu [label="Financia, revisa evidencias\ny confirma la cosecha\n[HTTPS]"];
+  muyu -> meteo [label="Consulta clima y\nubicación\n[HTTPS/JSON]"];
+  muyu -> osm [label="Muestra el mapa y\nobtiene el lugar\n[HTTPS]"];
+  muyu -> gps [label="Lee ubicación\ny toma fotos"];
+}

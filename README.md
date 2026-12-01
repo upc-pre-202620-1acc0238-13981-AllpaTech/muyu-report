@@ -9,7 +9,7 @@
 <h3 align="center"> NRC </h3>
 <h3 align="center"> 13981 </h3>
 
-<h3 align="center"> Informe Trabajo Parcial</h3>
+<h3 align="center"> Informe de Trabajo Final</h3>
 
 
 <h3 align="center"> Docente</h3>
@@ -37,7 +37,7 @@
 </div>
 
 <h3 align="center">Periodo 2026-2</h3>
-<h3 align="center">Noviembre 2026</h3>
+<h3 align="center">Diciembre 2026</h3>
 
 
 <div style="page-break-after: always;"></div>
@@ -51,7 +51,7 @@
 |   AV1   | 27-08-2026 | Orellana Rodriguez, Mel Andree      | Creación e inicialización de la estructura técnica y plantilla base del reporte (UPC report template).                        |
 |   AV1   | 30-08-2026 | Orellana Rodriguez, Mel Andree      | Adición de imágenes y recursos visuales (assets) para la documentación del proyecto.                                           |
 |   AV1   | 08-09-2026 | Orellana Rodriguez, Mel Andree      | Elaboración de la sección de Product Backlog y priorización de Historias de Usuario.                                          |
-|   AV1   | 09-09-2026 | Orellana Rodriguez, Mel Andree      | Creación de la sección 2.3 de Elicitaciones de Requerimientos y análisis de competidores para el Capítulo 2.                   |
+|   AV1   | 09-09-2026 | Orellana Rodriguez, Mel Andree      | Creación de la sección 2.3 de Obtención de Requisitos y análisis de competidores para el Capítulo 2.                   |
 |   AV1   | 09-09-2026 | Orellana Rodriguez, Mel Andree      | Desarrollo de la sección 2.5.3 de Arquitectura de Software e inclusión de diagramas C4 (Contexto, Contenedor y Despliegue).   |
 |   AV1   | 09-09-2026 | Orellana Rodriguez, Mel Andree      | Elaboración de la sección de Bounded Context Canvases con sus diagramas e introducciones técnicas.                             |
 |   AV1   | 09-09-2026 | Orellana Rodriguez, Mel Andree      | Desarrollo de la sección 2.5.1 de EventStorming (Big Picture) y alineación de diseño centrado.                               |
@@ -144,6 +144,7 @@
 | TB2 | 29-11-2026 | Orellana Rodriguez, Mel Andree | Paso de foto en el reporte de incidencias del agricultor. |
 | TB2 | 29-11-2026 | Orellana Rodriguez, Mel Andree | Detalle de parcela sin financiamiento igual a Kotlin (desde Inicio y desde Mis Parcelas), solicitudes de visita en pantalla completa con aceptar, rechazar y registrar resultado, y selección de hora por chips. |
 | TB2 | 30-11-2026 | Orellana Rodriguez, Mel Andree | Actualización del Registro de Versiones, Project Report Collaboration Insights y Student Outcome 7 con mis aportes de TB2. |
+| TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Correcciones de la retroalimentación de AV2: carátula de Informe de Trabajo Final, diagramas C4 y Tactical-Level DDD según el monolito modular implementado, origen de los datos y endpoints por plataforma (Tabla 98.1), alcance simulado del financiamiento y Escrow, estado integrado de WI-29 y WI-30, segmento agricultor de 20 a 60 años, criterios de verificación de las hipótesis (Tabla 1.1), limitaciones del método de validación, conclusiones, recomendaciones y bibliografía por categorías con INEI y SENAMHI. |
 </div>
 
 ## Project Report Collaboration Insights
@@ -153,7 +154,7 @@
 | Integrante | Tareas Asignadas |
 |---|---|
 | Angel Guillermo Berrospi Marin | Desarrollo de la actualización de las User stories y creación de su estructura, Desarrollo de la actualización del Impact Mapping, Desarrollo de Entrevistas, Desarrollo de la actualización del Porduct Backlog y su estructura, Desarrollo de Mobile Applications . |
-| Mel Andree Orellana Rodriguez | Creación e inicialización de la estructura técnica del reporte, desarrollo de la sección de elicitación de requerimientos, priorización del Product Backlog, diseño y desarrollo de diagramas de EventStorming (Big Picture), Bounded Context Canvases, Context Map, Desarrollo de la Estructura del Frontend, Implementación Responsive en el Landing Page, Correcciones en el Backend, Correcciones del Impact Mapping, Implementación del Bounded Context Users y diagramas de arquitectura de software C4 (Contexto, Contenedor y Despliegue). Para TB2, desarrollo de la aplicación Flutter en el repositorio `Muyu-app-flutter`: navegación y perfiles por rol, catálogo, Mis Parcelas, publicación de parcelas con mapa, financiamiento con recibo de escrow y código de aprobación para Yape, evidencias de hito y su revisión, visitas, alertas climáticas, recuperación de contraseña e incidencias, alineados con Kotlin y Figma; además, actualización de estas secciones del informe. |
+| Mel Andree Orellana Rodriguez | Creación e inicialización de la estructura técnica del reporte, desarrollo de la sección de obtención de requisitos, priorización del Product Backlog, diseño y desarrollo de diagramas de EventStorming (Big Picture), Bounded Context Canvases, Context Map, Desarrollo de la Estructura del Frontend, Implementación Responsive en el Landing Page, Correcciones en el Backend, Correcciones del Impact Mapping, Implementación del Bounded Context Users y diagramas de arquitectura de software C4 (Contexto, Contenedor y Despliegue). Para TB2, desarrollo de la aplicación Flutter en el repositorio `Muyu-app-flutter`: navegación y perfiles por rol, catálogo, Mis Parcelas, publicación de parcelas con mapa, financiamiento con recibo de escrow y código de aprobación para Yape, evidencias de hito y su revisión, visitas, alertas climáticas, recuperación de contraseña e incidencias, alineados con Kotlin y Figma; además, actualización de estas secciones del informe. |
 | Arroyo Gonzales, Emily Juliette | Desarrollo de la edición y organización del informe correspondiente al primer entregable, redacción y revisión del Capítulo I, diseño de pantallas seleccionadas para el mockup de la aplicación móvil, organización visual de los flujos del Agricultor y del Comerciante, redacción de los Wireflow Diagrams, y documentación de los User Flow Diagrams con sus respectivos Happy Paths y Unhappy Paths.|
 | Jennifer Yamilet Riveros Vera | Diseño y registro de entrevistas para los segmentos Agricultor y Comerciante / Comprador; elaboración y actualización de User Personas, User Task Matrix, User Journey Maps y Empathy Maps; análisis de entrevistas y dispositivos móviles; participación en Big Picture Event Storming y Ubiquitous Language. Para TB1, desarrollo del diseño UI/UX del Capítulo III, incluyendo Style Guidelines, Information Architecture, Landing Page Wireframe y Mock-up, diseño responsive, mock-ups de la aplicación móvil, Wireflows y User Flow Diagrams para los flujos de Agricultor y Comerciante, además de la organización de componentes y assets visuales del producto. Para AV2, implementación del Home del agricultor según Figma, persistencia de sesión y aislamiento de datos por usuario, historial de pagos desde los hitos, y redacción del Sprint 2 en el Capítulo IV. |
 |Gonzalo Samuel Quintanilla Pozo | Desarrollo del diseño táctico de la arquitectura de software mediante Domain-Driven Design (Capítulo 2.6). Lideré la estructuración de las capas de Dominio, Interfaz, Aplicación e Infraestructura, así como la elaboración de los diagramas de componentes, diagramas de clases de dominio y diseño de esquemas de base de datos para los Bounded Contexts: Contract & Escrow Service, Parcel Management Service, Implementación del Backend, Implementación de la Fake Api, Correcciones del Frontend en la parte de Evidencias, Implementación de la Estructura de la Landing, Despliegue de la Landing, Despliegue del Frontend, Despliegue de la Fake Api, Despliegue del Backend y MUYU Mobile Offline Sync Context.|
@@ -200,7 +201,7 @@ El Student Outcome 7 establece que el estudiante debe ser capaz de adquirir y ap
             <li><b> AV1 - Angel Guillermo Berrospi Marin:</b> Fomenté comunicación con el grupo para tener un buen entendimiento del proyecto realizado, asi mismo ayude en la realización de diferentes puntos del proyecto, por ejemplo el capítulo 2 con el impact mapping, user stories y entrevistas, de esa forma avance el trabajo. </li>
             <li><b> TB1 - Angel Guillermo Berrospi Marin:</b> Fomenté interacciones grupales para tener un buen entendimiento del proyecto realizado y progreso del mismo, asi mismo ayude en la realización de diferentes puntos del proyecto, por ejemplo en la corrección de el capítulo 2 con el impact mapping, user stories, product backlog entre otros, de esa forma avance el trabajo. </li>
             <li><b> AV2 - Angel Guillermo Berrospi Marin:</b> Mantuve una comunicación constante con el equipo para coordinar las mejoras de la aplicación MUYU según el prototipo de Figma. Contribuí al desarrollo de las pantallas y la navegación del agricultor, ajusté los encabezados e implementé los flujos visuales de cambio de contraseña y PIN. </li>                        
-            <li><b> AV1 - Mel Andree Orellana Rodriguez:</b> Investigué e implementé conceptos clave de Domain-Driven Design (DDD) y arquitectura de software C4 para estructurar el informe del proyecto Muyu. Además, configuré la estructura inicial del reporte, redacté la sección de elicitación de requerimientos, prioricé el Product Backlog y desarrollé los diagramas de contexto, contenedores, despliegue y Bounded Context Canvases.</li>
+            <li><b> AV1 - Mel Andree Orellana Rodriguez:</b> Investigué e implementé conceptos clave de Domain-Driven Design (DDD) y arquitectura de software C4 para estructurar el informe del proyecto Muyu. Además, configuré la estructura inicial del reporte, redacté la sección de obtención de requisitos, prioricé el Product Backlog y desarrollé los diagramas de contexto, contenedores, despliegue y Bounded Context Canvases.</li>
               <li><b> TB1 - Mel Andree Orellana Rodriguez:</b> Profundicé en el desarrollo de aplicaciones web responsivas e investigación de arquitecturas frontend, así como en la estructuración de la interfaz en torno a Bounded Contexts. Apliqué estos conceptos en la construcción de la estructura del frontend, la adaptación responsive del Landing Page, la implementación del Bounded Context de Users y la realización de correcciones tácticas en el backend y en el Impact Mapping.</li>
               <li><b>AV2 - Mel Andree Orellana Rodriguez:</b> Actualicé y apliqué conocimientos de Android nativo con Kotlin y Jetpack Compose para alinear la experiencia del comerciante con Figma. Implementé el restyle del catálogo, My Plots, perfil y notificaciones, el flujo de revisión, aprobación y rechazo de evidencias de hito, el detalle de parcela financiada con CTA de fondeo, el historial de pagos vinculado a la parcela seleccionada y la corrección del flujo de publicación para no completar ubicación ni monto por defecto. Organicé estos cambios en commits pequeños por tema en <code>develop</code> y documenté los work items WI-23 a WI-28, la evidencia de desarrollo y los insights de colaboración, reconociendo que el aprendizaje aplicado también implica dejar trazabilidad verificable cuando los Insights de <code>main</code> no reflejan el trabajo de esa rama.</li>
             <li><b>TB2 - Mel Andree Orellana Rodriguez:</b> Actualicé y apliqué conocimientos de Flutter con Dart, Riverpod y GoRouter para llevar a la versión multiplataforma los flujos que ya existían en Kotlin. Investigué cómo mantener la navegación según la sesión y el rol, la comunicación con el backend y las pruebas de widgets, y los apliqué en el catálogo, Mis Parcelas, la publicación con mapa, el financiamiento por etapas y la revisión de evidencias. Contrasté cada pantalla con su equivalente en Kotlin y con el diseño de Figma antes de darla por terminada.</li>
@@ -235,7 +236,7 @@ El Student Outcome 7 establece que el estudiante debe ser capaz de adquirir y ap
             <li><b> AV1 - Angel Guillermo Berrospi Marin:</b> Participé activamente en el desarrollo del proyecto, tanto en la realización de tareas cómo entrar a las reuniones programadas para la coordinación de diferentes puntos, establecí mi propia métrica con respecto a los puntos que me tocaron y de esa forma pude desempeñar un buen rendimiento tanto en ayuda para el grupo cómo para la finalización del proyecto. </li>
             <li><b> TB1 - Angel Guillermo Berrospi Marin:</b> Participé en el desarrollo del proyecto, en la realización de tareas cómo integrarme a las reuniones programadas para la coordinación de los puntos que necesitaban corrección, establecí una métrica con respecto a los puntos que me tocaron y que se me asignaron para su respectivo desarrollo, de esa forma pude desempeñar un buen rendimiento tanto en ayuda para el grupo cómo para la finalización del proyecto. </li>
             <li><b> AV2 - Angel Guillermo Berrospi Marin:</b> Participé activamente en el desarrollo de la aplicación MUYU, organizando mis tareas en avances concretos y verificables mediante commits. Implementé mejoras en las pantallas y la navegación del agricultor, así como los flujos visuales de cambio de contraseña y PIN, siguiendo el diseño de Figma. Trabajé en una rama independiente y comprobé la compilación de la aplicación para facilitar la revisión y posterior integración de mis aportes con el trabajo del equipo. </li>            
-            <li><b> AV1 - Mel Andree Orellana Rodriguez:</b> Asumí el rol de mantener la coherencia técnica de la documentación del proyecto, aprendiendo dinámicamente sobre la metodología EventStorming (Big Picture) para modelar adecuadamente el dominio, además de integrar continuamente mejoras en el backlog y en los assets visuales del repositorio dentro del flujo de trabajo del equipo.</li>
+            <li><b> AV1 - Mel Andree Orellana Rodriguez:</b> Asumí el rol de mantener la coherencia técnica de la documentación del proyecto, aprendiendo dinámicamente sobre la técnica EventStorming (Big Picture) para modelar adecuadamente el dominio, además de integrar continuamente mejoras en el backlog y en los assets visuales del repositorio dentro del flujo de trabajo del equipo.</li>
               <li><b> TB1 - Mel Andree Orellana Rodriguez:</b> Evalué de forma continua los requisitos visuales y funcionales planteados en el informe para asegurar su correcta traducción al código, identificando áreas de mejora en el Impact Mapping y en la gestión de usuarios que requirieron refactorizaciones en el backend y ajustes de maquetación en el frontend para lograr una plataforma completamente responsiva.</li>
               <li><b>AV2 - Mel Andree Orellana Rodriguez:</b> Durante el Sprint 2 revisé de forma continua las diferencias entre Figma y la implementación móvil, ajusté copy bilingüe, navegación y estados vacíos, y validé que el detalle, la evidencia y los pagos correspondieran a la parcela seleccionada. Este proceso me permitió reconocer que el aprendizaje permanente incluye corregir datos por defecto, mantener commits temáticos y actualizar el informe para que las contribuciones del equipo sean comprobables.</li>
               <li><b>TB2 - Mel Andree Orellana Rodriguez:</b> Al comparar la aplicación Flutter con Kotlin encontré diferencias que la apariencia no mostraba: la lista de parcelas financiadas dependía de una actualización que el backend ignoraba, el catálogo tenía datos de demostración y varias pantallas de visita y de detalle no seguían el flujo real. Reconocí que el aprendizaje permanente implica verificar el comportamiento con los datos reales y no solo con la pantalla, y dejé cada corrección en commits temáticos integrados en <code>develop</code> de <code>Muyu-app-flutter</code>, con la suite de pruebas de Flutter (92 pruebas) aprobada en la última verificación local.</li>
@@ -256,7 +257,7 @@ El Student Outcome 7 establece que el estudiante debe ser capaz de adquirir y ap
           </ul>
         </td>
         <td style="border: 1px solid #dddddd; padding: 10px; vertical-align: top;">
-          El desarrollo del proyecto evidencia que la adquisición constante de nuevas herramientas de ingeniería, metodologías de diseño y el establecimiento de métricas de rendimiento individual dentro de reuniones continuas es esencial para responder eficazmente a la complejidad del software y garantizar un desempeño técnico competitivo.
+          El desarrollo del proyecto evidencia que la adquisición constante de nuevas herramientas de ingeniería, técnicas de diseño y el establecimiento de métricas de rendimiento individual dentro de reuniones continuas es esencial para responder eficazmente a la complejidad del software y garantizar un desempeño técnico competitivo.
         </td>
       </tr>
     </tbody>
@@ -703,8 +704,10 @@ La numeración de figuras y tablas inicia en el Capítulo I y abarca el contenid
 - [Figura 236](#figura-236) — Video About the product
 - [Figura 237](#figura-237) — Video About the team
 - [Tabla 97.1](#tabla-971) — Testing Commits Evidence
+- [Tabla 98.1](#tabla-981) — Origen de los datos por funcionalidad y plataforma
 ### Tablas
 - [Tabla 1](#tabla-1) — Perfiles de los integrantes del equipo
+- [Tabla 1.1](#tabla-1-1) — Criterios de verificación de las hipótesis
 - [Tabla 2](#tabla-2) — Competidores
 - [Tabla 3](#tabla-3) — Competidores — Tipo, Competidor, Descripción
 - [Tabla 4](#tabla-4) — ¿Por qué llevar a cabo este análisis?
@@ -942,7 +945,7 @@ La falta de información organizada puede generar consultas adicionales, demoras
 
 Según el INEI (2025), durante el segundo trimestre de ese año, solo el 23,6 % de los hogares rurales tenía acceso a Internet. Este dato evidencia una diferencia de acceso digital que debe considerarse al diseñar una aplicación dirigida al entorno rural.
 
-Asimismo, el SENAMHI señala que las heladas pueden afectar los cultivos de acuerdo con su intensidad, duración y etapa de desarrollo. Por esta razón, una advertencia recibida fuera de tiempo reduce la posibilidad de evaluar medidas oportunas.
+Asimismo, el SENAMHI (2010) señala que la helada, dependiendo de su intensidad, duración y fase fenológica del cultivo, puede provocar graves daños a la agricultura. Por esta razón, una advertencia recibida fuera de tiempo reduce la posibilidad de evaluar medidas oportunas.
 
 ---
 ### 1.2.2. Lean UX Process
@@ -1046,6 +1049,23 @@ Creemos que reduciremos el tiempo entre la revisión y la autorización de fondo
 
 Creemos que mejoraremos la atención de eventos importantes si agricultores y comerciantes pueden conocerlos en el momento adecuado mediante notificaciones sobre tareas, decisiones y condiciones meteorológicas.
 
+#### Criterios de verificación de las hipótesis
+
+Cada hipótesis se comprobará con una métrica, una línea base medida antes de usar Muyu y una meta para un periodo de observación de ocho semanas con usuarios que utilicen la aplicación en sus propios dispositivos. Hasta el cierre de esta entrega, las entrevistas de validación permitieron comprobar la comprensión de los flujos, pero no el cumplimiento de estas metas, por lo que las hipótesis se mantienen pendientes de validación.
+
+La [Tabla 1.1](#tabla-1-1) resume los criterios de verificación de cada hipótesis.
+
+<p id="tabla-1-1"><strong>Tabla 1.1.</strong> Criterios de verificación de las hipótesis</p>
+
+| Hipótesis | Métrica | Línea base | Meta | Periodo y fuente |
+|---|---|---|---|---|
+| 1. Registro y sincronización | Porcentaje de evidencias de hito enviadas dentro del plazo acordado | Porcentaje de reportes entregados a tiempo antes de Muyu, según cada agricultor | Aumentar en 20 puntos porcentuales | 8 semanas; fecha de registro y de sincronización de cada evidencia |
+| 2. Evidencias con datos de captura | Número de consultas de aclaración por evidencia revisada | Consultas por reporte antes de Muyu, según cada comerciante | Reducir en 30 % | 8 semanas; evidencias marcadas con "requiere corrección" y consultas registradas |
+| 3. Organización de tareas | Porcentaje de hitos con evidencia pendiente después de su fecha | Porcentaje de labores atrasadas antes de Muyu | Reducir en 20 % | 8 semanas; estado de los hitos en la aplicación |
+| 4. Seguimiento de acuerdos | Número de días por semana en que cada comerciante consulta sus acuerdos | Medición en las dos primeras semanas de uso | Al menos 3 días por semana | Semanas 3 a 8; registro de uso de la aplicación |
+| 5. Aprobación de hitos | Tiempo promedio entre el envío de una evidencia y su aprobación o rechazo | Tiempo de aprobación antes de Muyu, según cada comerciante | Menos de 48 horas | 8 semanas; fechas de envío y revisión de cada hito |
+| 6. Avisos | Porcentaje de alertas climáticas con una medida registrada por el agricultor | Medición en las dos primeras semanas de uso | Al menos 60 % | 8 semanas; medidas registradas en cada alerta |
+
 ---
 #### 1.2.2.4. Lean UX Canvas
 
@@ -1068,11 +1088,11 @@ La [Figura 2](#figura-2) presenta lean ux canvas de muyu.
 
 ##### **1. Agricultor (Proveedor del Servicio / Agro-Service Provider)**
 
-Este segmento está conformado inicialmente por jóvenes agricultores que poseen, gestionan o trabajan terrenos agrícolas y participan en las diferentes etapas del cultivo. En Muyu podrán ofrecer sus parcelas, consultar sus tareas, presentar evidencias y conocer el estado de sus pagos.
+Este segmento está conformado por agricultores que poseen, gestionan o trabajan terrenos agrícolas y participan en las diferentes etapas del cultivo. En Muyu podrán ofrecer sus parcelas, consultar sus tareas, presentar evidencias y conocer el estado de sus pagos.
 
 **Características demográficas:**
 
-- **Edad:** Entre 20 y 30 años.
+- **Edad:** Entre 20 y 60 años. El rango inicial de 20 a 30 años se amplió a partir de las entrevistas de Needfinding y de validación, en las que participaron agricultores jóvenes (22 años) y una productora con cerca de veinte años de experiencia (52 años). Los agricultores jóvenes suelen adoptar con mayor rapidez las herramientas digitales, mientras que los productores con más experiencia son quienes toman las decisiones sobre la parcela y los acuerdos con los comerciantes; ambos perfiles necesitan registrar evidencias y conocer el estado de sus pagos.
 - **Nivel educativo:** Distintos niveles de formación, desde educación secundaria hasta estudios técnicos o universitarios.
 - **Ocupación:** Agricultores dedicados a la siembra, el cuidado y la cosecha de productos agrícolas.
 - **Ubicación:** Zonas rurales y agrícolas del Perú.
@@ -4311,7 +4331,7 @@ La [Figura 29](#figura-29) presenta mapeo y descomposición del timeline de proc
 <p id="figura-29"><strong>Figura 29.</strong> Mapeo y Descomposición del Timeline de Procesos</p>
 
 1. **Financiación de parcelas:** Negociación y acuerdo inicial entre el agricultor y el comerciante.
-2. **Custodia de capital en depósito en garantía:** Proceso de retención de fondos en la pasarela Escrow.
+2. **Custodia de capital en depósito en garantía:** Proceso de retención de fondos en Escrow, simulado en esta versión.
 3. **Liberación de pago en depósito en garantía:** Reglas financieras para la transferencia parcial de capital.
 4. **Ejecución de labores agrícolas:** Seguimiento de las actividades operativas en el campo.
 5. **Presentación de pruebas:** Captura, almacenamiento y adjunto de evidencias fotográficas.
@@ -4356,7 +4376,7 @@ La [Figura 33](#figura-33) presenta consolidación e interconexión de bounded c
 
 1. **Gestión y Aprobación de Parcelas (*Parcel Management Service*):** Bounded Context enfocado en el catálogo de terrenos, geolocalización por coordenadas GPS, tipo de suelo y estado de disponibilidad de la parcela.
 2. **Financiamiento y Contratación (*Agreements / Contract Service*):** Bounded Context responsable de gestionar las ofertas de abastecimiento, la negociación de volúmenes y la formalización de contratos agrícolas digitales.
-3. **Custodia de Fondos en Escrow (*Escrow & Payments Service*):** Bounded Context encargado de la integración con pasarelas financieras para la retención en garantía de capital y las órdenes de desembolso parcial por hito.
+3. **Custodia de Fondos en Escrow (*Escrow & Payments Service*):** Bounded Context encargado de registrar la retención en garantía del capital y las órdenes de desembolso parcial por hito. En esta versión los movimientos se simulan y no se integran con una pasarela financiera.
 4. **Ejecución Agrícola y Evidencias (*Tracking & Evidence Service*):** Bounded Context dedicado a la captura/sincronización offline de fotos georreferenciadas, revisión de entregables y aprobación o rechazo de hitos agrícolas.
 5. **Monitoreo Climático y Riesgos (*Alerts Management Service*):** Bounded Context encargado de la ingesta de datos desde APIs externas (OpenWeather) para la emisión y distribución de alertas climáticas preventivas.
 
@@ -4366,7 +4386,7 @@ La [Figura 33](#figura-33) presenta consolidación e interconexión de bounded c
 
 
 
-Para representar cómo interactúan los *Bounded Contexts* con los actores del sistema frente a escenarios reales de negocio, el equipo aplicó **Domain Storytelling**. Esta metodología conecta visualmente a los **Actores** (Agricultor, Comerciante, OpenWeather API), **Comandos** (cajas azules), **Datos de Trabajo** (notas amarillas), **Bounded Contexts** (nubes) y **Estados Resultantes** (cajas naranjas).
+Para representar cómo interactúan los *Bounded Contexts* con los actores del sistema frente a escenarios reales de negocio, el equipo aplicó **Domain Storytelling**. Esta técnica conecta visualmente a los **Actores** (Agricultor, Comerciante, OpenWeather API), **Comandos** (cajas azules), **Datos de Trabajo** (notas amarillas), **Bounded Contexts** (nubes) y **Estados Resultantes** (cajas naranjas).
 
 A continuación, se documenta la colaboración distribuida en tres vistas clave del proceso:
 
@@ -4631,37 +4651,39 @@ La [Figura 52](#figura-52) muestra context mapping — context.
 
 ### 2.5.3. Software Architecture
 
-Para entender cómo se relaciona la aplicación móvil MUYU con su entorno, el diagrama de contexto (Nivel 1 C4) ubica la app en el centro del flujo operacional. A su alrededor se muestran los usuarios principales el Productor Agrícola en campo y el Comercializador junto con los servicios externos que respaldan la operación: el pronóstico del clima en tiempo real, la automatización de notificaciones y la pasarela de custodia financiera.
+La arquitectura de Muyu corresponde a la solución implementada: una Landing Page estática publicada en Netlify, dos aplicaciones móviles (nativa en Kotlin y multiplataforma en Flutter) y un backend desarrollado como monolito modular con .NET 8 y ASP.NET Core, desplegado en Railway con una base de datos SQLite en un volumen persistente. Los diagramas C4 se actualizaron en la entrega TB2 para reflejar esta implementación; la versión anterior representaba una arquitectura planificada de microservicios que no se construyó. El financiamiento, la custodia en Escrow y la liberación de pagos se simulan dentro del backend y no se integran con un proveedor de pagos.
 
 #### 2.5.3.1. Software Architecture Context Level Diagrams
 
-Este diagrama de contexto ilustra cómo la aplicación móvil MUYU interactúa de forma general con los usuarios en campo y los servicios externos del sistema.
+Este diagrama de contexto muestra a los agricultores y comerciantes que usan la Plataforma Muyu y los servicios externos que realmente se consumen: Open-Meteo para el clima y la geocodificación, OpenStreetMap y Nominatim para el mapa y el nombre del lugar, y la cámara y el GPS del dispositivo para las evidencias.
 
-  <img alt="2.5.3.1. Software Architecture Context Level Diagrams — context level" src="assets/images/chapter02/C4_Context.png" width="1000"/>
+  <img alt="2.5.3.1. Software Architecture Context Level Diagrams — context level" src="assets/images/chapter02/c4-context-tb2.png" width="1000"/>
 La [Figura 53](#figura-53) presenta software architecture context level diagrams — context level.
 
 <p id="figura-53"><strong>Figura 53.</strong> Software Architecture Context Level Diagrams — context level</p>
 
 #### 2.5.3.2. Software Architecture Container Level Diagrams
 
-Este diagrama de contenedores muestra los bloques tecnológicos internos de MUYU, destacando la aplicación cliente, su base de datos local para modo offline y los microservicios backend.
+Este diagrama de contenedores muestra los bloques tecnológicos de Muyu: la Landing Page, las aplicaciones Kotlin y Flutter con su almacenamiento local, y la Muyu API como monolito modular. La API agrupa los módulos IAM, Parcel Management, Agreements, Escrow, Tracking y Climate Alerts junto con el módulo Mobile que consumen las aplicaciones, y todos comparten un único `MuyuDbContext` de Entity Framework Core sobre SQLite.
 
- <img alt="2.5.3.2. Software Architecture Container Level Diagrams — container level" src="assets/images/chapter02/C4_Container.png" width="1000"/>
+ <img alt="2.5.3.2. Software Architecture Container Level Diagrams — container level" src="assets/images/chapter02/c4-container-tb2.png" width="1000"/>
 La [Figura 54](#figura-54) presenta software architecture container level diagrams — container level.
 
 <p id="figura-54"><strong>Figura 54.</strong> Software Architecture Container Level Diagrams — container level</p>
 
 #### 2.5.3.3. Software Architecture Deployment Diagrams
 
-Este diagrama de despliegue representa la infraestructura física y en la nube donde se ejecuta la aplicación móvil y se conectan sus servidores.
+Este diagrama de despliegue muestra dónde se ejecuta cada parte de Muyu: las aplicaciones en el dispositivo Android del usuario, la Landing Page en Netlify y la Muyu API en un contenedor Docker de Railway con el volumen persistente `/data`, que guarda la base de datos SQLite, las evidencias y las claves de protección.
 
- <img alt="2.5.3.3. Software Architecture Deployment Level Diagrams — deployment level" src="assets/images/chapter02/C4_Deployment.png" width="1000"/>
+ <img alt="2.5.3.3. Software Architecture Deployment Level Diagrams — deployment level" src="assets/images/chapter02/c4-deployment-tb2.png" width="1000"/>
 La [Figura 55](#figura-55) presenta software architecture deployment diagrams — deployment level.
 
 <p id="figura-55"><strong>Figura 55.</strong> Software Architecture Deployment Diagrams — deployment level</p>
 
 
 ## 2.6. Tactical-Level Domain-Driven Design
+
+Los bounded contexts de esta sección se implementaron como módulos de un monolito modular en .NET 8 (`src/BoundedContexts` del repositorio `muyu-backend`). Cada módulo separa las capas de Dominio, Aplicación (comandos y consultas CQRS con manejadores propios), Infraestructura y Presentación (controladores ASP.NET Core). Los repositorios implementan interfaces de la capa de Aplicación sobre el `MuyuDbContext` compartido de Entity Framework Core con SQLite, y los módulos se comunican dentro del mismo proceso, sin bus de mensajes. Los componentes que en el diseño inicial dependían de servicios externos (pasarela de pagos, almacenamiento en la nube, validación satelital, notificaciones por WhatsApp o SMS y verificación con RENIEC o SUNAT) se implementaron como adaptadores locales o de desarrollo, como se indica en la capa de Infraestructura de cada bounded context.
 ### 2.6.1. Bounded Context: Gestión y Aprobación de Parcelas Service
 Representa la capacidad del sistema encargada de registrar, validar espacialmente y catalogar las parcelas agrícolas. Su propósito es asegurar que los terrenos cuenten con georreferenciación GPS válida antes de ser publicados en el catálogo público para su financiamiento. La entidad principal es `Parcel`, la cual concentra las reglas de negocio del terreno y sus límites geográficos.
 #### 2.6.1.1. Domain Layer
@@ -4697,8 +4719,8 @@ Coordina los flujos de alta de terrenos y consultas de catálogo.
 
 Gestiona la persistencia espacial y la integración con validadores de mapas.
 
-* **Repositories:** `ParcelRepository` (extiende JpaRepository o similar con soporte espacial), `GPSBoundaryRepository`.
-* **Adapters:** `GeospatialValidationAdapter` (comunicación REST con servicios de mapas satelitales).
+* **Repositories:** `ParcelRepository` (implementa `IParcelRepository` sobre `MuyuDbContext` con Entity Framework Core y SQLite). El `GPSBoundaryRepository` del diseño inicial no se implementó: la ubicación se guarda como latitud y longitud de la parcela.
+* **Adapters:** No se implementó un adaptador de validación satelital. La ubicación proviene del GPS del dispositivo y las aplicaciones muestran el mapa con OpenStreetMap.
 * **Persistencia:** Tablas `parcels` y `parcel_boundaries` con llaves foráneas y restricciones de integridad.
 
 #### 2.6.1.5. Bounded Context Software Architecture Component Level Diagrams
@@ -4766,8 +4788,8 @@ Coordina los flujos de creación, negociación y firma digital de los acuerdos c
 #### 2.6.2.4. Infrastructure Layer
 Gestiona la persistencia de los contratos y la publicación de eventos al bus de mensajes.
 
-* **Repositories:** `AgreementRepository` (extiende JpaRepository), `DisbursementPlanRepository`.
-* **Adapters:** `SignatureValidationAdapter` (Validación de tokens), `EventBusPublisherAdapter` (gRPC / RabbitMQ para notificar a otros Bounded Contexts).
+* **Repositories:** `AgreementRepository` (implementa `IAgreementRepository` sobre `MuyuDbContext`; el plan de desembolsos se guarda en la tabla `agreements_disbursement_plans`).
+* **Adapters:** Los módulos se comunican dentro del monolito modular mediante llamadas en proceso; no se implementó un bus de eventos con gRPC o RabbitMQ ni una validación externa de firmas.
 * **Persistencia:** Tablas `agreements` y `disbursement_plans` con llaves foráneas y restricciones de integridad.
 
 #### 2.6.2.5. Bounded Context Software Architecture Component Level Diagrams
@@ -4827,15 +4849,15 @@ Contiene los controladores que exponen los servicios de pagos y custodia al fron
 #### 2.6.3.3. Application Layer
 Coordina los flujos de ingreso de capital y las órdenes de desembolso progresivo.
 
-* **Command Services:** `EscrowCommandServiceImpl` (Interactúa con la pasarela para inmovilizar o transferir fondos y actualiza la bóveda).
+* **Command Services:** Manejadores CQRS del módulo Escrow (`FundEscrowCommand` y `ReleasePayoutCommand`) que actualizan la cuenta de custodia y registran cada desembolso.
 * **Query Services:** `EscrowQueryServiceImpl`.
-* **Flujo principal:** Al recibir confirmación del depósito inicial desde la pasarela externa, se actualiza el estado a "FUNDED". Posteriormente, al recibir el evento de un hito aprobado desde el bus de mensajes, el servicio invoca a la pasarela bancaria para realizar la transferencia al agricultor y registra un `PayoutRecord`.
+* **Flujo principal:** El comerciante registra el depósito y la API marca la cuenta de custodia como financiada sin mover dinero real. Al liberar un pago, el módulo invoca `IPaymentGateway`, cuya implementación actual (`PaymentGateway`) es un adaptador de desarrollo que siempre confirma la operación y genera una referencia `MUYU-…`. No existe integración con un banco ni con un proveedor de pagos.
 
 #### 2.6.3.4. Infrastructure Layer
 Gestiona la persistencia de los registros financieros y la integración con entidades bancarias externas.
 
-* **Repositories:** `EscrowAccountRepository` (extiende JpaRepository o similar), `PayoutRecordRepository`.
-* **Adapters:** `EscrowPaymentGatewayAdapter` (comunicación REST con la pasarela de pagos), `EventBusSubscriberAdapter` (escucha eventos de otros contextos).
+* **Repositories:** `EscrowRepository` (implementa `IEscrowRepository` sobre `MuyuDbContext`; tablas `escrow_accounts` y `escrow_payout_records`).
+* **Adapters:** `PaymentGateway` (adaptador de desarrollo de `IPaymentGateway` que simula la transferencia). La integración con un proveedor de pagos real queda fuera del alcance de esta versión.
 * **Persistencia:** Tablas `escrow_accounts` y `payout_records` con llaves foráneas y restricciones de integridad.
 
 #### 2.6.3.5. Bounded Context Software Architecture Component Level Diagrams
@@ -4893,15 +4915,15 @@ Contiene los controladores que exponen los servicios de carga de pruebas y audit
 #### 2.6.4.3. Application Layer
 Coordina los flujos de recepción de imágenes y el proceso de revisión por parte del comprador.
 
-* **Command Services:** `MilestoneCommandServiceImpl`, `EvidenceCommandServiceImpl` (Valida los metadatos espaciales y orquesta la subida del archivo al almacenamiento en la nube).
+* **Command Services:** Manejadores CQRS del módulo Tracking para crear hitos, registrar evidencias, enviarlas a revisión y aprobarlas o rechazarlas.
 * **Query Services:** `MilestoneQueryServiceImpl`.
-* **Flujo principal:** El agricultor captura y sincroniza la evidencia. El servicio valida los metadatos GPS, almacena la imagen en el cloud y cambia el estado del hito a "IN_REVIEW". Tras la revisión del comerciante, si este aprueba, se emite el evento `MilestoneApprovedEvent` que instruye al servicio de Escrow a liberar los fondos.
+* **Flujo principal:** El agricultor captura y sincroniza la evidencia. El servicio valida los metadatos GPS, guarda la imagen en el volumen persistente del servidor y cambia el estado del hito a "IN_REVIEW". Tras la revisión del comerciante, si este aprueba, se emite el evento `MilestoneApprovedEvent` que instruye al servicio de Escrow a liberar los fondos.
 
 #### 2.6.4.4. Infrastructure Layer
 Gestiona la persistencia de las etapas, el almacenamiento de objetos binarios (imágenes) y la validación cruzada.
 
-* **Repositories:** `MilestoneRepository` (extiende JpaRepository o similar), `EvidenceRepository`.
-* **Adapters:** `CloudStorageAdapter` (comunicación con AWS S3 / Firebase Storage para guardar imágenes en alta resolución), `SpatialValidationAdapter`.
+* **Repositories:** `MilestoneRepository` (implementa `IMilestoneRepository` sobre `MuyuDbContext`; también guarda las evidencias del hito).
+* **Adapters:** `CloudStorage` (implementa `ICloudStorage` y guarda las imágenes en la ruta configurada en `Storage:EvidencePath`, que en Railway es `/data/evidences`). No se utiliza AWS S3 ni Firebase Storage.
 * **Persistencia:** Tablas `milestones` y `evidences` con llaves foráneas y restricciones de integridad.
 
 #### 2.6.4.5. Bounded Context Software Architecture Component Level Diagrams
@@ -4964,8 +4986,8 @@ Coordina el flujo asíncrono de evaluación de datos meteorológicos masivos.
 #### 2.6.5.4. Infrastructure Layer
 Gestiona la persistencia del historial de alertas y la integración con proveedores de clima y mensajería.
 
-* **Repositories:** `AlertHistoryRepository` (extiende JpaRepository o similar).
-* **Adapters:** `OpenWeatherApiAdapter` (comunicación HTTP con el proveedor externo), `NotificationDispatcherAdapter` (integración con Twilio/WhatsApp API).
+* **Repositories:** `AlertRepository` (implementa `IAlertRepository` sobre `MuyuDbContext`).
+* **Adapters:** `OpenWeatherAdapter` (comunicación HTTP con OpenWeather). No se implementó un despachador de notificaciones: las aplicaciones muestran las alertas dentro de la interfaz y consultan el pronóstico directamente en Open-Meteo.
 * **Persistencia:** Tabla `climate_alerts_history`.
 
 #### 2.6.5.5. Bounded Context Software Architecture Component Level Diagrams
@@ -5032,8 +5054,8 @@ Coordina los flujos de creación de cuentas, validación externa y generación d
 #### 2.6.6.4. Infrastructure Layer
 Gestiona la persistencia segura de las credenciales y las integraciones con servicios de seguridad.
 
-- **Repositories:** `UserRepository` (extiende JpaRepository o similar con soporte para búsquedas exactas por email), `RoleRepository`.
-- **Adapters:** `JwtProviderAdapter` (Generación y firma de tokens JWT), `PasswordHasherAdapter` (Implementación de encriptación con BCrypt/Argon2), `IdentityProviderAdapter` (Conexión con servicios de RENIEC/SUNAT).
+- **Repositories:** `UserRepository` y `RoleRepository` (implementan `IUserRepository` e `IRoleRepository` sobre `MuyuDbContext`, con búsqueda por correo normalizado).
+- **Adapters:** `JwtProvider` (genera y firma los tokens JWT), `PasswordHasher<User>` de ASP.NET Core Identity (hash de contraseñas) y `LocalIdentityVerificationProvider` (adaptador de demostración que valida el formato del DNI y del RUC; no consulta RENIEC ni SUNAT).
 - **Persistencia:** Tablas `users`, `roles` y la tabla intermedia `user_roles` con restricciones de unicidad en la columna de correo.
 
 #### 2.6.6.5. Bounded Context Software Architecture Component Level Diagrams
@@ -6288,7 +6310,7 @@ La [Figura 150](#figura-150) muestra wireframe comerciante plot.
 </p>
 
 **Pagos y Financiamiento (Payment)**
-Pasarela y gestión de transacciones para que el comerciante pueda realizar los pagos de las cuotas o desembolsos de los contratos de escrow.
+Gestión de transacciones para que el comerciante registre los pagos y desembolsos de los contratos en Escrow. En el producto implementado estas operaciones son simuladas: no se cobra ni se transfiere dinero real.
 La [Figura 151](#figura-151) muestra wireframe comerciante payment.
 
 <p id="figura-151"><strong>Figura 151.</strong> Wireframe Comerciante Payment</p>
@@ -10007,7 +10029,7 @@ La [Tabla 95](#tabla-95) registra los work items asociados al trabajo de esta it
 | US04 | Búsqueda y filtrado de parcelas | WI-15 | Filtros por estado de la parcela | Filtrar las parcelas por Funded, Approved y Pending según el estado real registrado. | 3 | Riveros, Jennifer | Done |
 | US20 | Panel resumen de parcelas del agricultor | WI-16 | Aislamiento de datos por usuario | Persistir la sesión, volver al login sin usuario autenticado y quitar los respaldos a cuentas de demostración. | 5 | Riveros, Jennifer | Done |
 | US03 | Publicación de nueva parcela | WI-17 | Ajustes del formulario de publicación | Ajustar el formulario de información de la parcela y el selector de fechas reutilizable. | 3 | Riveros, Jennifer | Done |
-| US04 | Búsqueda y filtrado de parcelas | WI-18 | Catálogo de parcelas del comerciante | Implementar la carga local de parcelas disponibles, búsqueda textual, filtros y navegación hacia el detalle seleccionado. | 5 | Quintanilla, Gonzalo | Done |
+| US04 | Búsqueda y filtrado de parcelas | WI-18 | Catálogo de parcelas del comerciante | Implementar la carga de parcelas disponibles desde el backend (`GET mobile/plots`), búsqueda textual, filtros y navegación hacia el detalle seleccionado. | 5 | Quintanilla, Gonzalo | Done |
 | US22 | Consulta detallada y contacto con el agricultor | WI-19 | Detalle y ubicación de la parcela | Mostrar la información productiva, el agricultor, la ubicación dinámica y las acciones para financiar o solicitar una visita. | 4 | Quintanilla, Gonzalo | Done |
 | US22 | Consulta detallada y contacto con el agricultor | WI-20 | Solicitud y confirmación de visita | Permitir al comerciante proponer fecha, hora y mensaje; permitir al agricultor aceptar la solicitud; y mostrar el estado confirmado y el punto de encuentro. | 6 | Quintanilla, Gonzalo | Done |
 | US21 | Definición de financiamiento y plan de desembolsos de una parcela | WI-21 | Financiamiento multietapa y estados alternativos | Implementar el resumen, método de pago, aceptación de términos, revisión final, confirmación, pago no confirmado y parcela no disponible. | 7 | Quintanilla, Gonzalo | Done |
@@ -10018,8 +10040,8 @@ La [Tabla 95](#tabla-95) registra los work items asociados al trabajo de esta it
 | US22 | Consulta detallada y contacto con el agricultor | WI-26 | Detalle financiado y CTA de fondeo | Mostrar el detalle restyleado de la parcela financiada y fijar las acciones de financiar o revisar evidencia por encima de la barra inferior. | 5 | Orellana, Mel Andree | Done |
 | US12 | Visualización de historial de pagos | WI-27 | Historial y detalle de pagos por parcela | Restylear el historial de pagos del agricultor y vincular el detalle y la evidencia al hito de la parcela seleccionada. | 4 | Orellana, Mel Andree | Done |
 | US03 | Publicación de nueva parcela | WI-28 | Publicación sin datos por defecto | Evitar que el flujo de publicación complete ubicación y monto con valores predeterminados y enviar solo los datos ingresados por el agricultor. | 2 | Orellana, Mel Andree | Done |
-| US22 | Consulta detallada y contacto con el agricultor | WI-29 | Detalle y gestión de parcelas en Flutter | Habilitar la apertura de las tarjetas del catálogo y de Mis parcelas; mostrar el detalle para agricultor y comerciante; y permitir al agricultor editar o eliminar una parcela mediante el backend. | 6 | Quintanilla, Gonzalo | To-Review |
-| US21 | Definición de financiamiento y plan de desembolsos de una parcela | WI-30 | Flujo de financiamiento en Flutter | Implementar selección del método de pago, aceptación de términos, confirmación, resultado exitoso, pagos en verificación y consulta de parcelas financiadas, persistiendo la operación mediante el backend. | 7 | Quintanilla, Gonzalo | To-Review |
+| US22 | Consulta detallada y contacto con el agricultor | WI-29 | Detalle y gestión de parcelas en Flutter | Habilitar la apertura de las tarjetas del catálogo y de Mis parcelas; mostrar el detalle para agricultor y comerciante; y permitir al agricultor editar o eliminar una parcela mediante el backend. | 6 | Quintanilla, Gonzalo | Done |
+| US21 | Definición de financiamiento y plan de desembolsos de una parcela | WI-30 | Flujo de financiamiento en Flutter | Implementar selección del método de pago, aceptación de términos, confirmación, resultado exitoso, pagos en verificación y consulta de parcelas financiadas, persistiendo la operación mediante el backend. | 7 | Quintanilla, Gonzalo | Done |
 
 ### 4.2.2.4. Development Evidence for Sprint Review
 
@@ -10205,7 +10227,7 @@ Como apoyo manual se verificó el recorrido desde una cuenta nueva, la publicaci
 
 Como evidencia funcional del trabajo de Gonzalo se verificó también el recorrido del comerciante desde el catálogo hacia el detalle de una parcela, la solicitud de una visita con fecha y hora, la aceptación de la solicitud desde el rol agricultor y la consulta posterior del estado confirmado. Asimismo, se revisaron el financiamiento por etapas, el estado de pago no confirmado, la parcela no disponible, el almacenamiento de fondos en Escrow y la generación del comprobante PDF.
 
-En la versión Flutter se validó mediante pruebas automatizadas la navegación desde las tarjetas hacia el detalle de parcela, la edición y eliminación autenticadas mediante el backend, la selección del método de pago, la confirmación del financiamiento, el estado de fondos en Escrow y los pagos pendientes de verificación. Las capturas de ejecución en emulador deberán agregarse en esta subsección cuando las ramas sean confirmadas y revisadas, manteniendo separadas la evidencia de Android nativo y la evidencia de Flutter.
+En la versión Flutter se validó mediante pruebas automatizadas la navegación desde las tarjetas hacia el detalle de parcela, la edición y eliminación autenticadas mediante el backend, la selección del método de pago, la confirmación del financiamiento, el estado de fondos en Escrow y los pagos pendientes de verificación. Estas funcionalidades se revisaron mediante Pull Requests y se integraron en la rama `develop` del repositorio `Muyu-app-flutter`: el detalle y la gestión de parcelas (WI-29) el 11/11/2026 en el PR #9 y el flujo de financiamiento (WI-30) el 12/11/2026 en el PR #10. Ambas cuentan con pruebas automatizadas aprobadas (Tabla 97).
 
 La ejecución de la aplicación con una usuaria real se muestra en la entrevista de validación del Sprint 2, que recorre el Home, la publicación de una parcela, el registro de evidencias, la sincronización y Payments: [Video App Validation](#video-app-validation).
 
@@ -10221,16 +10243,39 @@ La [Tabla 98](#tabla-98) resume los servicios y contratos relacionados con el tr
 |---|---|---|---|
 | Session persistence | Local session storage and restoration | Restore the authenticated user after reopening the app. | Implemented |
 | Route protection | Navigation to login without a session | Prevent access to authenticated screens without a user. | Implemented |
-| Plot data isolation | User-scoped local requests | Reject local API requests without the authenticated user. | Implemented |
+| Plot data isolation | User-scoped requests to the backend | Reject requests without the authenticated user and show only the user's plots. | Implemented |
 | Farmer dashboard | Plot list and status-aware cards | Display only plots belonging to the authenticated farmer. | Implemented |
 | Plot filters | Status filters and text search | Return plots matching the selected status and query. | Implemented |
-| Merchant catalog | Local plot loading, text search and catalog filters | Display available plots and open the selected plot detail. | Implemented |
+| Merchant catalog | Plots loaded from `GET mobile/plots`, text search and catalog filters | Display available plots and open the selected plot detail. | Implemented |
 | Merchant plot detail | Dynamic location and farmer contact actions | Display plot, farmer and location data and expose financing and visit actions. | Implemented |
 | Visit workflow | Visit proposal, acceptance and status tracking | Share the proposed date, time and message between merchant and farmer and preserve its status. | Implemented |
 | Financing workflow | Multi-stage funding, payment method and Escrow states | Review and confirm financing while handling unavailable plots and unconfirmed payments. | Implemented |
 | Receipt generation | PDF receipt from the funding success screen | Generate a downloadable financing receipt after confirmation. | Implemented |
-| Flutter plot detail | `feature/farmer-plot-detail` | Open catalog and owned plot cards, display their details, and update or delete farmer plots through authenticated backend requests. | To-Review |
-| Flutter financing | `feature/plot-financing` | Select a payment method, register financing in the backend, and distinguish funded plots from payments under verification. | To-Review |
+| Flutter plot detail | `feature/farmer-plot-detail`, merged into `develop` (PR #9) | Open catalog and owned plot cards, display their details, and update or delete farmer plots through authenticated backend requests. | Implemented, tested and merged |
+| Flutter financing | `feature/merchant-financing`, merged into `develop` (PR #10) | Select a payment method, register financing in the backend, and distinguish funded plots from payments under verification. Payment states are simulated. | Implemented, tested and merged |
+
+La [Tabla 98.1](#tabla-981) indica, por funcionalidad y plataforma, de dónde provienen los datos y qué endpoints del backend principal se consumen. Todas las rutas parten de `https://muyu-backend-production.up.railway.app/api/v1/` y requieren el token JWT, salvo el registro y el inicio de sesión. La Fake API desplegada en Render solo se utilizó en el Sprint 1; desde el Sprint 2 ninguna de las dos aplicaciones la consume.
+
+<p id="tabla-981"><strong>Tabla 98.1.</strong> Origen de los datos por funcionalidad y plataforma</p>
+
+| Funcionalidad | Kotlin | Flutter | Endpoints consumidos (método HTTP) |
+|---|---|---|---|
+| Registro e inicio de sesión | Backend principal | Backend principal | `POST auth/register`, `POST auth/login` |
+| Sesión del usuario | Almacenamiento local (SharedPreferences) | Almacenamiento local (shared_preferences) | — |
+| Cambio de contraseña con sesión activa | Backend principal | Backend principal | `POST auth/change-password` |
+| Recuperación de contraseña sin sesión | Solo interfaz: no envía correo | Solo interfaz: no envía correo | — |
+| Publicación, edición y eliminación de parcelas | Backend principal | Backend principal | `GET mobile/plots`, `PUT mobile/plots/{id}`, `DELETE mobile/plots/{id}` |
+| Catálogo y detalle de parcelas | Backend principal | Backend principal | `GET mobile/plots` |
+| Solicitud y respuesta de visitas | Backend principal | Backend principal | `GET mobile/visits`, `PUT mobile/visits/{id}` |
+| Financiamiento y custodia en Escrow | Backend principal, con estados simulados | Backend principal, con estados simulados | `PUT mobile/plots/{id}` |
+| Evidencias de hito con foto y GPS | Backend principal | Backend principal | `PUT mobile/plots/{id}` |
+| Evidencias registradas sin señal | Cola guardada en el estado del usuario | Cola en almacenamiento local, enviada desde Sincronizar | `GET mobile/state`, `PUT mobile/state` (Kotlin); `PUT mobile/plots/{id}` al sincronizar (Flutter) |
+| Revisión de evidencias y recepción de la cosecha | Backend principal | Backend principal | `PUT mobile/plots/{id}` |
+| Notificaciones, preferencias, historial y calificaciones | Backend principal (estado del usuario) | Almacenamiento local | `GET mobile/state`, `PUT mobile/state` (Kotlin) |
+| Reporte de incidencias | Formulario sin envío al backend | Backend principal | `POST mobile/incidents`, `GET mobile/incidents` (Flutter) |
+| Contratos finalizados para calificar | — | Backend principal; la calificación aún no se guarda | `GET mobile/contracts/finished` |
+| Clima y alertas | Servicio externo Open-Meteo | Servicio externo Open-Meteo | `GET https://api.open-meteo.com/v1/forecast` |
+| Mapa y nombre del lugar | OpenStreetMap (mapa embebido) | Open-Meteo Geocoding y Nominatim | Servicios externos |
 
 ### 4.2.2.8. Software Deployment Evidence for Sprint Review
 
@@ -10453,6 +10498,8 @@ En esta sección se registran las entrevistas de validación realizadas al final
 
 La aplicación todavía no se encuentra publicada en una tienda de aplicaciones. Por ello, las sesiones se realizan por Google Meet: el entrevistador comparte la pantalla del emulador y el entrevistado indica en voz alta dónde tocar o qué escribir, como si tuviera el celular en la mano. Antes de cada acción se le pregunta qué espera que ocurra y, después, si el resultado era el esperado. Para los datos de tarjetas y cuentas bancarias se usan únicamente datos de prueba.
 
+Este método permite explorar la comprensión de los flujos, la terminología y la navegación, pero tiene limitaciones: el participante no toca la pantalla, por lo que no se evalúan la interacción táctil, el tamaño de los controles ni el uso de la cámara y la ubicación en su propio dispositivo, y la conexión del emulador no reproduce las condiciones de señal del campo. Por ello, estas sesiones se complementan con pruebas directas en dispositivos físicos, distribuyendo la aplicación con Firebase App Distribution.
+
 Cada sesión sigue la misma estructura para ambos segmentos: bienvenida y consentimiento para grabar, preguntas de contexto, tareas en la aplicación, preguntas posteriores a las tareas, escalas de evaluación y cierre.
 
 #### Segmento Agricultor
@@ -10611,7 +10658,7 @@ La [Tabla 105](#tabla-105) presenta el registro de la entrevista de validación 
 <tr><th colspan="4">Entrevista de validación #2</th></tr>
 <tr><td><strong>Nombre completo</strong></td><td colspan="3">Ayrton Damian Inga</td></tr>
 <tr><td><strong>Edad</strong></td><td>25</td><td><strong>Distrito</strong></td><td>San Juan de Lurigancho</td></tr>
-<tr><td><strong>Ocupación</strong></td><td>Comerciante</td><td><strong>Fecha, inicio y duración</strong></td><td>11/11/2026 · 15:05 - 30:00</td></tr>
+<tr><td><strong>Ocupación</strong></td><td>Comerciante con experiencia en la compra de papa y café a pequeños agricultores</td><td><strong>Fecha, inicio y duración</strong></td><td>11/11/2026 · 15:05 - 30:00</td></tr>
 <tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://drive.google.com/file/d/1fxpAkvC4cLX49EprnoG7_iBm6x2xu7df/view?usp=sharing" target="_blank">upc-pre-202620-1acc0238-13981-allpatech-validation-av2.mp4</a></td></tr>
 <tr><td colspan="2" valign="top"><strong>Resumen</strong><br>En la entrevista, el comerciante explicó que suele reservar productos por teléfono o WhatsApp y que prefiere visitar la parcela antes de adelantar dinero a un agricultor que aún no conoce. Al probar MUYU, pudo encontrar una parcela de papa, solicitar una visita y completar el financiamiento de prueba hasta obtener el comprobante.
 Su principal duda fue cómo se libera el dinero en cada etapa y qué pasa con los fondos retenidos en Escrow si hay un atraso o un desacuerdo. También sugirió filtrar las parcelas por fecha de cosecha y mostrar cuántos kilos se pueden reservar. Para aprobar un pago, valoró contar con una foto clara, la fecha y la descripción del trabajo realizado.Calificó la facilidad de uso con 4 de 5 y la confianza con 3 de 5. Probaría MUYU con un pedido pequeño y señaló como mejora prioritaria mostrar, antes de confirmar el financiamiento, cuánto pagará, cuánto quedará retenido y cuándo se liberará cada parte.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Ayrton Damian Inga" src="assets/images/chapter04/videos/validacion-comerciante-02.jpg" width="220"></td></tr>
@@ -10867,7 +10914,7 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 ## Conclusiones
 
-1. El desarrollo de Muyu permitió validar la viabilidad de una solución digital orientada a facilitar la conexión entre agricultores y comerciantes, centralizando procesos como el registro de parcelas, la búsqueda de financiamiento, la gestión de acuerdos, el seguimiento de hitos productivos y la presentación de evidencias.
+1. El desarrollo de Muyu permitió construir y probar con usuarios una primera versión de una solución digital orientada a facilitar la conexión entre agricultores y comerciantes, centralizando procesos como el registro de parcelas, la búsqueda de financiamiento, la gestión de acuerdos, el seguimiento de hitos productivos y la presentación de evidencias.
 
 2. Las entrevistas y actividades de Needfinding permitieron identificar que los agricultores necesitan mecanismos más accesibles y transparentes para presentar sus parcelas y solicitar financiamiento. Asimismo, los comerciantes requieren información verificable sobre el terreno, el productor y el avance de cada etapa agrícola antes de comprometer sus recursos.
 
@@ -10885,17 +10932,19 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 9. La implementación de autenticación mediante JWT y autorización basada en roles permitió restringir las operaciones del sistema. De esta manera, cada usuario solamente puede acceder a los servicios correspondientes a su rol dentro de Muyu.
 
-10. La Fake API desplegada en Render permitió probar inicialmente la comunicación de la aplicación móvil con un servicio remoto. Esta estrategia facilitó la validación de los flujos mientras se continuaba desarrollando y estabilizando el backend principal.
+10. La Fake API desplegada en Render permitió probar en el Sprint 1 la comunicación de la aplicación móvil con un servicio remoto. Desde el Sprint 2, las aplicaciones en Kotlin y Flutter consumen el backend principal desplegado en Railway, como detalla la Tabla 98.1.
 
 11. El uso de Git y GitHub permitió mantener un historial de cambios, trabajar mediante ramas y consolidar los aportes realizados por los integrantes. Trello permitió organizar las historias de usuario y tareas de acuerdo con su estado dentro del Sprint.
 
 12. Las pruebas funcionales realizadas permitieron detectar y corregir problemas relacionados con el registro de usuarios, la persistencia de datos, la navegación, el cierre de sesión, el registro de evidencias y la compatibilidad entre diferentes versiones de la base de datos.
 
-13. En términos generales, el Sprint permitió obtener una primera versión funcional de los principales componentes de Muyu: Landing Page, aplicación móvil, Fake API y backend. Estos resultados proporcionan una base técnica que puede continuar evolucionando en los siguientes Sprints.
+13. En términos generales, el proyecto permitió obtener una versión funcional de la Landing Page, de las aplicaciones móviles en Kotlin y Flutter y del backend. El financiamiento, la custodia en Escrow y la liberación de pagos se simulan dentro del backend, sin un proveedor de pagos.
+
+14. Las entrevistas de validación permitieron comprobar que los usuarios comprenden los flujos principales, aunque se realizaron con el emulador controlado por el entrevistador. Las hipótesis de Lean UX, como el aumento de reportes entregados a tiempo o la reducción del tiempo de aprobación, siguen pendientes de validación con los criterios de la Tabla 1.1, por lo que la viabilidad del negocio todavía no puede afirmarse.
 
 ## Recomendaciones
 
-1. Completar progresivamente la integración de la aplicación móvil con el backend principal, reemplazando los servicios simulados de la Fake API por los endpoints desplegados en Railway.
+1. Completar las rutas del backend que aún faltan: guardar la calificación del comerciante al finalizar un acuerdo (Flutter ya lista los contratos finalizados, pero no la guarda) y enviar desde Kotlin los reportes de incidencias, que hoy no llegan al backend.
 
 2. Incorporar una base de datos administrada, como PostgreSQL, cuando el sistema pase a un entorno con mayor cantidad de usuarios. SQLite resulta suficiente para el prototipo, pero una base de datos cliente-servidor ofrecerá mejores posibilidades de escalabilidad, concurrencia, respaldo y administración.
 
@@ -10907,7 +10956,7 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 6. Fortalecer la validación de identidad de los usuarios mediante servicios externos oficiales o especializados. Esto permitiría comprobar de manera más confiable el DNI de los agricultores y el RUC de los comerciantes.
 
-7. Implementar mecanismos de recuperación de contraseña mediante correo electrónico y tokens temporales, evitando exponer información sensible y permitiendo que el usuario recupere el acceso de manera segura.
+7. Completar la recuperación de contraseña sin sesión. En Kotlin y Flutter ya existe el flujo de pantallas desde el inicio de sesión y el cambio de contraseña con sesión activa funciona contra `auth/change-password`, pero la recuperación todavía no envía un correo ni valida un token temporal; falta implementar ese envío en el backend.
 
 8. Mantener las claves JWT, credenciales y configuraciones sensibles exclusivamente como variables de entorno. Estos valores no deben almacenarse directamente en el código fuente ni publicarse en GitHub.
 
@@ -10919,13 +10968,17 @@ Incorporar una línea de progreso numerada con una explicación breve de cada et
 
 12. Continuar realizando pruebas de usabilidad con agricultores y comerciantes reales. Esto permitirá validar si los formularios, términos utilizados, botones y flujos son comprensibles para el público objetivo.
 
-13. Optimizar la aplicación móvil para escenarios con conectividad limitada. Se recomienda implementar almacenamiento temporal, sincronización posterior y mensajes claros cuando el dispositivo se encuentre sin conexión.
+13. Extender el modo sin conexión. Flutter ya guarda en el teléfono las evidencias registradas sin señal y las envía desde la pestaña Sincronizar, con pruebas automatizadas aprobadas, y Kotlin conserva la cola en el estado del usuario. Falta aplicar el mismo criterio a la publicación de parcelas y a la revisión de evidencias, y probarlo en dispositivos físicos con conectividad real.
 
 14. Mejorar la accesibilidad de la Landing Page y la aplicación móvil mediante contraste adecuado, textos alternativos, tamaños legibles, navegación clara y compatibilidad con tecnologías de asistencia.
 
 15. Mantener actualizados los Términos y Condiciones y la Política de Privacidad, indicando claramente qué información se recopila, para qué se utiliza y cómo puede el usuario solicitar su modificación o eliminación.
 
 16. Continuar utilizando GitHub y Trello para documentar el trabajo del equipo. Se recomienda mantener commits descriptivos, Pull Requests revisados y tareas correctamente asignadas para conservar la trazabilidad del proyecto.
+
+17. Integrar un proveedor de pagos en modo de prueba (sandbox) antes de manejar dinero real. Hoy el financiamiento, la custodia en Escrow y la liberación de pagos son estados simulados y el `PaymentGateway` del backend solo es un adaptador de desarrollo.
+
+18. Distribuir las aplicaciones con Firebase App Distribution y repetir la validación con usuarios que utilicen sus propios dispositivos, para evaluar la interacción táctil, la cámara, la ubicación y el uso con conectividad real.
 
 
 ## Video App Validation
@@ -11026,25 +11079,47 @@ La [Tabla 110](#tabla-110) presenta la pauta de secuencias de contenido del vide
 
 # Bibliografía
 
+Las referencias se organizan según las categorías del Anexo G del enunciado.
+
+## Dominio de negocio
+
+Instituto Nacional de Estadística e Informática. (2025). *Estadísticas de las tecnologías de información y comunicación en los hogares: II trimestre 2025* (Informe técnico). https://www.inei.gob.pe/media/MenuRecursivo/boletines/informetecnico_tics_iit25.pdf
+
+Servicio Nacional de Meteorología e Hidrología del Perú y Organización de las Naciones Unidas para la Agricultura y la Alimentación. (2010). *Atlas de heladas del Perú*. SENAMHI. https://web2.senamhi.gob.pe/load/file/01404SENA-1.pdf
+
+## Métodos y técnicas de ingeniería de software
+
+Evans, E. (2003). *Domain-driven design: Tackling complexity in the heart of software*. Addison-Wesley.
+
+Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3.ª ed.). O'Reilly Media.
+
+Schwaber, K., & Sutherland, J. (2020). *La Guía Scrum*. https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Spanish-Latin-South-American.pdf
+
+## Lenguajes, frameworks y herramientas
+
 Android Developers. (s. f.). *Android Developers documentation*. Google. Recuperado el 10 de octubre de 2026, de https://developer.android.com/docs
 
 Android Developers. (s. f.). *Jetpack Compose*. Google. Recuperado el 10 de octubre de 2026, de https://developer.android.com/compose
 
 Atlassian. (s. f.). *Trello guide*. Recuperado el 10 de octubre de 2026, de https://trello.com/guide
 
-GitHub. (s. f.). *GitHub documentation*. Recuperado el 10 de octubre de 2026, de https://docs.github.com/
+Dart. (s. f.). *Dart documentation*. Google. Recuperado el 1 de diciembre de 2026, de https://dart.dev/guides
+
+Flutter. (s. f.). *Flutter documentation*. Google. Recuperado el 1 de diciembre de 2026, de https://docs.flutter.dev/
 
 GitHub. (s. f.). *About GitHub and Git*. Recuperado el 10 de octubre de 2026, de https://docs.github.com/en/get-started/start-your-journey/about-github-and-git
+
+GitHub. (s. f.). *GitHub documentation*. Recuperado el 10 de octubre de 2026, de https://docs.github.com/
 
 Google. (s. f.). *Material Design 3*. Recuperado el 10 de octubre de 2026, de https://m3.material.io/
 
 JetBrains. (s. f.). *Kotlin documentation*. Recuperado el 10 de octubre de 2026, de https://kotlinlang.org/docs/home.html
 
+Microsoft. (s. f.). *.NET 8 documentation*. Microsoft Learn. Recuperado el 10 de octubre de 2026, de https://learn.microsoft.com/dotnet/core/whats-new/dotnet-8/overview
+
 Microsoft. (s. f.). *ASP.NET Core documentation*. Microsoft Learn. Recuperado el 10 de octubre de 2026, de https://learn.microsoft.com/aspnet/core/
 
 Microsoft. (s. f.). *ASP.NET Core Web API documentation with Swagger/OpenAPI*. Microsoft Learn. Recuperado el 10 de octubre de 2026, de https://learn.microsoft.com/aspnet/core/tutorials/web-api-help-pages-using-swagger
-
-Microsoft. (s. f.). *.NET 8 documentation*. Microsoft Learn. Recuperado el 10 de octubre de 2026, de https://learn.microsoft.com/dotnet/core/whats-new/dotnet-8/overview
 
 Microsoft. (s. f.). *Entity Framework Core documentation*. Microsoft Learn. Recuperado el 10 de octubre de 2026, de https://learn.microsoft.com/ef/core/
 
@@ -11052,16 +11127,19 @@ Microsoft. (s. f.). *SQLite database provider for Entity Framework Core*. Micros
 
 Netlify. (s. f.). *Netlify documentation*. Recuperado el 10 de octubre de 2026, de https://docs.netlify.com/
 
+Open-Meteo. (s. f.). *Weather forecast API*. Recuperado el 1 de diciembre de 2026, de https://open-meteo.com/en/docs
+
 OpenAPI Initiative. (s. f.). *OpenAPI Specification*. Recuperado el 10 de octubre de 2026, de https://spec.openapis.org/oas/latest.html
 
 Railway. (s. f.). *Railway documentation*. Recuperado el 10 de octubre de 2026, de https://docs.railway.com/
 
 Render. (s. f.). *Render documentation*. Recuperado el 10 de octubre de 2026, de https://render.com/docs
 
+Riverpod. (s. f.). *Riverpod documentation*. Recuperado el 1 de diciembre de 2026, de https://riverpod.dev/docs/introduction/getting_started
+
 SmartBear Software. (s. f.). *Swagger documentation*. Recuperado el 10 de octubre de 2026, de https://swagger.io/docs/
 
 SQLite Consortium. (s. f.). *SQLite documentation*. Recuperado el 10 de octubre de 2026, de https://www.sqlite.org/docs.html
-
 
 # Anexos
 
