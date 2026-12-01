@@ -10394,27 +10394,29 @@ La [Tabla 111](#tabla-111) organiza la información correspondiente al Sprint Pl
 | Sprint #3 | |
 |---|---|
 | **Sprint Planning Background** | |
-| **Date** | |
-| **Time** | |
-| **Location** | |
-| **Prepared By** | |
-| **Attendees (to planning meeting)** | |
-| **Sprint 2 Review Summary** | |
-| **Sprint 2 Retrospective Summary** | |
+| **Date** | 2026-11-29 |
+| **Time** | 12:13 PM |
+| **Location** | Reunión virtual mediante Google Meet |
+| **Prepared By** | Riveros Vera, Jennifer Yamilet |
+| **Attendees (to planning meeting)** | Orellana Rodriguez, Mel Andree / Berrospi Marin, Angel Guillermo / Arroyo Gonzales, Emily Juliette / Riveros Vera, Jennifer Yamilet / Quintanilla Pozo, Gonzalo Samuel |
+| **Sprint 2 Review Summary** | En el Sprint 2 se publicaron y gestionaron las parcelas del agricultor, el catálogo y el detalle del comerciante, el financiamiento y la revisión de evidencias. La aplicación Flutter avanzó en perfiles, navegación, pagos y evidencias. La revisión del informe dejó observaciones que esta planificación incorpora. |
+| **Sprint 2 Retrospective Summary** | La revisión pidió describir una sola arquitectura, el monolito modular en .NET 8, sin microservicios ni JpaRepository, y alinear los diagramas con los componentes reales. Cada funcionalidad debe indicar si usa almacenamiento local, Fake API o el backend principal, con su endpoint y método HTTP. En financiamiento y Escrow hay que aclarar si los estados se simulan o si existe una integración de prueba. En Flutter se debe separar lo implementado, probado, revisado e integrado; WI-29 y WI-30 siguen en revisión. Las recomendaciones deben coincidir con lo ya registrado, como la recuperación de contraseña y la sincronización sin conexión, y precisar lo pendiente en cada plataforma. También se corrigen la cronología del Sprint 2, los tiempos del video de validación, la justificación de los entrevistados, la escala de evaluación, las metas de las hipótesis, las fuentes de INEI y SENAMHI, las referencias que el PDF muestra sin procesar y el nombre de la entrega en la portada. |
 | **Sprint Goal & User Stories** | |
-| **Sprint 3 Goal** | |
-| **Sprint 3 Velocity** | |
-| **Sum of Story Points** | |
+| **Sprint 3 Goal** | **Our focus is on** aligning the Flutter flows with the Kotlin application and correcting the report so the architecture, data sources, financing, validation and recommendations match the implementation.<br><br>**We believe it delivers** the same visit, funding, evidence, incident and account-recovery behavior on Flutter, and a report that states what is implemented, simulated or still pending.<br><br>**This will be confirmed when** those Flutter screens follow the Kotlin flow and each documented function names its data source, HTTP method and endpoint. |
 
 ### 4.2.3.2. Aspect Leaders and Collaborators
 
-La [Tabla 112](#tabla-112) presenta la asignación de líderes y colaboradores para los aspectos de esta iteración.
+Para el Sprint 3 se mantiene la misma distribución de liderazgo y colaboración del Sprint 2. La [Tabla 112](#tabla-112) presenta esa asignación.
 
 <p id="tabla-112"><strong>Tabla 112.</strong> Aspect Leaders and Collaborators</p>
 
 | Team Member (Last Name, First Name) | GitHub Username | Mobile Application (L/C) | Services & Deployment (L/C) | Landing Page (L/C) | UI/UX & Documentation (L/C) |
 |---|---|---|---|---|---|
-|  |  |  |  |  |  |
+| Orellana Rodriguez, Mel Andree | melandree8 | C | C | L | C |
+| Berrospi Marin, Angel Guillermo | Guille-berrs | C | C | C | C |
+| Arroyo Gonzales, Emily Juliette | Em2920 | C | C | C | L |
+| Riveros Vera, Jennifer Yamilet | Jennivz | L | C | C | L |
+| Quintanilla Pozo, Gonzalo Samuel | GoldQP | L | C | C | C |
 
 ### 4.2.3.3. Sprint Backlog 3
 
@@ -10430,31 +10432,55 @@ La [Tabla 113](#tabla-113) registra los work items del Sprint 3.
 
 ### 4.2.3.4. Development Evidence for Sprint Review
 
-La [Tabla 114](#tabla-114) presenta los commits asociados al trabajo de esta iteración.
+Los commits del 29 de noviembre de 2026 en el repositorio `AllpaTech/Muyu-app-flutter` quedaron integrados en la rama `develop`. Registran las solicitudes de visita, el detalle de parcela sin financiamiento, la revisión de evidencias y el código de aprobación de Yape, la foto en el reporte de incidencias, el PIN y la recuperación de contraseña, la pantalla de carga y el onboarding, las evidencias de hito, el guardado local de parcelas fondeadas y la publicación con mapa OSM. La [Tabla 114](#tabla-114) presenta esos commits.
 
 <p id="tabla-114"><strong>Tabla 114.</strong> Development Evidence for Sprint Review</p>
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-|  |  |  |  |  |  |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`39a8065`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/39a80652cd38d098695be423d06c4804f4bff1ec) | `feat(plot-approval): match farmer visit requests and plot details with Kotlin` | Open the Home plot as AvailablePlotScreen and the My plots plot as MyPlotScreen. Move delete to the My plots menu, as in Kotlin, and show the visit requests on their own screen with accept/decline and outcome actions. The visit row for the merchant reads "Funder". | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`7f338b3`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/7f338b34e83e414ba61867781c31732133f94725) | `feat(plot-financing): align unfunded merchant plot detail and visit request` | Show the farmer and the escrow note on unfunded plots, hide the financial status until the plot is funded, and pick the visit time from chips instead of cycling through a single button. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`42e3ea6`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/42e3ea6bf3f568373197958c583ff178c60667e9) | `feat(plot-financing): add merchant evidence outcomes and Yape approval` | Replace the merchant evidence dialog with the Kotlin review, verifying, rejected and unavailable screens. The funding review asks for the 6-digit approval code when the payment method is Yape, and the success screen shows the financing as confirmed. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`7d677a6`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/7d677a6ee64939aa31fcefd32318c48f12408ce7) | `feat(incidents): add photo step to the incident report` | Let the farmer attach a photo before sending an incident report, matching the Kotlin flow, and cover the new step in the support test. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`86b4df1`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/86b4df104f138c26c9423948b8bd8ab93684301c) | `feat(user-management): add safety PIN and step-by-step password recovery` | Walk the password recovery through the safety PIN, then the new password, as Kotlin does. Remove the safety PIN entries from the profile screens, which keep only change password and change PIN. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`3ddfbd1`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/3ddfbd105884ea02e05e57ac0cf8b9d52d94405b) | `feat(user-management): show loading after login and reorder onboarding` | Open the loading screen only after login, as Kotlin does, instead of after choosing a role or finishing onboarding. Farmers now see the onboarding before choosing a role, and the first page has no back button. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`ff63b0a`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/ff63b0a695cdc3753325a6bcf9416e63fcf8d4e2) | `feat(plot-financing): replace the merchant evidence dialog with Kotlin review screens` | Walk merchants through milestone evidence, approve-or-reject, confirmation, and a rejection reason instead of an alert dialog. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`fedf8b4`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/fedf8b4c4792dc31c2625610439b33d6a753e2ec) | `feat(labor-execution): match farmer evidence screens with Kotlin` | Record evidence through select-milestone, photo-first GPS, cycle milestone art, and a dedicated extension request instead of per-row send forms. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`0831ae9`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/0831ae9749ce815e302369c270a014dda4c780a2) | `feat(plot-financing): keep funded plots funded on the farmer device` | Cache merchant funding locally so the farmer list matches Kotlin when the backend ignores an owner-status update. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`aec478a`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/aec478a56b2f7d1f7237989dd7c830fd7a49334b) | `feat(plot-approval): align the publish wizard and OSM plot map with Kotlin` | Rebuild the farmer publish/edit flow as a three-step form, clip photos with rounded frames, and preview the plot on an OSM embed instead of blocked tiles. | 29/11/2026 |
 
 ### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-La [Tabla 115](#tabla-115) resume las pruebas ejecutadas durante el Sprint 3.
+El Testing Suite del Sprint 3 comprende las pruebas unitarias y de widgets de la aplicación Flutter que se ajustaron junto con los cambios del 29 de noviembre de 2026. Las 92 pruebas de la suite se aprueban sobre la rama `develop` con `flutter test`. Las respuestas del backend se simulan en las pruebas, por lo que no verifican la integración con un backend real. La [Tabla 115](#tabla-115) relaciona cada prueba con su user story.
 
 <p id="tabla-115"><strong>Tabla 115.</strong> Testing Suite Evidence for Sprint Review</p>
 
 | Test ID | User Story / Technical Story | Test Type | Test Scenario | Expected Result | Obtained Result | Status |
 |---|---|---|---|---|---|---|
-|  |  |  |  |  |  |  |
+| WT3-01 | US03 / US20 | Flutter Unit and Widget Tests | Abrir el asistente de publicación de parcela en tres pasos y avanzar sin completar el primer paso. | Se muestran el paso 1 de 3, la foto de portada y la información de la parcela, y no se avanza con campos vacíos. | `farmer_plots_test.dart`: prueba aprobada | Passed |
+| WT3-02 | US20 / US22 | Flutter Unit and Widget Tests | Abrir una parcela propia desde Mis parcelas. | Se muestran las acciones de editar y de ver solicitudes de visita, y no aparece eliminar en el detalle, como en Kotlin. | `farmer_plots_test.dart`: prueba aprobada | Passed |
+| UT3-01 | US05 / US20 | Flutter Unit and Widget Tests | Financiar una parcela y volver a listarla cuando el servidor todavía la devuelve como disponible. | La parcela sigue financiada en la lista del agricultor y conserva el correo del comerciante que la financió. | `farmer_plots_test.dart` y `merchant_financing_test.dart`: pruebas aprobadas | Passed |
+| WT3-03 | US05 | Flutter Unit and Widget Tests | Financiar una parcela desde su detalle: continuar, elegir transferencia bancaria, aceptar el acuerdo de financiamiento en Escrow y confirmar el pago. | Se muestra el financiamiento confirmado y se guarda la parcela con estado financiado. | `home_and_catalog_test.dart`: prueba aprobada | Passed |
+| WT3-04 | US06 / US32 | Flutter Unit and Widget Tests | Aceptar una solicitud de visita como agricultor, registrar el acuerdo y volver a la parcela. | La solicitud queda aceptada y se muestra el precio acordado. | `plot_visits_test.dart`: pruebas aprobadas | Passed |
+| WT3-05 | US08 / US24 | Flutter Unit and Widget Tests | Registrar la evidencia de un hito desde las pantallas de evidencia: ubicación dentro de la parcela, insumo, dosis y continuar. | La evidencia se envía con foto, insumo y GPS, como la lee Kotlin. | `milestone_evidence_test.dart`: pruebas aprobadas | Passed |
+| WT3-06 | US10 | Flutter Unit and Widget Tests | Revisar la evidencia como comerciante y aprobarla con la opción de aprobar y liberar el pago. | El hito se aprueba y se muestra el monto liberado. | `milestone_evidence_test.dart`: pruebas aprobadas | Passed |
+| UT3-02 | US16 | Flutter Unit and Widget Tests | Redirigir a un usuario con sesión iniciada que aún no eligió rol. | Desde el login pasa a la pantalla de carga y esta no redirige de nuevo. | `app_router_test.dart`: pruebas aprobadas | Passed |
+| WT3-07 | Soporte (incidencias) | Flutter Unit and Widget Tests | Enviar un reporte de incidencia pasando por el paso de foto. | El reporte llega al backend y, si no hay conexión, la pantalla avisa y sigue abierta. | `support_test.dart`: pruebas aprobadas | Passed |
+| WT3-08 | US05 | Flutter Unit and Widget Tests | Financiar una parcela con Yape ingresando el código de aprobación de 6 dígitos. | La confirmación exige el código cuando el método de pago es Yape. | No se implementó una prueba automatizada para este flujo | Pending |
+| WT3-09 | US17 | Flutter Unit and Widget Tests | Recuperar la contraseña con el PIN de seguridad y luego la nueva contraseña. | La recuperación avanza paso a paso y solo cambia la contraseña con el PIN correcto. | No se implementó una prueba automatizada para este flujo | Pending |
 
-La [Tabla 116](#tabla-116) registra los commits de testing del Sprint 3.
+La [Tabla 116](#tabla-116) registra los commits del Sprint 3 que modificaron archivos de prueba. En ellos las pruebas se actualizaron junto con la funcionalidad, por lo que ninguno usa el prefijo `test`.
 
 <p id="tabla-116"><strong>Tabla 116.</strong> Testing Commits Evidence</p>
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
-|  |  |  |  |  |  |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`39a8065`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/39a80652cd38d098695be423d06c4804f4bff1ec) | `feat(plot-approval): match farmer visit requests and plot details with Kotlin` | Open the Home plot as AvailablePlotScreen and the My plots plot as MyPlotScreen. Move delete to the My plots menu, as in Kotlin, and show the visit requests on their own screen with accept/decline and outcome actions. The visit row for the merchant reads "Funder". | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`42e3ea6`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/42e3ea6bf3f568373197958c583ff178c60667e9) | `feat(plot-financing): add merchant evidence outcomes and Yape approval` | Replace the merchant evidence dialog with the Kotlin review, verifying, rejected and unavailable screens. The funding review asks for the 6-digit approval code when the payment method is Yape, and the success screen shows the financing as confirmed. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`7d677a6`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/7d677a6ee64939aa31fcefd32318c48f12408ce7) | `feat(incidents): add photo step to the incident report` | Let the farmer attach a photo before sending an incident report, matching the Kotlin flow, and cover the new step in the support test. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`3ddfbd1`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/3ddfbd105884ea02e05e57ac0cf8b9d52d94405b) | `feat(user-management): show loading after login and reorder onboarding` | Open the loading screen only after login, as Kotlin does, instead of after choosing a role or finishing onboarding. Farmers now see the onboarding before choosing a role, and the first page has no back button. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`fedf8b4`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/fedf8b4c4792dc31c2625610439b33d6a753e2ec) | `feat(labor-execution): match farmer evidence screens with Kotlin` | Record evidence through select-milestone, photo-first GPS, cycle milestone art, and a dedicated extension request instead of per-row send forms. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`0831ae9`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/0831ae9749ce815e302369c270a014dda4c780a2) | `feat(plot-financing): keep funded plots funded on the farmer device` | Cache merchant funding locally so the farmer list matches Kotlin when the backend ignores an owner-status update. | 29/11/2026 |
 
 ### 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -10472,13 +10498,26 @@ La [Tabla 117](#tabla-117) resume los servicios y contratos relacionados con el 
 
 ### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
+El despliegue de la aplicación Flutter continuó mediante la generación de un APK de depuración desde la rama `develop`. La aplicación aún no está publicada en una tienda de aplicaciones. El backend y la Landing Page siguen publicados en Railway y en Netlify, y su disponibilidad se verificó el 1 de diciembre de 2026.
+
 La [Tabla 118](#tabla-118) resume la evidencia de despliegue del Sprint 3.
 
 <p id="tabla-118"><strong>Tabla 118.</strong> Software Deployment Evidence for Sprint Review</p>
 
 | Repository | Branch | Deployment or Build Artifact | Verification |
 |---|---|---|---|
-|  |  |  |  |
+| `AllpaTech/Muyu-app-flutter` | `develop` | APK de depuración de la aplicación Flutter (`app-debug.apk`) | `flutter build apk --debug` exitoso (tarea `assembleDebug`). |
+| `AllpaTech/Muyu-app-flutter` | `develop` | Versión multiplataforma en Flutter conectada al backend | `flutter analyze` sin errores, con 2 avisos informativos, y 92 pruebas automatizadas aprobadas. |
+| `AllpaTech/muyu-backend` | `main` | API REST en .NET desplegada en Railway (`https://muyu-backend-production.up.railway.app/api/v1/`) | `/health` responde 200. |
+| `AllpaTech/Landing-page` | `main` | Landing Page desplegada en Netlify (`https://allpatech.netlify.app`) | La página responde 200. |
+
+Los repositorios del proyecto pueden consultarse directamente en los siguientes enlaces:
+
+- Aplicación móvil en Kotlin: [AllpaTech/muyu-app](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/muyu-app)
+- Aplicación móvil en Flutter: [AllpaTech/Muyu-app-flutter](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter)
+- Backend: [AllpaTech/muyu-backend](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/muyu-backend)
+- Landing Page: [AllpaTech/Landing-page](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Landing-page)
+- Informe: [AllpaTech/muyu-report](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/muyu-report)
 
 ### 4.2.3.9. Team Collaboration Insights during Sprint
 
