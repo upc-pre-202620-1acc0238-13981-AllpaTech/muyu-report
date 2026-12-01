@@ -10432,7 +10432,7 @@ La [Tabla 113](#tabla-113) registra los work items del Sprint 3.
 
 ### 4.2.3.4. Development Evidence for Sprint Review
 
-Los commits del 29 de noviembre de 2026 de Mel Andree Orellana Rodriguez en el repositorio `AllpaTech/Muyu-app-flutter` quedaron integrados en la rama `develop`. Registran las solicitudes de visita, el detalle de parcela sin financiamiento, la revisión de evidencias y el código de aprobación de Yape, la foto en el reporte de incidencias, el PIN y la recuperación de contraseña, la pantalla de carga y el onboarding, las evidencias de hito, el guardado local de parcelas fondeadas y la publicación con mapa OSM. La [Tabla 114](#tabla-114) presenta esos commits.
+Los commits del 29 de noviembre de 2026 en el repositorio `AllpaTech/Muyu-app-flutter` quedaron integrados en la rama `develop`. Registran las solicitudes de visita, el detalle de parcela sin financiamiento, la revisión de evidencias y el código de aprobación de Yape, la foto en el reporte de incidencias, el PIN y la recuperación de contraseña, la pantalla de carga y el onboarding, las evidencias de hito, el guardado local de parcelas fondeadas y la publicación con mapa OSM. La [Tabla 114](#tabla-114) presenta esos commits.
 
 <p id="tabla-114"><strong>Tabla 114.</strong> Development Evidence for Sprint Review</p>
 
