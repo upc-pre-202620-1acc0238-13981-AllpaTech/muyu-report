@@ -10009,7 +10009,7 @@ La [Tabla 95](#tabla-95) registra los work items asociados al trabajo de esta it
 | US04 | Búsqueda y filtrado de parcelas | WI-15 | Filtros por estado de la parcela | Filtrar las parcelas por Funded, Approved y Pending según el estado real registrado. | 3 | Riveros, Jennifer | Done |
 | US20 | Panel resumen de parcelas del agricultor | WI-16 | Aislamiento de datos por usuario | Persistir la sesión, volver al login sin usuario autenticado y quitar los respaldos a cuentas de demostración. | 5 | Riveros, Jennifer | Done |
 | US03 | Publicación de nueva parcela | WI-17 | Ajustes del formulario de publicación | Ajustar el formulario de información de la parcela y el selector de fechas reutilizable. | 3 | Riveros, Jennifer | Done |
-| US04 | Búsqueda y filtrado de parcelas | WI-18 | Catálogo de parcelas del comerciante | Implementar la carga local de parcelas disponibles, búsqueda textual, filtros y navegación hacia el detalle seleccionado. | 5 | Quintanilla, Gonzalo | Done |
+| US04 | Búsqueda y filtrado de parcelas | WI-18 | Catálogo de parcelas del comerciante | Implementar la carga de parcelas disponibles desde el backend (`GET mobile/plots`), búsqueda textual, filtros y navegación hacia el detalle seleccionado. | 5 | Quintanilla, Gonzalo | Done |
 | US22 | Consulta detallada y contacto con el agricultor | WI-19 | Detalle y ubicación de la parcela | Mostrar la información productiva, el agricultor, la ubicación dinámica y las acciones para financiar o solicitar una visita. | 4 | Quintanilla, Gonzalo | Done |
 | US22 | Consulta detallada y contacto con el agricultor | WI-20 | Solicitud y confirmación de visita | Permitir al comerciante proponer fecha, hora y mensaje; permitir al agricultor aceptar la solicitud; y mostrar el estado confirmado y el punto de encuentro. | 6 | Quintanilla, Gonzalo | Done |
 | US21 | Definición de financiamiento y plan de desembolsos de una parcela | WI-21 | Financiamiento multietapa y estados alternativos | Implementar el resumen, método de pago, aceptación de términos, revisión final, confirmación, pago no confirmado y parcela no disponible. | 7 | Quintanilla, Gonzalo | Done |
@@ -10020,8 +10020,8 @@ La [Tabla 95](#tabla-95) registra los work items asociados al trabajo de esta it
 | US22 | Consulta detallada y contacto con el agricultor | WI-26 | Detalle financiado y CTA de fondeo | Mostrar el detalle restyleado de la parcela financiada y fijar las acciones de financiar o revisar evidencia por encima de la barra inferior. | 5 | Orellana, Mel Andree | Done |
 | US12 | Visualización de historial de pagos | WI-27 | Historial y detalle de pagos por parcela | Restylear el historial de pagos del agricultor y vincular el detalle y la evidencia al hito de la parcela seleccionada. | 4 | Orellana, Mel Andree | Done |
 | US03 | Publicación de nueva parcela | WI-28 | Publicación sin datos por defecto | Evitar que el flujo de publicación complete ubicación y monto con valores predeterminados y enviar solo los datos ingresados por el agricultor. | 2 | Orellana, Mel Andree | Done |
-| US22 | Consulta detallada y contacto con el agricultor | WI-29 | Detalle y gestión de parcelas en Flutter | Habilitar la apertura de las tarjetas del catálogo y de Mis parcelas; mostrar el detalle para agricultor y comerciante; y permitir al agricultor editar o eliminar una parcela mediante el backend. | 6 | Quintanilla, Gonzalo | To-Review |
-| US21 | Definición de financiamiento y plan de desembolsos de una parcela | WI-30 | Flujo de financiamiento en Flutter | Implementar selección del método de pago, aceptación de términos, confirmación, resultado exitoso, pagos en verificación y consulta de parcelas financiadas, persistiendo la operación mediante el backend. | 7 | Quintanilla, Gonzalo | To-Review |
+| US22 | Consulta detallada y contacto con el agricultor | WI-29 | Detalle y gestión de parcelas en Flutter | Habilitar la apertura de las tarjetas del catálogo y de Mis parcelas; mostrar el detalle para agricultor y comerciante; y permitir al agricultor editar o eliminar una parcela mediante el backend. | 6 | Quintanilla, Gonzalo | Done |
+| US21 | Definición de financiamiento y plan de desembolsos de una parcela | WI-30 | Flujo de financiamiento en Flutter | Implementar selección del método de pago, aceptación de términos, confirmación, resultado exitoso, pagos en verificación y consulta de parcelas financiadas, persistiendo la operación mediante el backend. | 7 | Quintanilla, Gonzalo | Done |
 
 ### 4.2.2.4. Development Evidence for Sprint Review
 
@@ -10207,7 +10207,7 @@ Como apoyo manual se verificó el recorrido desde una cuenta nueva, la publicaci
 
 Como evidencia funcional del trabajo de Gonzalo se verificó también el recorrido del comerciante desde el catálogo hacia el detalle de una parcela, la solicitud de una visita con fecha y hora, la aceptación de la solicitud desde el rol agricultor y la consulta posterior del estado confirmado. Asimismo, se revisaron el financiamiento por etapas, el estado de pago no confirmado, la parcela no disponible, el almacenamiento de fondos en Escrow y la generación del comprobante PDF.
 
-En la versión Flutter se validó mediante pruebas automatizadas la navegación desde las tarjetas hacia el detalle de parcela, la edición y eliminación autenticadas mediante el backend, la selección del método de pago, la confirmación del financiamiento, el estado de fondos en Escrow y los pagos pendientes de verificación. Las capturas de ejecución en emulador deberán agregarse en esta subsección cuando las ramas sean confirmadas y revisadas, manteniendo separadas la evidencia de Android nativo y la evidencia de Flutter.
+En la versión Flutter se validó mediante pruebas automatizadas la navegación desde las tarjetas hacia el detalle de parcela, la edición y eliminación autenticadas mediante el backend, la selección del método de pago, la confirmación del financiamiento, el estado de fondos en Escrow y los pagos pendientes de verificación. Estas funcionalidades se revisaron mediante Pull Requests y se integraron en la rama `develop` del repositorio `Muyu-app-flutter`: el detalle y la gestión de parcelas (WI-29) el 11/11/2026 en el PR #9 y el flujo de financiamiento (WI-30) el 12/11/2026 en el PR #10. Ambas cuentan con pruebas automatizadas aprobadas (Tabla 97).
 
 La ejecución de la aplicación con una usuaria real se muestra en la entrevista de validación del Sprint 2, que recorre el Home, la publicación de una parcela, el registro de evidencias, la sincronización y Payments: [Video App Validation](#video-app-validation).
 
@@ -10223,16 +10223,16 @@ La [Tabla 98](#tabla-98) resume los servicios y contratos relacionados con el tr
 |---|---|---|---|
 | Session persistence | Local session storage and restoration | Restore the authenticated user after reopening the app. | Implemented |
 | Route protection | Navigation to login without a session | Prevent access to authenticated screens without a user. | Implemented |
-| Plot data isolation | User-scoped local requests | Reject local API requests without the authenticated user. | Implemented |
+| Plot data isolation | User-scoped requests to the backend | Reject requests without the authenticated user and show only the user's plots. | Implemented |
 | Farmer dashboard | Plot list and status-aware cards | Display only plots belonging to the authenticated farmer. | Implemented |
 | Plot filters | Status filters and text search | Return plots matching the selected status and query. | Implemented |
-| Merchant catalog | Local plot loading, text search and catalog filters | Display available plots and open the selected plot detail. | Implemented |
+| Merchant catalog | Plots loaded from `GET mobile/plots`, text search and catalog filters | Display available plots and open the selected plot detail. | Implemented |
 | Merchant plot detail | Dynamic location and farmer contact actions | Display plot, farmer and location data and expose financing and visit actions. | Implemented |
 | Visit workflow | Visit proposal, acceptance and status tracking | Share the proposed date, time and message between merchant and farmer and preserve its status. | Implemented |
 | Financing workflow | Multi-stage funding, payment method and Escrow states | Review and confirm financing while handling unavailable plots and unconfirmed payments. | Implemented |
 | Receipt generation | PDF receipt from the funding success screen | Generate a downloadable financing receipt after confirmation. | Implemented |
-| Flutter plot detail | `feature/farmer-plot-detail` | Open catalog and owned plot cards, display their details, and update or delete farmer plots through authenticated backend requests. | To-Review |
-| Flutter financing | `feature/plot-financing` | Select a payment method, register financing in the backend, and distinguish funded plots from payments under verification. | To-Review |
+| Flutter plot detail | `feature/farmer-plot-detail`, merged into `develop` (PR #9) | Open catalog and owned plot cards, display their details, and update or delete farmer plots through authenticated backend requests. | Implemented, tested and merged |
+| Flutter financing | `feature/merchant-financing`, merged into `develop` (PR #10) | Select a payment method, register financing in the backend, and distinguish funded plots from payments under verification. Payment states are simulated. | Implemented, tested and merged |
 
 ### 4.2.2.8. Software Deployment Evidence for Sprint Review
 
