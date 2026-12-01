@@ -10394,17 +10394,15 @@ La [Tabla 111](#tabla-111) organiza la información correspondiente al Sprint Pl
 | Sprint #3 | |
 |---|---|
 | **Sprint Planning Background** | |
-| **Date** | |
-| **Time** | |
-| **Location** | |
-| **Prepared By** | |
-| **Attendees (to planning meeting)** | |
-| **Sprint 2 Review Summary** | |
-| **Sprint 2 Retrospective Summary** | |
+| **Date** | 2026-11-29 |
+| **Time** | 12:13 PM |
+| **Location** | Reunión virtual mediante Google Meet |
+| **Prepared By** | Riveros Vera, Jennifer Yamilet |
+| **Attendees (to planning meeting)** | Orellana Rodriguez, Mel Andree / Berrospi Marin, Angel Guillermo / Arroyo Gonzales, Emily Juliette / Riveros Vera, Jennifer Yamilet / Quintanilla Pozo, Gonzalo Samuel |
+| **Sprint 2 Review Summary** | En el Sprint 2 se publicaron y gestionaron las parcelas del agricultor, el catálogo y el detalle del comerciante, el financiamiento y la revisión de evidencias. La aplicación Flutter avanzó en perfiles, navegación, pagos y evidencias. La revisión del informe dejó observaciones que esta planificación incorpora. |
+| **Sprint 2 Retrospective Summary** | La revisión pidió describir una sola arquitectura, el monolito modular en .NET 8, sin microservicios ni JpaRepository, y alinear los diagramas con los componentes reales. Cada funcionalidad debe indicar si usa almacenamiento local, Fake API o el backend principal, con su endpoint y método HTTP. En financiamiento y Escrow hay que aclarar si los estados se simulan o si existe una integración de prueba. En Flutter se debe separar lo implementado, probado, revisado e integrado; WI-29 y WI-30 siguen en revisión. Las recomendaciones deben coincidir con lo ya registrado, como la recuperación de contraseña y la sincronización sin conexión, y precisar lo pendiente en cada plataforma. También se corrigen la cronología del Sprint 2, los tiempos del video de validación, la justificación de los entrevistados, la escala de evaluación, las metas de las hipótesis, las fuentes de INEI y SENAMHI, las referencias que el PDF muestra sin procesar y el nombre de la entrega en la portada. |
 | **Sprint Goal & User Stories** | |
-| **Sprint 3 Goal** | |
-| **Sprint 3 Velocity** | |
-| **Sum of Story Points** | |
+| **Sprint 3 Goal** | **Our focus is on** aligning the Flutter flows with the Kotlin application and correcting the report so the architecture, data sources, financing, validation and recommendations match the implementation.<br><br>**We believe it delivers** the same visit, funding, evidence, incident and account-recovery behavior on Flutter, and a report that states what is implemented, simulated or still pending.<br><br>**This will be confirmed when** those Flutter screens follow the Kotlin flow and each documented function names its data source, HTTP method and endpoint. |
 
 ### 4.2.3.2. Aspect Leaders and Collaborators
 
