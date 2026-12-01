@@ -181,6 +181,10 @@ Para AV2, el equipo coordinó la actualización del informe mediante ramas y com
 
 <p align="center"><img src="assets/images/chapter01/muyu-report-commits.png" alt="Commits del repositorio muyu-report" width="850"/></p>
 
+Para TB2, el equipo integró en `develop` el Sprint 3, las correcciones de la retroalimentación de AV2, las entrevistas de validación, la evidencia de pruebas y de ejecución, y las secciones finales del informe mediante ramas y pull requests por tema. La captura siguiente muestra los commits de cada integrante en el repositorio `muyu-report` hasta el 1 de diciembre de 2026.
+
+<p align="center"><img src="assets/images/chapter01/muyu-report-contributors-tb2.png" alt="GitHub Contributors del repositorio muyu-report al cierre de TB2" width="850"/></p>
+
 
 
 
