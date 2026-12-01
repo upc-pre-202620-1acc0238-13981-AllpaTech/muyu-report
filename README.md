@@ -722,13 +722,16 @@ La numeración de figuras y tablas inicia en el Capítulo I y abarca el contenid
 - [Figura 235](#figura-235) — Registro de evidencia del hito de Siembra
 - [Figura 236](#figura-236) — Paso de foto del reporte de incidencia
 - [Figura 237](#figura-237) — PIN de seguridad en la recuperación de contraseña
-- [Figura 238](#figura-238) — Botón Publicar en Mis parcelas
-- [Figura 239](#figura-239) — Formulario de ubicación de la parcela
-- [Figura 240](#figura-240) — Pantalla Cuenta bancaria con billeteras digitales
-- [Figura 241](#figura-241) — Pantalla de financiamiento
-- [Figura 242](#figura-242) — Video App Validation
-- [Figura 243](#figura-243) — Video About the product
-- [Figura 244](#figura-244) — Video About the team
+- [Figura 238](#figura-238) — Inicio de sesión en el simulador de iPhone
+- [Figura 239](#figura-239) — Registro de cuenta en el simulador de iPhone
+- [Figura 240](#figura-240) — Validación de contraseña y aceptación de términos en el simulador de iPhone
+- [Figura 241](#figura-241) — Botón Publicar en Mis parcelas
+- [Figura 242](#figura-242) — Formulario de ubicación de la parcela
+- [Figura 243](#figura-243) — Pantalla Cuenta bancaria con billeteras digitales
+- [Figura 244](#figura-244) — Pantalla de financiamiento
+- [Figura 245](#figura-245) — Video App Validation
+- [Figura 246](#figura-246) — Video About the product
+- [Figura 247](#figura-247) — Video About the team
 - [Tabla 97.1](#tabla-971) — Testing Commits Evidence
 - [Tabla 98.1](#tabla-981) — Origen de los datos por funcionalidad y plataforma
 ### Tablas
@@ -10622,6 +10625,20 @@ La [Tabla 118](#tabla-118) resume la evidencia de despliegue del Sprint 3.
 | `AllpaTech/muyu-backend` | `main` | API REST en .NET desplegada en Railway (`https://muyu-backend-production.up.railway.app/api/v1/`) | `/health` responde 200. |
 | `AllpaTech/Landing-page` | `main` | Landing Page desplegada en Netlify (`https://allpatech.netlify.app`) | La página responde 200. |
 
+La compilación iOS se ejecutó en el simulador de iPhone. Las Figuras [238](#figura-238) a [240](#figura-240) muestran el inicio de sesión y el registro de una cuenta de prueba en la aplicación Flutter sobre iOS, con la misma interfaz que en Android.
+
+<p id="figura-238"><strong>Figura 238.</strong> Inicio de sesión en el simulador de iPhone</p>
+
+<p align="center"><img src="assets/images/chapter04/sprint-3/execution/ios-iniciar-sesion.jpg" alt="Inicio de sesión en el simulador de iPhone" width="260"/></p>
+
+<p id="figura-239"><strong>Figura 239.</strong> Registro de cuenta en el simulador de iPhone</p>
+
+<p align="center"><img src="assets/images/chapter04/sprint-3/execution/ios-crear-cuenta.jpg" alt="Registro de cuenta en el simulador de iPhone" width="260"/></p>
+
+<p id="figura-240"><strong>Figura 240.</strong> Validación de contraseña y aceptación de términos en el simulador de iPhone</p>
+
+<p align="center"><img src="assets/images/chapter04/sprint-3/execution/ios-crear-cuenta-terminos.jpg" alt="Validación de contraseña y aceptación de términos en el simulador de iPhone" width="260"/></p>
+
 Los repositorios del proyecto pueden consultarse directamente en los siguientes enlaces:
 
 - Aplicación móvil en Kotlin: [AllpaTech/muyu-app](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/muyu-app)
@@ -10954,9 +10971,9 @@ Heurística violada: Information Architecture - Is it findable?
 
 Cuando se le pidió publicar una parcela, la usuaria buscó primero la opción en su perfil. El botón Publicar se encuentra en la cabecera de Mis parcelas, pero su tamaño y contraste no lo destacan frente al resto de la pantalla.
 
-La [Figura 238](#figura-238) muestra la pantalla Mis parcelas con el botón Publicar.
+La [Figura 241](#figura-241) muestra la pantalla Mis parcelas con el botón Publicar.
 
-<p id="figura-238"><strong>Figura 238.</strong> Botón Publicar en Mis parcelas</p>
+<p id="figura-241"><strong>Figura 241.</strong> Botón Publicar en Mis parcelas</p>
 
 <p align="center"><img src="assets/images/chapter04/validation/heuristica-01-publicar.jpg" alt="Pantalla Mis parcelas con el botón Publicar" width="300"/></p>
 
@@ -10973,9 +10990,9 @@ Heurística violada: Usabilidad - Coincidencia entre el sistema y el mundo real
 
 La parcela de la usuaria se encuentra en el distrito de Camporredondo, provincia de Luya. Como la prueba se hizo en un emulador, el formulario tomó la ubicación del dispositivo (provincia y distrito de Chachapoyas) y el distrito real tuvo que escribirse en la dirección de referencia. La usuaria señaló que faltaría poder especificar más provincias.
 
-La [Figura 239](#figura-239) muestra el formulario de ubicación de la parcela.
+La [Figura 242](#figura-242) muestra el formulario de ubicación de la parcela.
 
-<p id="figura-239"><strong>Figura 239.</strong> Formulario de ubicación de la parcela</p>
+<p id="figura-242"><strong>Figura 242.</strong> Formulario de ubicación de la parcela</p>
 
 <p align="center"><img src="assets/images/chapter04/validation/heuristica-02-ubicacion.jpg" alt="Formulario de ubicación de la parcela" width="300"/></p>
 
@@ -10992,9 +11009,9 @@ Heurística violada: Usabilidad - Coincidencia entre el sistema y el mundo real
 
 La usuaria indicó que Yape y Plin no le parecen adecuados para recibir los desembolsos porque tienen un límite por transferencia y que prefiere una cuenta bancaria. En la pantalla Cuenta bancaria, las billeteras digitales tienen el mismo peso visual que la cuenta.
 
-La [Figura 240](#figura-240) muestra la pantalla Cuenta bancaria.
+La [Figura 243](#figura-243) muestra la pantalla Cuenta bancaria.
 
-<p id="figura-240"><strong>Figura 240.</strong> Pantalla Cuenta bancaria con billeteras digitales</p>
+<p id="figura-243"><strong>Figura 243.</strong> Pantalla Cuenta bancaria con billeteras digitales</p>
 
 <p align="center"><img src="assets/images/chapter04/validation/heuristica-04-cuenta-bancaria.jpg" alt="Pantalla Cuenta bancaria con Yape y Plin" width="300"/></p>
 
@@ -11013,9 +11030,9 @@ Después de ingresar como comerciante y revisar el financiamiento de una parcela
 
 La pantalla permite completar el financiamiento, pero no presenta un resumen de la distribución del dinero por hitos. Esta información es necesaria para que el comerciante tome una decisión informada antes de una compra anticipada.
 
-La [Figura 241](#figura-241) muestra la pantalla de financiamiento de una parcela.
+La [Figura 244](#figura-244) muestra la pantalla de financiamiento de una parcela.
 
-<p id="figura-241"><strong>Figura 241.</strong> Pantalla de financiamiento</p>
+<p id="figura-244"><strong>Figura 244.</strong> Pantalla de financiamiento</p>
 
 <p align="center"><img src="assets/images/chapter04/validation/heuristica-05-fund-plot.png" alt="Pantalla de financiamiento de una parcela" width="300"/></p>
 
@@ -11128,9 +11145,9 @@ Mantener el selector de tipo de cultivo y añadir un campo opcional «Variedad»
 
 Este video reúne las cuatro entrevistas de validación descritas en la sección [4.3. Validation Interviews](#43-validation-interviews): Lili Vera Vela, del segmento Agricultor (00:00 - 04:30); Adrián Reyna (04:30 - 10:30) y Ayrton Damian Inga (10:30 - 16:00), del segmento Comerciante; y Yoselin Almerco, del segmento Agricultor (16:00 - 24:30). En todas ellas el entrevistado aparece en cámara. En cada tramo se observa el uso de la Landing Page y de la aplicación móvil Muyu, y las observaciones de los entrevistados sustentan la evaluación según heurísticas de la sección 4.3.3.
 
-La [Figura 242](#figura-242) muestra la portada del video de validación de la aplicación.
+La [Figura 245](#figura-245) muestra la portada del video de validación de la aplicación.
 
-<p id="figura-242"><strong>Figura 242.</strong> Video App Validation</p>
+<p id="figura-245"><strong>Figura 245.</strong> Video App Validation</p>
 
 <p align="center">
   <a href="https://1drv.ms/v/c/083af2ec73c53b69/IQASa8EduxmTSLRTKY7GfBcfAS3o22Cah6HZqQU5IWqUT1Y?e=CZP88i">
@@ -11145,9 +11162,9 @@ Duración: 24:30
 
 Este video promocional presenta Muyu en poco más de un minuto. Resume el modelo de negocio, que conecta a agricultores y comerciantes mediante acuerdos de producción por hitos, explica que los fondos permanecen en Escrow hasta que se verifica el avance con evidencias con GPS y hora, y muestra escenas de la aplicación móvil y de la Landing Page. Termina con la invitación a descargar la aplicación desde la Landing Page.
 
-La [Figura 243](#figura-243) muestra la portada del video About the product.
+La [Figura 246](#figura-246) muestra la portada del video About the product.
 
-<p id="figura-243"><strong>Figura 243.</strong> Video About the product</p>
+<p id="figura-246"><strong>Figura 246.</strong> Video About the product</p>
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1ccmfcCLATUGSs0QEagjixJ9FvvpDmQIp/view?usp=sharing">
@@ -11182,9 +11199,9 @@ La [Tabla 109](#tabla-109) presenta la pauta de secuencias de contenido del vide
 
 Este video resume el proceso de trabajo del equipo AllpaTech durante el desarrollo de Muyu. Muestra la organización con Scrum y Trello, las reuniones virtuales, las entrevistas con agricultores y comerciantes, el diseño centrado en el usuario, el desarrollo con GitHub, un fragmento de la entrevista de validación y la retrospectiva del equipo, con narración en voz en off. Al final, cada integrante presenta ante cámara las actividades que realizó, cómo contribuyó al logro del student outcome y las competencias que desarrolló.
 
-La [Figura 244](#figura-244) muestra un cuadro representativo del video About the team.
+La [Figura 247](#figura-247) muestra un cuadro representativo del video About the team.
 
-<p id="figura-244"><strong>Figura 244.</strong> Video About the team</p>
+<p id="figura-247"><strong>Figura 247.</strong> Video About the team</p>
 
 <p align="center">
   <a href="https://1drv.ms/v/c/083af2ec73c53b69/IQA9eCfQtyv-SYgs7xCf50DWAZtqoDBKBfOuV-n0ym0zRmI?e=eVXsxO">
