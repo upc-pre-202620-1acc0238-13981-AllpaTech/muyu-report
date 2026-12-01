@@ -10470,7 +10470,7 @@ Los commits del 29 de noviembre de 2026 en el repositorio `AllpaTech/Muyu-app-fl
 
 ### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-El Testing Suite del Sprint 3 comprende las pruebas unitarias y de widgets de la aplicación Flutter que se ajustaron junto con los cambios del 29 de noviembre de 2026. Las 92 pruebas de la suite se aprueban sobre la rama `develop` con `flutter test`. Las respuestas del backend se simulan en las pruebas, por lo que no verifican la integración con un backend real. La [Tabla 115](#tabla-115) relaciona cada prueba con su user story.
+El Testing Suite del Sprint 3 comprende las pruebas unitarias y de widgets de la aplicación Flutter que se ajustaron junto con los cambios del 29 de noviembre de 2026. Las 95 pruebas de la suite se aprueban sobre la rama `develop` con `flutter test`. Las respuestas del backend se simulan en las pruebas, por lo que no verifican la integración con un backend real. La [Tabla 115](#tabla-115) relaciona cada prueba con su user story.
 
 <p id="tabla-115"><strong>Tabla 115.</strong> Testing Suite Evidence for Sprint Review</p>
 
@@ -10485,10 +10485,10 @@ El Testing Suite del Sprint 3 comprende las pruebas unitarias y de widgets de la
 | WT3-06 | US10 | Flutter Unit and Widget Tests | Revisar la evidencia como comerciante y aprobarla con la opción de aprobar y liberar el pago. | El hito se aprueba y se muestra el monto liberado. | `milestone_evidence_test.dart`: pruebas aprobadas | Passed |
 | UT3-02 | US16 | Flutter Unit and Widget Tests | Redirigir a un usuario con sesión iniciada que aún no eligió rol. | Desde el login pasa a la pantalla de carga y esta no redirige de nuevo. | `app_router_test.dart`: pruebas aprobadas | Passed |
 | WT3-07 | Soporte (incidencias) | Flutter Unit and Widget Tests | Enviar un reporte de incidencia pasando por el paso de foto. | El reporte llega al backend y, si no hay conexión, la pantalla avisa y sigue abierta. | `support_test.dart`: pruebas aprobadas | Passed |
-| WT3-08 | US05 | Flutter Unit and Widget Tests | Financiar una parcela con Yape ingresando el código de aprobación de 6 dígitos. | La confirmación exige el código cuando el método de pago es Yape. | No se implementó una prueba automatizada para este flujo | Pending |
-| WT3-09 | US17 | Flutter Unit and Widget Tests | Recuperar la contraseña con el PIN de seguridad y luego la nueva contraseña. | La recuperación avanza paso a paso y solo cambia la contraseña con el PIN correcto. | No se implementó una prueba automatizada para este flujo | Pending |
+| WT3-08 | US05 | Flutter Unit and Widget Tests | Financiar una parcela con Yape ingresando el código de aprobación de 6 dígitos. | La confirmación exige el código cuando el método de pago es Yape y solo acepta 6 dígitos. | `home_and_catalog_test.dart`: prueba aprobada | Passed |
+| WT3-09 | US17 | Flutter Unit and Widget Tests | Recuperar la contraseña con el correo de la cuenta, el PIN de seguridad y la nueva contraseña. | La recuperación avanza paso a paso, exige un correo válido y los 4 dígitos del PIN, y verifica que la nueva contraseña coincida con su confirmación. | `password_recovery_test.dart`: pruebas aprobadas | Passed |
 
-La [Tabla 116](#tabla-116) registra los commits del Sprint 3 que modificaron archivos de prueba. En ellos las pruebas se actualizaron junto con la funcionalidad, por lo que ninguno usa el prefijo `test`.
+La [Tabla 116](#tabla-116) registra los commits del Sprint 3 que modificaron archivos de prueba. En la mayoría las pruebas se actualizaron junto con la funcionalidad; el último commit agrega las pruebas del código de aprobación de Yape y de la recuperación de contraseña.
 
 <p id="tabla-116"><strong>Tabla 116.</strong> Testing Commits Evidence</p>
 
@@ -10500,6 +10500,7 @@ La [Tabla 116](#tabla-116) registra los commits del Sprint 3 que modificaron arc
 | `AllpaTech/Muyu-app-flutter` | `develop` | [`3ddfbd1`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/3ddfbd105884ea02e05e57ac0cf8b9d52d94405b) | `feat(user-management): show loading after login and reorder onboarding` | Open the loading screen only after login, as Kotlin does, instead of after choosing a role or finishing onboarding. Farmers now see the onboarding before choosing a role, and the first page has no back button. | 29/11/2026 |
 | `AllpaTech/Muyu-app-flutter` | `develop` | [`fedf8b4`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/fedf8b4c4792dc31c2625610439b33d6a753e2ec) | `feat(labor-execution): match farmer evidence screens with Kotlin` | Record evidence through select-milestone, photo-first GPS, cycle milestone art, and a dedicated extension request instead of per-row send forms. | 29/11/2026 |
 | `AllpaTech/Muyu-app-flutter` | `develop` | [`0831ae9`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/0831ae9749ce815e302369c270a014dda4c780a2) | `feat(plot-financing): keep funded plots funded on the farmer device` | Cache merchant funding locally so the farmer list matches Kotlin when the backend ignores an owner-status update. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`5ee0b27`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/5ee0b27481945ee410eb3d729d57eafe583289af) | `test(user-management): cover Yape approval code and PIN password recovery` | Fund a plot with the wallet method and check the 6-digit code gates the confirmation, and walk the password recovery through email, safety PIN and new password. | 01/12/2026 |
 
 ### 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -10531,7 +10532,7 @@ La [Tabla 118](#tabla-118) resume la evidencia de despliegue del Sprint 3.
 | Repository | Branch | Deployment or Build Artifact | Verification |
 |---|---|---|---|
 | `AllpaTech/Muyu-app-flutter` | `develop` | APK de depuración de la aplicación Flutter (`app-debug.apk`) | `flutter build apk --debug` exitoso (tarea `assembleDebug`). |
-| `AllpaTech/Muyu-app-flutter` | `develop` | Versión multiplataforma en Flutter conectada al backend | `flutter analyze` sin errores, con 2 avisos informativos, y 92 pruebas automatizadas aprobadas. |
+| `AllpaTech/Muyu-app-flutter` | `develop` | Versión multiplataforma en Flutter conectada al backend | `flutter analyze` sin errores, con 2 avisos informativos, y 95 pruebas automatizadas aprobadas. |
 | `AllpaTech/muyu-backend` | `main` | API REST en .NET desplegada en Railway (`https://muyu-backend-production.up.railway.app/api/v1/`) | `/health` responde 200. |
 | `AllpaTech/Landing-page` | `main` | Landing Page desplegada en Netlify (`https://allpatech.netlify.app`) | La página responde 200. |
 
@@ -11207,7 +11208,7 @@ Este anexo contiene el video correspondiente a la presentación de la entrega TB
 | Landing Page pública | [allpatech.netlify.app](https://allpatech.netlify.app) | Disponible |
 | Backend público y documentación | [Railway API](https://muyu-backend-production.up.railway.app) y Swagger/OpenAPI | Disponible |
 | Integración móvil con backend | Tabla 98.1 y contratos de la Tabla 117 | Integrada en los flujos documentados |
-| Suite Flutter completa | `flutter test` sobre `develop`: 92 pruebas aprobadas | Aprobada |
+| Suite Flutter completa | `flutter test` sobre `develop`: 95 pruebas aprobadas | Aprobada |
 | Aplicación distribuida | APK de depuración generado desde `develop`; enlace de Firebase App Distribution | Distribución pendiente de incorporar |
 | Video final de validación | [Video App Validation](#video-app-validation) con las cuatro entrevistas en cámara | Disponible |
 | Video About the product | [Video About the product](#video-about-the-product) | Disponible e incrustado en Landing Page |
