@@ -454,6 +454,7 @@ Cada plan plantea dos metas posteriores a la graduación: una para mantener la a
       * [4.2.3.7. Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review)
       * [4.2.3.8. Software Deployment Evidence for Sprint Review](#4238-software-deployment-evidence-for-sprint-review)
       * [4.2.3.9. Team Collaboration Insights during Sprint](#4239-team-collaboration-insights-during-sprint)
+    * [4.2.4. Feature de aprendizaje autónomo](#424-feature-de-aprendizaje-autónomo)
   * [4.3. Validation Interviews](#43-validation-interviews)
     * [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
     * [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
@@ -961,6 +962,14 @@ La falta de información organizada puede generar consultas adicionales, demoras
 Según el INEI (2025), durante el segundo trimestre de ese año, solo el 23,6 % de los hogares rurales tenía acceso a Internet. Este dato evidencia una diferencia de acceso digital que debe considerarse al diseñar una aplicación dirigida al entorno rural.
 
 Asimismo, el SENAMHI (2010) señala que la helada, dependiendo de su intensidad, duración y fase fenológica del cultivo, puede provocar graves daños a la agricultura. Por esta razón, una advertencia recibida fuera de tiempo reduce la posibilidad de evaluar medidas oportunas.
+
+##### Evidencia científica reciente
+
+Para sustentar la propuesta se revisaron cuatro artículos publicados en 2025 y 2026 en revistas indexadas en Scopus: dos sobre el dominio agrícola y dos sobre técnicas de desarrollo de aplicaciones móviles.
+
+En el dominio agrícola, Yang et al. (2026) analizaron a 1 370 productores de uva de la provincia de Liaoning, en China, y encontraron que el empoderamiento digital aumenta la participación de los agricultores en la agricultura por contrato, en parte porque amplía sus redes sociales y su disposición a innovar; el efecto fue mayor en los productores de mayor escala. Este resultado respalda que Muyu formalice desde el teléfono el acuerdo entre agricultor y comerciante, y advierte que los pequeños productores pueden necesitar acompañamiento adicional. Por su parte, Petrillo et al. (2025) proponen una aplicación móvil para la trazabilidad de la cadena de suministro del café que combina blockchain, RFID y códigos de barras, y reportan mejoras en la transparencia y en la toma de decisiones. Muyu aplica el mismo principio de trazabilidad con evidencias de cada hito que registran foto, fecha, hora y ubicación GPS.
+
+En las técnicas de desarrollo móvil, Jošt y Taneski (2025) comparan los frameworks multiplataforma vigentes a partir de encuestas a desarrolladores, datos de comunidades y ofertas laborales, y analizan las fortalezas, debilidades y tendencias de Flutter y React Native. Este análisis sustenta el uso de Flutter para la versión multiplataforma de Muyu junto con la aplicación nativa en Kotlin. Amouzadeh et al. (2025), en una revisión sistemática de 132 estudios sobre aplicaciones móviles para adultos mayores, identifican como elementos clave la navegación simplificada, los textos y áreas táctiles grandes, la interacción por voz y las interfaces tolerantes a errores, y destacan el valor del diseño participativo. Estas recomendaciones orientan el diseño de Muyu para los agricultores con menor familiaridad digital, como los productores de mayor edad del segmento.
 
 ---
 ### 1.2.2. Lean UX Process
@@ -10623,6 +10632,22 @@ La [Tabla 119](#tabla-119) resume las contribuciones de la iteración.
 | Riveros Vera, Jennifer Yamilet | Correcciones del Home, My Plots, sincronización, traducción de estados y visualización de imágenes procedentes del backend. |
 | Quintanilla Pozo, Gonzalo Samuel | Integración inicial de detalle de parcelas y financiamiento en Flutter; revisión de arquitectura, integración backend, alcance de escrow, trazabilidad de Sprint 3 y correcciones TB2 del informe. |
 
+### 4.2.4. Feature de aprendizaje autónomo
+
+El feature de aprendizaje autónomo de Muyu es la **ubicación de la parcela en un mapa de OpenStreetMap** a partir del GPS del teléfono, con el llenado automático de la región, la provincia y el distrito. El curso no abordó mapas ni servicios de geocodificación, por lo que el equipo investigó, evaluó e integró estas tecnologías por su cuenta en la aplicación Kotlin y en la aplicación Flutter.
+
+**Necesidad.** Los comerciantes necesitan confirmar dónde está la parcela antes de financiarla o solicitar una visita, y los agricultores necesitan registrar su ubicación sin escribir coordenadas. La ubicación también se usa para verificar que las evidencias de cada hito se tomen dentro de la parcela.
+
+**Alternativas evaluadas.**
+
+- *Google Maps SDK*: ofrece mapas interactivos, pero exige crear una clave de API asociada a una cuenta de facturación, lo que no correspondía a un prototipo académico.
+- *Teselas de OpenStreetMap cargadas directamente* (por ejemplo, con flutter_map u osmdroid): no requieren clave, pero la política de uso de los servidores de teselas de OpenStreetMap restringe su uso intensivo desde aplicaciones, y en las pruebas las teselas no se mostraron.
+- *Mapa embebido de OpenStreetMap en un WebView* (`openstreetmap.org/export/embed.html` con un marcador): no requiere clave, respeta la política de uso y funciona igual en Kotlin y en Flutter. Fue la opción elegida.
+
+**Integración.** En Kotlin, `PlotLocationMap` muestra el mapa en un `WebView` de Android dentro de Jetpack Compose. En Flutter, `plot_location_map.dart` usa los paquetes `webview_flutter` y `webview_flutter_android`, obtiene la posición con `geolocator` y completa la región, la provincia y el distrito con el servicio de geocodificación inversa de Open-Meteo y, si este no responde, con Nominatim de OpenStreetMap, enviando un `User-Agent` propio como exige su política de uso. El mapa aparece en el paso 2 de la publicación de la parcela ([Figura 230](#figura-230)), en el detalle de la parcela y en la revisión de evidencias del comerciante.
+
+**Proceso de aprendizaje.** El equipo revisó la documentación de OpenStreetMap sobre la exportación embebida y las políticas de uso de las teselas y de Nominatim, la documentación de los paquetes `webview_flutter` y `geolocator`, y la API de geocodificación de Open-Meteo. Primero se intentó cargar las teselas directamente; al comprobar que no se mostraban, se cambió al mapa embebido, que ya funcionaba en Kotlin, para mantener el mismo comportamiento en ambas plataformas. Este cambio se registró en el commit `aec478a` del repositorio `Muyu-app-flutter` (29/11/2026).
+
 ## 4.3. Validation Interviews
 
 En esta sección se registran las entrevistas de validación realizadas en los Sprints 2 y 3 con usuarios de los segmentos Agricultor y Comerciante. El objetivo es comprobar si los flujos implementados en la Landing Page y en la aplicación móvil Muyu se entienden y responden a las necesidades identificadas durante el Needfinding.
@@ -10719,6 +10744,8 @@ La [Tabla 102](#tabla-102) presenta las tareas que se indican al comerciante y e
 ### 4.3.2. Registro de Entrevistas
 
 Se realizaron cuatro entrevistas de validación con el participante visible en cámara: dos del segmento Agricultor y dos del segmento Comerciante. Cada registro incluye los datos del entrevistado, una captura del video, la fecha, el tramo que ocupa en el video de validación y su enlace, y un resumen de sus principales apreciaciones sobre las tareas asignadas. En las sesiones del Sprint 3 la pantalla del celular se transmitió desde un dispositivo aparte, por lo que en la grabación el entrevistado aparece en un recuadro lateral.
+
+Los participantes se seleccionaron de forma intencional con cuatro criterios: pertenecer al segmento y al rango de edad de 20 a 60 años, tener experiencia real en la actividad que Muyu apoya, poder participar por videollamada con la cámara encendida y aportar perfiles distintos entre sí. En el segmento Agricultor, Lili Vera Vela (52 años) produce café en Camporredondo, Amazonas, ya había participado en el Needfinding y conoce las limitaciones de señal de una zona rural; Yoselin Almerco (30 años) cultiva papa blanca en Pasco, lo que permitió contrastar a una productora más joven, de otra región y otro cultivo. En el segmento Comerciante, Adrián Reyna (27 años) administra el restaurante Don Lomo en Santiago de Surco y compra papa e insumos para la cocina, y Ayrton Damian Inga (25 años), de San Juan de Lurigancho, tiene experiencia en la compra de papa y café a pequeños agricultores. Así, cada segmento cuenta con dos participantes con experiencia comprobable y contextos diferentes.
 
 La [Tabla 103](#tabla-103) presenta el registro de la entrevista de validación con la agricultora Lili Vera Vela, quien también participó en las entrevistas de Needfinding. La parte del registro de la cuenta se omitió del video para proteger sus datos personales, y su teléfono y correo aparecen difuminados.
 
@@ -11189,13 +11216,21 @@ Las referencias se organizan según las categorías del Anexo G del enunciado.
 
 Instituto Nacional de Estadística e Informática. (2025). *Estadísticas de las tecnologías de información y comunicación en los hogares: II trimestre 2025* (Informe técnico). https://www.inei.gob.pe/media/MenuRecursivo/boletines/informetecnico_tics_iit25.pdf
 
+Petrillo, A., Rehman, M., & De Felice, F. (2025). Optimizing coffee supply chain transparency and traceability through mobile application. *European Journal of Innovation Management, 28*(11), 267–300. https://doi.org/10.1108/EJIM-01-2025-0088
+
 Servicio Nacional de Meteorología e Hidrología del Perú y Organización de las Naciones Unidas para la Agricultura y la Alimentación. (2010). *Atlas de heladas del Perú*. SENAMHI. https://web2.senamhi.gob.pe/load/file/01404SENA-1.pdf
 
+Yang, X., Liu, J., Zhang, R., Gu, L., & Jing, Z. (2026). Study on the pathways and mechanisms of digital empowerment driving farmers' participation decisions in contract farming. *Frontiers in Sustainable Food Systems, 9*, Artículo 1724881. https://doi.org/10.3389/fsufs.2025.1724881
+
 ## Métodos y técnicas de ingeniería de software
+
+Amouzadeh, E., Dianat, I., Faradmal, J., & Babamiri, M. (2025). Optimizing mobile app design for older adults: Systematic review of age-friendly design. *Aging Clinical and Experimental Research, 37*(1), Artículo 248. https://doi.org/10.1007/s40520-025-03157-7
 
 Evans, E. (2003). *Domain-driven design: Tackling complexity in the heart of software*. Addison-Wesley.
 
 Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3.ª ed.). O'Reilly Media.
+
+Jošt, G., & Taneski, V. (2025). State-of-the-art cross-platform mobile application development frameworks: A comparative study of market and developer trends. *Informatics, 12*(2), Artículo 45. https://doi.org/10.3390/informatics12020045
 
 Schwaber, K., & Sutherland, J. (2020). *La Guía Scrum*. https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Spanish-Latin-South-American.pdf
 
