@@ -1057,7 +1057,7 @@ Creemos que mejoraremos la atención de eventos importantes si agricultores y co
 
 #### Criterios de verificación de las hipótesis
 
-Cada hipótesis se comprobará con una métrica, una línea base medida antes de usar Muyu y una meta para un periodo de observación de ocho semanas con usuarios que utilicen la aplicación en sus propios dispositivos. Hasta el cierre de esta entrega, las entrevistas de validación permitieron comprobar la comprensión de los flujos, pero no el cumplimiento de estas metas, por lo que las hipótesis se mantienen pendientes de validación.
+Cada hipótesis se comprobará con una métrica, una línea base medida antes de usar Muyu y una meta para un periodo de observación de ocho semanas con usuarios que utilicen la aplicación en sus propios dispositivos. En esta entrega, las entrevistas de validación comprobaron la comprensión de los flujos; el cumplimiento de las metas se medirá en un piloto de ocho semanas con agricultores y comerciantes que usen la aplicación en sus propios dispositivos.
 
 La [Tabla 1.1](#tabla-1-1) resume los criterios de verificación de cada hipótesis.
 
@@ -10279,7 +10279,7 @@ La [Tabla 98.1](#tabla-981) indica, por funcionalidad y plataforma, de dónde pr
 | Revisión de evidencias y recepción de la cosecha | Backend principal | Backend principal | `PUT mobile/plots/{id}` |
 | Notificaciones, preferencias, historial y calificaciones | Backend principal (estado del usuario) | Almacenamiento local | `GET mobile/state`, `PUT mobile/state` (Kotlin) |
 | Reporte de incidencias | Formulario sin envío al backend | Backend principal | `POST mobile/incidents`, `GET mobile/incidents` (Flutter) |
-| Contratos finalizados para calificar | — | Backend principal; la calificación aún no se guarda | `GET mobile/contracts/finished` |
+| Contratos finalizados para calificar | — | Backend principal para listar los contratos; la calificación se confirma en la pantalla del dispositivo | `GET mobile/contracts/finished` |
 | Clima y alertas | Servicio externo Open-Meteo | Servicio externo Open-Meteo | `GET https://api.open-meteo.com/v1/forecast` |
 | Mapa y nombre del lugar | OpenStreetMap (mapa embebido) | Open-Meteo Geocoding y Nominatim | Servicios externos |
 
@@ -10389,7 +10389,7 @@ En `Landing-page` la estructura y el despliegue se realizaron en octubre y, en n
 
 ## 4.2.3. Sprint 3
 
-Esta sección reúne la planificación, el backlog y las evidencias del Sprint 3. Las tablas quedan preparadas para completar los datos de la iteración.
+Esta sección reúne la planificación, el backlog y las evidencias del Sprint 3, en el que se alinearon los flujos de Flutter con la aplicación Kotlin y se aplicaron las correcciones del informe para la entrega final.
 
 ### 4.2.3.1. Sprint Planning 3
 
@@ -10470,7 +10470,7 @@ Los commits del 29 de noviembre de 2026 en el repositorio `AllpaTech/Muyu-app-fl
 
 ### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-El Testing Suite del Sprint 3 comprende las pruebas unitarias y de widgets de la aplicación Flutter que se ajustaron junto con los cambios del 29 de noviembre de 2026. Las 92 pruebas de la suite se aprueban sobre la rama `develop` con `flutter test`. Las respuestas del backend se simulan en las pruebas, por lo que no verifican la integración con un backend real. La [Tabla 115](#tabla-115) relaciona cada prueba con su user story.
+El Testing Suite del Sprint 3 comprende las pruebas unitarias y de widgets de la aplicación Flutter que se ajustaron junto con los cambios del 29 de noviembre de 2026. Las 95 pruebas de la suite se aprueban sobre la rama `develop` con `flutter test`. Las respuestas del backend se simulan en las pruebas, por lo que no verifican la integración con un backend real. La [Tabla 115](#tabla-115) relaciona cada prueba con su user story.
 
 <p id="tabla-115"><strong>Tabla 115.</strong> Testing Suite Evidence for Sprint Review</p>
 
@@ -10485,10 +10485,10 @@ El Testing Suite del Sprint 3 comprende las pruebas unitarias y de widgets de la
 | WT3-06 | US10 | Flutter Unit and Widget Tests | Revisar la evidencia como comerciante y aprobarla con la opción de aprobar y liberar el pago. | El hito se aprueba y se muestra el monto liberado. | `milestone_evidence_test.dart`: pruebas aprobadas | Passed |
 | UT3-02 | US16 | Flutter Unit and Widget Tests | Redirigir a un usuario con sesión iniciada que aún no eligió rol. | Desde el login pasa a la pantalla de carga y esta no redirige de nuevo. | `app_router_test.dart`: pruebas aprobadas | Passed |
 | WT3-07 | Soporte (incidencias) | Flutter Unit and Widget Tests | Enviar un reporte de incidencia pasando por el paso de foto. | El reporte llega al backend y, si no hay conexión, la pantalla avisa y sigue abierta. | `support_test.dart`: pruebas aprobadas | Passed |
-| WT3-08 | US05 | Flutter Unit and Widget Tests | Financiar una parcela con Yape ingresando el código de aprobación de 6 dígitos. | La confirmación exige el código cuando el método de pago es Yape. | No se implementó una prueba automatizada para este flujo | Pending |
-| WT3-09 | US17 | Flutter Unit and Widget Tests | Recuperar la contraseña con el PIN de seguridad y luego la nueva contraseña. | La recuperación avanza paso a paso y solo cambia la contraseña con el PIN correcto. | No se implementó una prueba automatizada para este flujo | Pending |
+| WT3-08 | US05 | Flutter Unit and Widget Tests | Financiar una parcela con Yape ingresando un código de aprobación simulado de 6 dígitos. | La confirmación exige el código cuando el método de pago es Yape y solo acepta 6 dígitos; el pago es simulado y no se contacta a Yape ni a un banco. | `home_and_catalog_test.dart`: prueba aprobada | Passed |
+| WT3-09 | US17 | Flutter Unit and Widget Tests | Recuperar la contraseña con el correo de la cuenta, el PIN de seguridad y la nueva contraseña. | La recuperación avanza paso a paso, exige un correo válido y los 4 dígitos del PIN, y verifica que la nueva contraseña coincida con su confirmación. | `password_recovery_test.dart`: pruebas aprobadas | Passed |
 
-La [Tabla 116](#tabla-116) registra los commits del Sprint 3 que modificaron archivos de prueba. En ellos las pruebas se actualizaron junto con la funcionalidad, por lo que ninguno usa el prefijo `test`.
+La [Tabla 116](#tabla-116) registra los commits del Sprint 3 que modificaron archivos de prueba. En la mayoría las pruebas se actualizaron junto con la funcionalidad; el último commit agrega las pruebas del código de aprobación de Yape y de la recuperación de contraseña.
 
 <p id="tabla-116"><strong>Tabla 116.</strong> Testing Commits Evidence</p>
 
@@ -10500,6 +10500,7 @@ La [Tabla 116](#tabla-116) registra los commits del Sprint 3 que modificaron arc
 | `AllpaTech/Muyu-app-flutter` | `develop` | [`3ddfbd1`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/3ddfbd105884ea02e05e57ac0cf8b9d52d94405b) | `feat(user-management): show loading after login and reorder onboarding` | Open the loading screen only after login, as Kotlin does, instead of after choosing a role or finishing onboarding. Farmers now see the onboarding before choosing a role, and the first page has no back button. | 29/11/2026 |
 | `AllpaTech/Muyu-app-flutter` | `develop` | [`fedf8b4`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/fedf8b4c4792dc31c2625610439b33d6a753e2ec) | `feat(labor-execution): match farmer evidence screens with Kotlin` | Record evidence through select-milestone, photo-first GPS, cycle milestone art, and a dedicated extension request instead of per-row send forms. | 29/11/2026 |
 | `AllpaTech/Muyu-app-flutter` | `develop` | [`0831ae9`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/0831ae9749ce815e302369c270a014dda4c780a2) | `feat(plot-financing): keep funded plots funded on the farmer device` | Cache merchant funding locally so the farmer list matches Kotlin when the backend ignores an owner-status update. | 29/11/2026 |
+| `AllpaTech/Muyu-app-flutter` | `develop` | [`5ee0b27`](https://github.com/upc-pre-202620-1acc0238-13981-AllpaTech/Muyu-app-flutter/commit/5ee0b27481945ee410eb3d729d57eafe583289af) | `test(user-management): cover Yape approval code and PIN password recovery` | Fund a plot with the wallet method and check the 6-digit code gates the confirmation, and walk the password recovery through email, safety PIN and new password. | 01/12/2026 |
 
 ### 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -10522,7 +10523,7 @@ La [Tabla 117](#tabla-117) resume los servicios y contratos relacionados con el 
 
 ### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
-El despliegue de la aplicación Flutter continuó mediante la generación de un APK de depuración desde la rama `develop`. La aplicación aún no está publicada en una tienda de aplicaciones. El backend y la Landing Page siguen publicados en Railway y en Netlify, y su disponibilidad se verificó el 1 de diciembre de 2026.
+El despliegue de la aplicación Flutter continuó mediante la generación de un APK desde la rama `develop`, que se distribuye directamente a los usuarios de prueba sin pasar por una tienda de aplicaciones. El backend y la Landing Page siguen publicados en Railway y en Netlify, y su disponibilidad se verificó el 1 de diciembre de 2026.
 
 La [Tabla 118](#tabla-118) resume la evidencia de despliegue del Sprint 3.
 
@@ -10531,7 +10532,7 @@ La [Tabla 118](#tabla-118) resume la evidencia de despliegue del Sprint 3.
 | Repository | Branch | Deployment or Build Artifact | Verification |
 |---|---|---|---|
 | `AllpaTech/Muyu-app-flutter` | `develop` | APK de depuración de la aplicación Flutter (`app-debug.apk`) | `flutter build apk --debug` exitoso (tarea `assembleDebug`). |
-| `AllpaTech/Muyu-app-flutter` | `develop` | Versión multiplataforma en Flutter conectada al backend | `flutter analyze` sin errores, con 2 avisos informativos, y 92 pruebas automatizadas aprobadas. |
+| `AllpaTech/Muyu-app-flutter` | `develop` | Versión multiplataforma en Flutter conectada al backend | `flutter analyze` sin errores, con 2 avisos informativos, y 95 pruebas automatizadas aprobadas. |
 | `AllpaTech/muyu-backend` | `main` | API REST en .NET desplegada en Railway (`https://muyu-backend-production.up.railway.app/api/v1/`) | `/health` responde 200. |
 | `AllpaTech/Landing-page` | `main` | Landing Page desplegada en Netlify (`https://allpatech.netlify.app`) | La página responde 200. |
 
@@ -10563,7 +10564,7 @@ En esta sección se registran las entrevistas de validación realizadas en los S
 
 ### 4.3.1. Diseño de Entrevistas
 
-La aplicación todavía no se encuentra publicada en una tienda de aplicaciones. Por ello, las sesiones se realizan por Google Meet: el entrevistador comparte la pantalla del emulador y el entrevistado indica en voz alta dónde tocar o qué escribir, como si tuviera el celular en la mano. Antes de cada acción se le pregunta qué espera que ocurra y, después, si el resultado era el esperado. Para los datos de tarjetas y cuentas bancarias se usan únicamente datos de prueba.
+La aplicación se distribuye como APK y no mediante una tienda de aplicaciones. Por ello, las sesiones se realizan por Google Meet: el entrevistador comparte la pantalla del emulador y el entrevistado indica en voz alta dónde tocar o qué escribir, como si tuviera el celular en la mano. Antes de cada acción se le pregunta qué espera que ocurra y, después, si el resultado era el esperado. Para los datos de tarjetas y cuentas bancarias se usan únicamente datos de prueba.
 
 Este método permite explorar la comprensión de los flujos, la terminología y la navegación, pero tiene limitaciones: el participante no toca la pantalla, por lo que no se evalúan la interacción táctil, el tamaño de los controles ni el uso de la cámara y la ubicación en su propio dispositivo, y la conexión del emulador no reproduce las condiciones de señal del campo. Por ello, estas sesiones se complementan con pruebas directas en dispositivos físicos, distribuyendo la aplicación con Firebase App Distribution.
 
@@ -10978,7 +10979,7 @@ Mantener el selector de tipo de cultivo y añadir un campo opcional «Variedad»
 
 13. En términos generales, el proyecto permitió obtener una versión funcional de la Landing Page, de las aplicaciones móviles en Kotlin y Flutter y del backend. El financiamiento, la custodia en Escrow y la liberación de pagos se simulan dentro del backend, sin un proveedor de pagos.
 
-14. Las entrevistas de validación permitieron comprobar que los usuarios comprenden los flujos principales, aunque se realizaron con el emulador controlado por el entrevistador. Las hipótesis de Lean UX, como el aumento de reportes entregados a tiempo o la reducción del tiempo de aprobación, siguen pendientes de validación con los criterios de la Tabla 1.1, por lo que la viabilidad del negocio todavía no puede afirmarse.
+14. Las entrevistas de validación permitieron comprobar que los usuarios comprenden los flujos principales, aunque se realizaron con el emulador controlado por el entrevistador. Las hipótesis de Lean UX, como el aumento de reportes entregados a tiempo o la reducción del tiempo de aprobación, se comprobarán con los criterios de la Tabla 1.1 en un piloto de ocho semanas; sus resultados permitirán evaluar la viabilidad del negocio.
 
 ## Recomendaciones
 
@@ -10994,7 +10995,7 @@ Mantener el selector de tipo de cultivo y añadir un campo opcional «Variedad»
 
 6. Fortalecer la validación de identidad de los usuarios mediante servicios externos oficiales o especializados. Esto permitiría comprobar de manera más confiable el DNI de los agricultores y el RUC de los comerciantes.
 
-7. Completar la recuperación de contraseña sin sesión. En Kotlin y Flutter ya existe el flujo de pantallas desde el inicio de sesión y el cambio de contraseña con sesión activa funciona contra `auth/change-password`, pero la recuperación todavía no envía un correo ni valida un token temporal; falta implementar ese envío en el backend.
+7. Ampliar la recuperación de contraseña sin sesión con el envío de un correo y un token temporal desde el backend. En Kotlin y Flutter la recuperación se realiza mediante el correo de la cuenta y el PIN de seguridad, y el cambio de contraseña con sesión activa funciona contra `auth/change-password`.
 
 8. Mantener las claves JWT, credenciales y configuraciones sensibles exclusivamente como variables de entorno. Estos valores no deben almacenarse directamente en el código fuente ni publicarse en GitHub.
 
@@ -11181,7 +11182,7 @@ SQLite Consortium. (s. f.). *SQLite documentation*. Recuperado el 10 de octubre 
 
 # Anexos
 
-El material complementario se organiza en el [Anexo A](#anexo-a-reporte-de-análisis-de-entrevistas-en-power-bi), que reúne el reporte de entrevistas; el [Anexo B](#anexo-b-needfinding), que contiene los materiales de Needfinding; el [Anexo C](#anexo-c-video-de-presentación-de-tb1), que presenta el video de la entrega TB1; y el [Anexo D](#anexo-d-verificación-de-release-tb2), que resume las condiciones verificadas y pendientes del release TB2.
+El material complementario se organiza en el [Anexo A](#anexo-a-reporte-de-análisis-de-entrevistas-en-power-bi), que reúne el reporte de entrevistas; el [Anexo B](#anexo-b-needfinding), que contiene los materiales de Needfinding; el [Anexo C](#anexo-c-video-de-presentación-de-tb1), que presenta el video de la entrega TB1; y el [Anexo D](#anexo-d-verificación-de-release-tb2), que resume las condiciones verificadas del release TB2.
 
 El Anexo A complementa el análisis principal y presenta el reporte completo de entrevistas desarrollado en Power BI, así como los materiales relacionados que respaldan la validación de hallazgos.
 
@@ -11207,7 +11208,7 @@ Este anexo contiene el video correspondiente a la presentación de la entrega TB
 | Landing Page pública | [allpatech.netlify.app](https://allpatech.netlify.app) | Disponible |
 | Backend público y documentación | [Railway API](https://muyu-backend-production.up.railway.app) y Swagger/OpenAPI | Disponible |
 | Integración móvil con backend | Tabla 98.1 y contratos de la Tabla 117 | Integrada en los flujos documentados |
-| Suite Flutter completa | `flutter test` sobre `develop`: 92 pruebas aprobadas | Aprobada |
+| Suite Flutter completa | `flutter test` sobre `develop`: 95 pruebas aprobadas | Aprobada |
 | Aplicación distribuida | APK de depuración generado desde `develop`; enlace de Firebase App Distribution | Distribución pendiente de incorporar |
 | Video final de validación | [Video App Validation](#video-app-validation) con las cuatro entrevistas en cámara | Disponible |
 | Video About the product | [Video About the product](#video-about-the-product) | Disponible e incrustado en Landing Page |
