@@ -155,9 +155,8 @@
 | TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Términos y condiciones y Política de privacidad en páginas propias enlazadas desde el footer de la Landing Page. |
 | TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Evidencia científica reciente con cuatro artículos, justificación de los participantes de validación y documentación del feature de aprendizaje autónomo (4.2.4). |
 | TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Actualización de Student Outcome 7 y de Project Report Collaboration Insights con los aportes de TB2. |
-| TB2 | 01-12-2026 | Arroyo Gonzales, Emily Juliette | Revisión y documentación de las pruebas finales de los módulos desarrollados en Flutter: Home y onboarding del agricultor, hitos, pagos para ambos roles, clima, alertas y recuperación de contraseña. |
-| TB2 | 01-12-2026 | Arroyo Gonzales, Emily Juliette | Incorporación de su participación en el Sprint 3 y de su testimonio para el video About the team, con la explicación de sus aportes y de las competencias desarrolladas durante el proyecto. |
-| TB2 | 01-12-2026 | Arroyo Gonzales, Emily Juliette | Actualización del Registro de Versiones y del Student Outcome 7 con sus evidencias de AV2 y TB2 en los criterios de actualización de conocimientos y aprendizaje permanente. |
+| TB2 | 01-12-2026 | Arroyo Gonzales, Emily Juliette | Revisé y documenté las pruebas finales de los módulos que desarrollé en Flutter: Home y onboarding del agricultor, hitos, pagos para ambos roles, clima, alertas y recuperación de contraseña. |
+| TB2 | 01-12-2026 | Arroyo Gonzales, Emily Juliette | Documenté mi participación en el Sprint 3 y preparé mi testimonio para el video About the team, en el que expliqué mis aportes y las competencias que desarrollé durante el proyecto. |
 </div>
 
 ## Project Report Collaboration Insights
