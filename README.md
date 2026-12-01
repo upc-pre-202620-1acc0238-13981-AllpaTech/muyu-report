@@ -10668,7 +10668,7 @@ En esta sección se registran las entrevistas de validación realizadas en los S
 
 La aplicación se distribuye como APK y no mediante una tienda de aplicaciones. Por ello, las sesiones se realizan por Google Meet: el entrevistador comparte la pantalla del emulador y el entrevistado indica en voz alta dónde tocar o qué escribir, como si tuviera el celular en la mano. Antes de cada acción se le pregunta qué espera que ocurra y, después, si el resultado era el esperado. Para los datos de tarjetas y cuentas bancarias se usan únicamente datos de prueba.
 
-Este método permite explorar la comprensión de los flujos, la terminología y la navegación, pero tiene limitaciones: el participante no toca la pantalla, por lo que no se evalúan la interacción táctil, el tamaño de los controles ni el uso de la cámara y la ubicación en su propio dispositivo, y la conexión del emulador no reproduce las condiciones de señal del campo. Por ello, estas sesiones se complementan con pruebas directas en dispositivos físicos, distribuyendo la aplicación con Firebase App Distribution.
+Este método permite explorar la comprensión de los flujos, la terminología y la navegación, pero tiene limitaciones: el participante no toca la pantalla, por lo que no se evalúan la interacción táctil, el tamaño de los controles ni el uso de la cámara y la ubicación en su propio dispositivo, y la conexión del emulador no reproduce las condiciones de señal del campo. Por ello, sus conclusiones se limitan a la comprensión de los flujos y se complementan con las pruebas automatizadas descritas en el Testing Suite.
 
 Cada sesión sigue la misma estructura para ambos segmentos: bienvenida y consentimiento para grabar, preguntas de contexto, tareas en la aplicación, preguntas posteriores a las tareas, escalas de evaluación y cierre.
 
@@ -11321,7 +11321,7 @@ Este anexo contiene el video correspondiente a la presentación de la entrega TB
 | Backend público y documentación | [Railway API](https://muyu-backend-production.up.railway.app) y Swagger/OpenAPI | Disponible |
 | Integración móvil con backend | Tabla 98.1 y contratos de la Tabla 117 | Integrada en los flujos documentados |
 | Suite Flutter completa | `flutter test` sobre `develop`: 98 pruebas aprobadas | Aprobada |
-| Aplicación distribuida | APK de depuración generado desde `develop`; enlace de Firebase App Distribution | Distribución pendiente de incorporar |
+| Aplicación instalable | APK generado desde `develop` para Android y compilaciones iOS para iPhone y simulador (Tabla 118) | Disponible |
 | Video final de validación | [Video App Validation](#video-app-validation) con las cuatro entrevistas en cámara | Disponible |
 | Video About the product | [Video About the product](#video-about-the-product) | Disponible e incrustado en Landing Page |
 | Video About the team | [Video About the team](#video-about-the-team) | Disponible e incrustado en Landing Page |
