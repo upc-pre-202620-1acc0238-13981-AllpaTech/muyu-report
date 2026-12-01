@@ -706,6 +706,7 @@ La numeración de figuras y tablas inicia en el Capítulo I y abarca el contenid
 - [Tabla 98.1](#tabla-981) — Origen de los datos por funcionalidad y plataforma
 ### Tablas
 - [Tabla 1](#tabla-1) — Perfiles de los integrantes del equipo
+- [Tabla 1.1](#tabla-1-1) — Criterios de verificación de las hipótesis
 - [Tabla 2](#tabla-2) — Competidores
 - [Tabla 3](#tabla-3) — Competidores — Tipo, Competidor, Descripción
 - [Tabla 4](#tabla-4) — ¿Por qué llevar a cabo este análisis?
@@ -1046,6 +1047,23 @@ Creemos que reduciremos el tiempo entre la revisión y la autorización de fondo
 #### Hipótesis 6: Avisos
 
 Creemos que mejoraremos la atención de eventos importantes si agricultores y comerciantes pueden conocerlos en el momento adecuado mediante notificaciones sobre tareas, decisiones y condiciones meteorológicas.
+
+#### Criterios de verificación de las hipótesis
+
+Cada hipótesis se comprobará con una métrica, una línea base medida antes de usar Muyu y una meta para un periodo de observación de ocho semanas con usuarios que utilicen la aplicación en sus propios dispositivos. Hasta el cierre de esta entrega, las entrevistas de validación permitieron comprobar la comprensión de los flujos, pero no el cumplimiento de estas metas, por lo que las hipótesis se mantienen pendientes de validación.
+
+La [Tabla 1.1](#tabla-1-1) resume los criterios de verificación de cada hipótesis.
+
+<p id="tabla-1-1"><strong>Tabla 1.1.</strong> Criterios de verificación de las hipótesis</p>
+
+| Hipótesis | Métrica | Línea base | Meta | Periodo y fuente |
+|---|---|---|---|---|
+| 1. Registro y sincronización | Porcentaje de evidencias de hito enviadas dentro del plazo acordado | Porcentaje de reportes entregados a tiempo antes de Muyu, según cada agricultor | Aumentar en 20 puntos porcentuales | 8 semanas; fecha de registro y de sincronización de cada evidencia |
+| 2. Evidencias con datos de captura | Número de consultas de aclaración por evidencia revisada | Consultas por reporte antes de Muyu, según cada comerciante | Reducir en 30 % | 8 semanas; evidencias marcadas con "requiere corrección" y consultas registradas |
+| 3. Organización de tareas | Porcentaje de hitos con evidencia pendiente después de su fecha | Porcentaje de labores atrasadas antes de Muyu | Reducir en 20 % | 8 semanas; estado de los hitos en la aplicación |
+| 4. Seguimiento de acuerdos | Número de días por semana en que cada comerciante consulta sus acuerdos | Medición en las dos primeras semanas de uso | Al menos 3 días por semana | Semanas 3 a 8; registro de uso de la aplicación |
+| 5. Aprobación de hitos | Tiempo promedio entre el envío de una evidencia y su aprobación o rechazo | Tiempo de aprobación antes de Muyu, según cada comerciante | Menos de 48 horas | 8 semanas; fechas de envío y revisión de cada hito |
+| 6. Avisos | Porcentaje de alertas climáticas con una medida registrada por el agricultor | Medición en las dos primeras semanas de uso | Al menos 60 % | 8 semanas; medidas registradas en cada alerta |
 
 ---
 #### 1.2.2.4. Lean UX Canvas
