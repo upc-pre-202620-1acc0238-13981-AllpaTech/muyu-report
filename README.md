@@ -10657,9 +10657,8 @@ La [Tabla 105](#tabla-105) presenta el registro de la entrevista de validación 
 <tr><td><strong>Nombre completo</strong></td><td colspan="3">Ayrton Damian Inga</td></tr>
 <tr><td><strong>Edad</strong></td><td>25</td><td><strong>Distrito</strong></td><td>San Juan de Lurigancho</td></tr>
 <tr><td><strong>Ocupación</strong></td><td>Comerciante</td><td><strong>Fecha, inicio y duración</strong></td><td>11/11/2026 · 15:05 - 30:00</td></tr>
-<tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://drive.google.com/file/d/1fxpAkvC4cLX49EprnoG7_iBm6x2xu7df/view?usp=sharing" target="_blank">upc-pre-202620-1acc0238-13981-allpatech-validation-av2.mp4</a></td></tr>
-<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>En la entrevista, el comerciante explicó que suele reservar productos por teléfono o WhatsApp y que prefiere visitar la parcela antes de adelantar dinero a un agricultor que aún no conoce. Al probar MUYU, pudo encontrar una parcela de papa, solicitar una visita y completar el financiamiento de prueba hasta obtener el comprobante.
-Su principal duda fue cómo se libera el dinero en cada etapa y qué pasa con los fondos retenidos en Escrow si hay un atraso o un desacuerdo. También sugirió filtrar las parcelas por fecha de cosecha y mostrar cuántos kilos se pueden reservar. Para aprobar un pago, valoró contar con una foto clara, la fecha y la descripción del trabajo realizado.Calificó la facilidad de uso con 4 de 5 y la confianza con 3 de 5. Probaría MUYU con un pedido pequeño y señaló como mejora prioritaria mostrar, antes de confirmar el financiamiento, cuánto pagará, cuánto quedará retenido y cuándo se liberará cada parte.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Ayrton Damian Inga" src="assets/images/chapter04/videos/validacion-comerciante-02.jpg" width="220"></td></tr>
+<tr><td><strong>Enlace</strong></td><td colspan="3"><a href="https://bit.ly/49wXqup" target="_blank">upc-pre-202620-1acc0238-13981-allpatech-validation-av2.mp4</a></td></tr>
+<tr><td colspan="2" valign="top"><strong>Resumen</strong><br>El comerciante entrevistado tiene experiencia realizando compras anticipadas de productos agrícolas, principalmente mediante llamadas telefónicas, WhatsApp y visitas a las parcelas. Luego de revisar la landing page e ingresar a MUYU como comerciante, pudo explorar parcelas y completar el financiamiento de una parcela hasta obtener el comprobante. Su percepción de la landing page fue positiva, ya que entendió que MUYU permite encontrar parcelas, coordinar con agricultores y realizar compras anticipadas. Sin embargo, consideró que la información sobre la retención de fondos debería ser más clara, especialmente para entender qué ocurre ante retrasos en la cosecha o desacuerdos entre las partes. Respecto a la aplicación, indicó que el flujo de financiamiento le pareció ordenado y fácil de seguir. Su principal duda fue conocer cuánto dinero queda retenido, cuándo se libera cada pago y cómo se distribuye el monto entre los hitos de la parcela. También señaló que usaría MUYU para compras pequeñas y la recomendaría a otros comerciantes que necesitan organizar sus acuerdos con agricultores.</td><td colspan="2" valign="top"><strong>Foto</strong><br><img alt="Entrevista de validación con Ayrton Damian Inga" src="assets/images/chapter04/videos/validacion-comerciante-02.jpg" width="220"></td></tr>
 </table>
 
 La [Tabla 106](#tabla-106) presenta el registro de la entrevista de validación 3 del segmento Comerciante.
@@ -10766,8 +10765,8 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 | 1 | El botón Publicar no se distingue lo suficiente en Mis parcelas | 2 | Information Architecture: Is it findable? |
 | 2 | La ubicación no permite especificar la provincia y el distrito reales del agricultor | 3 | Usability: Coincidencia entre el sistema y el mundo real |
 | 3 | Yape y Plin aparecen junto a la cuenta bancaria aunque su límite no cubre los desembolsos | 2 | Usability: Coincidencia entre el sistema y el mundo real |
-| 4 | El financiamiento no muestra con suficiente claridad el monto retenido y la liberación de pagos por etapa | 2 | Usabilidad: Visibilidad del estado del sistema |
-| 5 | Los filtros del catálogo no permiten buscar parcelas según la semana o fecha estimada de cosecha | 2 | Information Architecture: Is it findable? |
+| 4 | El financiamiento no explica con claridad cuánto dinero queda retenido y cuándo se libera cada parte | 3 | Usabilidad: Visibilidad del estado del sistema |
+| 5 | La landing page no explica qué ocurre con los fondos retenidos ante retrasos o desacuerdos| 2 | Coincidencia entre el sistema y el mundo real |
 | 6 | Las notificaciones no priorizan claramente las evidencias pendientes de revisión | 2 | Usabilidad: Reconocimiento antes que recuerdo |
 | 7 | La relación entre las etapas agrícolas y la liberación de los desembolsos requiere una explicación más sencilla | 2 | Usabilidad: Coincidencia entre el sistema y el mundo real |
 
@@ -10830,18 +10829,18 @@ La [Figura 231](#figura-231) muestra la pantalla Cuenta bancaria.
 
 Presentar la cuenta bancaria como método principal de cobro y mostrar Yape y Plin como opción secundaria para montos pequeños, manteniendo el aviso del límite de S/ 500 por transferencia.
 
-**PROBLEMA #4: El financiamiento no muestra con suficiente claridad el monto retenido y la liberación de pagos por etapa**
+**PROBLEMA #4: El financiamiento no explica con claridad cuánto dinero queda retenido y cuándo se libera cada parte**
 
-Severidad: 2<br>
+Severidad: 3<br>
 Heurística violada: Usabilidad - Visibilidad del estado del sistema
 
 *Problema:*
 
-Durante la prueba, el comerciante pudo completar el financiamiento y llegar al comprobante. Sin embargo, indicó que tuvo dudas sobre cuánto dinero quedaba retenido en Escrow, cuánto se liberaría en cada hito y qué ocurriría con los fondos si la cosecha se retrasaba o existía un desacuerdo.
+Después de ingresar como comerciante y financiar una parcela, el participante indicó que el proceso le pareció ordenado. Sin embargo, antes de confirmar el financiamiento, manifestó que necesitaba conocer con mayor claridad cuánto dinero permanecería retenido y en qué momento se liberaría cada parte del pago.
 
-La información del monto total está disponible, pero el comerciante necesita comprender cómo se distribuye el dinero durante el proceso antes de confirmar el financiamiento. Esta incertidumbre puede afectar su decisión de financiar una parcela.
+La pantalla permite completar el financiamiento, pero no presenta un resumen detallado de la distribución del dinero por hitos. Esta información es relevante para que el comerciante pueda tomar una decisión informada antes de realizar una compra anticipada.
 
-La [Figura 232](#figura-232) muestra el flujo de financiamiento antes de confirmar el pago.
+La [Figura 232](#figura-232) muestra la pantalla de financiamiento de una parcela
 
 <p id="figura-232"><strong>Figura 232.</strong> Pantalla de financiamiento</p>
 
@@ -10849,18 +10848,18 @@ La [Figura 232](#figura-232) muestra el flujo de financiamiento antes de confirm
 
 *Recomendación:*
 
-Mostrar un resumen antes de confirmar el financiamiento con el monto total, el importe retenido en Escrow, los hitos asociados y el importe que se liberará al aprobar cada uno. También se debe incluir una explicación breve sobre el tratamiento de los fondos ante un retraso o desacuerdo.
+Incluir un resumen antes de confirmar el financiamiento que muestre el monto total, el importe retenido, los hitos asociados y el monto que se liberará al aprobar cada etapa.
 
-**PROBLEMA #5: Los filtros del catálogo no permiten buscar parcelas según la semana o fecha estimada de cosecha**
+**PROBLEMA #5: La app no explica qué ocurre con los fondos retenidos ante retrasos o desacuerdos**
 
 Severidad: 2<br>
-Heurística violada: Information Architecture - Is it findable?
+Heurística violada: Usabilidad - Coincidencia entre el sistema y el mundo real
 
 *Problema:*
 
-El comerciante logró encontrar una parcela de papa mediante los filtros disponibles. Sin embargo, señaló que para planificar sus compras necesita conocer qué parcelas estarán listas en una semana determinada. La fecha de cosecha aparece dentro del detalle de cada parcela, por lo que debe abrir varias opciones para comparar su disponibilidad.
+El participante consideró que la app explica de forma general la utilidad de MUYU para buscar parcelas, coordinar con agricultores y financiar una compra. No obstante, señaló que, antes de utilizar la aplicación para montos altos, necesitaría saber qué sucede con el dinero retenido si se retrasa la cosecha o existe un desacuerdo con el agricultor.
 
-La ausencia de un filtro por fecha o semana estimada de cosecha incrementa el tiempo necesario para localizar parcelas adecuadas para un pedido específico.
+Para un comerciante que realiza compras anticipadas, las condiciones del acuerdo y la protección de sus fondos forman parte de su proceso habitual de negociación. La landing no comunica de forma visible cómo funciona esta protección antes de que el usuario se registre.
 
 La [Figura 233](#figura-233) muestra el catálogo de parcelas y las opciones de filtro disponibles.
 
@@ -10870,7 +10869,7 @@ La [Figura 233](#figura-233) muestra el catálogo de parcelas y las opciones de 
 
 *Recomendación:*
 
-Agregar filtros por rango de fecha, semana o mes estimado de cosecha. También se puede mostrar la fecha de disponibilidad en cada tarjeta del catálogo para facilitar la comparación entre parcelas.
+Agregar una sección breve sobre la protección de fondos, explicando que el dinero se mantiene retenido durante el cumplimiento de los hitos y mostrando qué opciones existen cuando hay un retraso o desacuerdo entre las partes.
 
 **PROBLEMA #6: Las notificaciones no priorizan claramente las evidencias pendientes de revisión**
 
