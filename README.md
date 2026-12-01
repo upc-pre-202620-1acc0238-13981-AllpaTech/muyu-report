@@ -144,6 +144,7 @@
 | TB2 | 29-11-2026 | Orellana Rodriguez, Mel Andree | Paso de foto en el reporte de incidencias del agricultor. |
 | TB2 | 29-11-2026 | Orellana Rodriguez, Mel Andree | Detalle de parcela sin financiamiento igual a Kotlin (desde Inicio y desde Mis Parcelas), solicitudes de visita en pantalla completa con aceptar, rechazar y registrar resultado, y selección de hora por chips. |
 | TB2 | 30-11-2026 | Orellana Rodriguez, Mel Andree | Actualización del Registro de Versiones, Project Report Collaboration Insights y Student Outcome 7 con mis aportes de TB2. |
+| TB2 | 01-12-2026 | Riveros Vera, Jennifer Yamilet | Correcciones de la retroalimentación de AV2: carátula de Informe de Trabajo Final, diagramas C4 y Tactical-Level DDD según el monolito modular implementado, origen de los datos y endpoints por plataforma (Tabla 98.1), alcance simulado del financiamiento y Escrow, estado integrado de WI-29 y WI-30, segmento agricultor de 20 a 60 años, criterios de verificación de las hipótesis (Tabla 1.1), limitaciones del método de validación, conclusiones, recomendaciones y bibliografía por categorías con INEI y SENAMHI. |
 </div>
 
 ## Project Report Collaboration Insights
