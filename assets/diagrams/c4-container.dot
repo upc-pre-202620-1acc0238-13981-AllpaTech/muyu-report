@@ -1,0 +1,54 @@
+// C4 Model - Container: Muyu as implemented for TB2 (modular monolith).
+digraph C4Container {
+  graph [bgcolor="#111111", rankdir=LR, pad=0.5, nodesep=0.45, ranksep=1.1, fontname="Segoe UI", fontcolor="#e5e5e5", labelloc=b, label="Container View: Plataforma Muyu (implementación TB2)", fontsize=14, compound=true];
+  node [shape=box, style="rounded,filled", fontname="Segoe UI", fontsize=10, fontcolor="white", color="#2b2b2b", margin="0.18,0.1"];
+  edge [color="#9a9a9a", fontcolor="#d0d0d0", fontname="Segoe UI", fontsize=8, style=dashed, arrowsize=0.7];
+
+  agricultor [label=<<b>Agricultor</b><br/><font point-size="8">[Person]</font>>, fillcolor="#0b2a4a"];
+  comerciante [label=<<b>Comerciante</b><br/><font point-size="8">[Person]</font>>, fillcolor="#0b2a4a"];
+
+  subgraph cluster_muyu {
+    label=<<b>Plataforma Muyu</b>  <font point-size="8">[Software System]</font>>; labeljust=l; fontsize=12;
+    color="#6b6b6b"; fontcolor="#e5e5e5"; style=dashed;
+
+    landing [label=<<b>Landing Page</b><br/><font point-size="8">[Container: HTML5, CSS3, JavaScript]</font><br/>Propuesta de valor, videos e i18n EN/ES.<br/>Publicada en Netlify.>, fillcolor="#438dd5"];
+    kotlin [label=<<b>App móvil nativa</b><br/><font point-size="8">[Container: Kotlin, Jetpack Compose, Retrofit]</font><br/>Flujos de agricultor y comerciante.>, fillcolor="#1a7f3c"];
+    flutter [label=<<b>App móvil multiplataforma</b><br/><font point-size="8">[Container: Flutter, Dart, Riverpod]</font><br/>Mismos flujos y cola de evidencias<br/>sin señal.>, fillcolor="#1a7f3c"];
+    kprefs [label=<<b>Preferencias locales (Kotlin)</b><br/><font point-size="8">[Container: SharedPreferences]</font><br/>Sesión y datos por usuario.>, shape=cylinder, fillcolor="#c2610c"];
+    fprefs [label=<<b>Almacenamiento local (Flutter)</b><br/><font point-size="8">[Container: shared_preferences]</font><br/>Sesión, cola de evidencias<br/>e historial de sincronización.>, shape=cylinder, fillcolor="#c2610c"];
+
+    subgraph cluster_api {
+      label=<<b>Muyu API</b>  <font point-size="8">[Container: .NET 8, ASP.NET Core, monolito modular]</font>>; labeljust=l; fontsize=11;
+      color="#438dd5"; fontcolor="#e5e5e5"; style="rounded";
+      mobile [label=<<b>Módulo Mobile</b><br/><font point-size="8">mobile/plots, visits, incidents,<br/>contracts/finished, state</font>>, fillcolor="#1168bd"];
+      iam [label=<<b>IAM</b><br/><font point-size="8">auth, users · JWT · roles</font>>, fillcolor="#1168bd"];
+      modules [label=<<b>Parcel Management · Agreements ·<br/>Escrow · Tracking · Climate Alerts</b><br/><font point-size="8">Endpoints DDD/CQRS documentados en Swagger.<br/>Escrow usa un PaymentGateway de desarrollo.</font>>, fillcolor="#1168bd"];
+    }
+
+    db [label=<<b>Base de datos</b><br/><font point-size="8">[Container: SQLite vía Entity Framework Core]</font><br/>/data/muyu.db en volumen persistente.>, shape=cylinder, fillcolor="#c2610c"];
+    files [label=<<b>Archivos del volumen</b><br/><font point-size="8">[Container: sistema de archivos]</font><br/>Evidencias y claves de protección.>, shape=folder, fillcolor="#7c3aed"];
+  }
+
+  meteo [label=<<b>Open-Meteo</b><br/><font point-size="8">[Software System - externo]</font>>, fillcolor="#4b5563"];
+  osm [label=<<b>OpenStreetMap / Nominatim</b><br/><font point-size="8">[Software System - externo]</font>>, fillcolor="#4b5563"];
+
+  agricultor -> kotlin [label="Usa"];
+  agricultor -> flutter [label="Usa"];
+  comerciante -> kotlin [label="Usa"];
+  comerciante -> flutter [label="Usa"];
+  comerciante -> landing [label="Visita"];
+  kotlin -> kprefs [label="Lee/escribe"];
+  flutter -> fprefs [label="Lee/escribe"];
+  kotlin -> mobile [label="JSON/HTTPS\n+ JWT", lhead=cluster_api];
+  flutter -> mobile [label="JSON/HTTPS\n+ JWT", lhead=cluster_api];
+  kotlin -> iam [label="auth/login,\nregister"];
+  flutter -> iam [label="auth/login,\nregister"];
+  mobile -> db [label="EF Core"];
+  iam -> db [label="EF Core"];
+  modules -> db [label="EF Core"];
+  modules -> files [label="Guarda archivos"];
+  kotlin -> meteo [label="Clima"];
+  flutter -> meteo [label="Clima y\ngeocodificación"];
+  kotlin -> osm [label="Mapa"];
+  flutter -> osm [label="Nombre del lugar"];
+}

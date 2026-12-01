@@ -1,0 +1,48 @@
+// C4 Model - Deployment: where each part of Muyu runs for TB2.
+digraph C4Deployment {
+  graph [bgcolor="#111111", rankdir=LR, pad=0.5, nodesep=0.5, ranksep=1.2, fontname="Segoe UI", fontcolor="#e5e5e5", labelloc=b, label="Deployment View: Plataforma Muyu - Producción (TB2)", fontsize=14, compound=true];
+  node [shape=box, style="rounded,filled", fontname="Segoe UI", fontsize=10, fontcolor="white", color="#2b2b2b", margin="0.18,0.1"];
+  edge [color="#9a9a9a", fontcolor="#d0d0d0", fontname="Segoe UI", fontsize=8, style=dashed, arrowsize=0.7];
+
+  subgraph cluster_phone {
+    label=<<b>Dispositivo Android del usuario</b><br/><font point-size="8">[Deployment Node: Android 8+]</font>>; labeljust=l; color="#6b6b6b"; fontcolor="#e5e5e5";
+    kotlin [label=<<b>App Kotlin</b><br/><font point-size="8">[Container: APK]</font>>, fillcolor="#1a7f3c"];
+    flutter [label=<<b>App Flutter</b><br/><font point-size="8">[Container: APK]</font>>, fillcolor="#1a7f3c"];
+    local [label=<<b>Almacenamiento local</b><br/><font point-size="8">[SharedPreferences]</font>>, shape=cylinder, fillcolor="#c2610c"];
+  }
+
+  subgraph cluster_browser {
+    label=<<b>Navegador web</b><br/><font point-size="8">[Deployment Node]</font>>; labeljust=l; color="#6b6b6b"; fontcolor="#e5e5e5";
+    browser [label=<<b>Landing Page</b><br/><font point-size="8">[Container: HTML, CSS, JS]</font>>, fillcolor="#438dd5"];
+  }
+
+  subgraph cluster_netlify {
+    label=<<b>Netlify</b><br/><font point-size="8">[Deployment Node: hosting estático]</font><br/><font point-size="8">allpatech.netlify.app</font>>; labeljust=l; color="#6b6b6b"; fontcolor="#e5e5e5";
+    site [label=<<b>Sitio publicado</b><br/><font point-size="8">rama main de Landing-page</font>>, fillcolor="#438dd5"];
+  }
+
+  subgraph cluster_railway {
+    label=<<b>Railway</b><br/><font point-size="8">[Deployment Node: servicio único, 1 réplica]</font><br/><font point-size="8">muyu-backend-production.up.railway.app</font>>; labeljust=l; color="#6b6b6b"; fontcolor="#e5e5e5";
+    subgraph cluster_docker {
+      label=<<b>Contenedor Docker</b><br/><font point-size="8">[ASP.NET Core Runtime 8]</font>>; labeljust=l; color="#438dd5"; fontcolor="#e5e5e5";
+      api [label=<<b>Muyu API</b><br/><font point-size="8">[Container: .NET 8, monolito modular]</font><br/><font point-size="8">rama main de muyu-backend</font>>, fillcolor="#1168bd"];
+    }
+    subgraph cluster_volume {
+      label=<<b>Volumen persistente /data</b>>; labeljust=l; color="#c2610c"; fontcolor="#e5e5e5";
+      db [label=<<b>muyu.db</b><br/><font point-size="8">[SQLite]</font>>, shape=cylinder, fillcolor="#c2610c"];
+      files [label=<<b>evidences/ y keys/</b>>, shape=folder, fillcolor="#7c3aed"];
+    }
+  }
+
+  meteo [label=<<b>Open-Meteo</b><br/><font point-size="8">[externo]</font>>, fillcolor="#4b5563"];
+  osm [label=<<b>OpenStreetMap / Nominatim</b><br/><font point-size="8">[externo]</font>>, fillcolor="#4b5563"];
+
+  kotlin -> local; flutter -> local;
+  kotlin -> api [label="HTTPS/JSON + JWT"];
+  flutter -> api [label="HTTPS/JSON + JWT"];
+  browser -> site [label="HTTPS"];
+  api -> db [label="EF Core"];
+  api -> files;
+  kotlin -> meteo; flutter -> meteo;
+  kotlin -> osm; flutter -> osm;
+}
