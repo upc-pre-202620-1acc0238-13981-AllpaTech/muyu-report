@@ -10408,13 +10408,17 @@ La [Tabla 111](#tabla-111) organiza la información correspondiente al Sprint Pl
 
 ### 4.2.3.2. Aspect Leaders and Collaborators
 
-La [Tabla 112](#tabla-112) presenta la asignación de líderes y colaboradores para los aspectos de esta iteración.
+Para el Sprint 3 se mantiene la misma distribución de liderazgo y colaboración del Sprint 2. La [Tabla 112](#tabla-112) presenta esa asignación.
 
 <p id="tabla-112"><strong>Tabla 112.</strong> Aspect Leaders and Collaborators</p>
 
 | Team Member (Last Name, First Name) | GitHub Username | Mobile Application (L/C) | Services & Deployment (L/C) | Landing Page (L/C) | UI/UX & Documentation (L/C) |
 |---|---|---|---|---|---|
-|  |  |  |  |  |  |
+| Orellana Rodriguez, Mel Andree | melandree8 | C | C | L | C |
+| Berrospi Marin, Angel Guillermo | Guille-berrs | C | C | C | C |
+| Arroyo Gonzales, Emily Juliette | Em2920 | C | C | C | L |
+| Riveros Vera, Jennifer Yamilet | Jennivz | L | C | C | L |
+| Quintanilla Pozo, Gonzalo Samuel | GoldQP | L | C | C | C |
 
 ### 4.2.3.3. Sprint Backlog 3
 
