@@ -4631,37 +4631,39 @@ La [Figura 52](#figura-52) muestra context mapping — context.
 
 ### 2.5.3. Software Architecture
 
-Para entender cómo se relaciona la aplicación móvil MUYU con su entorno, el diagrama de contexto (Nivel 1 C4) ubica la app en el centro del flujo operacional. A su alrededor se muestran los usuarios principales el Productor Agrícola en campo y el Comercializador junto con los servicios externos que respaldan la operación: el pronóstico del clima en tiempo real, la automatización de notificaciones y la pasarela de custodia financiera.
+La arquitectura de Muyu corresponde a la solución implementada: una Landing Page estática publicada en Netlify, dos aplicaciones móviles (nativa en Kotlin y multiplataforma en Flutter) y un backend desarrollado como monolito modular con .NET 8 y ASP.NET Core, desplegado en Railway con una base de datos SQLite en un volumen persistente. Los diagramas C4 se actualizaron en la entrega TB2 para reflejar esta implementación; la versión anterior representaba una arquitectura planificada de microservicios que no se construyó. El financiamiento, la custodia en Escrow y la liberación de pagos se simulan dentro del backend y no se integran con un proveedor de pagos.
 
 #### 2.5.3.1. Software Architecture Context Level Diagrams
 
-Este diagrama de contexto ilustra cómo la aplicación móvil MUYU interactúa de forma general con los usuarios en campo y los servicios externos del sistema.
+Este diagrama de contexto muestra a los agricultores y comerciantes que usan la Plataforma Muyu y los servicios externos que realmente se consumen: Open-Meteo para el clima y la geocodificación, OpenStreetMap y Nominatim para el mapa y el nombre del lugar, y la cámara y el GPS del dispositivo para las evidencias.
 
-  <img alt="2.5.3.1. Software Architecture Context Level Diagrams — context level" src="assets/images/chapter02/C4_Context.png" width="1000"/>
+  <img alt="2.5.3.1. Software Architecture Context Level Diagrams — context level" src="assets/images/chapter02/c4-context-tb2.png" width="1000"/>
 La [Figura 53](#figura-53) presenta software architecture context level diagrams — context level.
 
 <p id="figura-53"><strong>Figura 53.</strong> Software Architecture Context Level Diagrams — context level</p>
 
 #### 2.5.3.2. Software Architecture Container Level Diagrams
 
-Este diagrama de contenedores muestra los bloques tecnológicos internos de MUYU, destacando la aplicación cliente, su base de datos local para modo offline y los microservicios backend.
+Este diagrama de contenedores muestra los bloques tecnológicos de Muyu: la Landing Page, las aplicaciones Kotlin y Flutter con su almacenamiento local, y la Muyu API como monolito modular. La API agrupa los módulos IAM, Parcel Management, Agreements, Escrow, Tracking y Climate Alerts junto con el módulo Mobile que consumen las aplicaciones, y todos comparten un único `MuyuDbContext` de Entity Framework Core sobre SQLite.
 
- <img alt="2.5.3.2. Software Architecture Container Level Diagrams — container level" src="assets/images/chapter02/C4_Container.png" width="1000"/>
+ <img alt="2.5.3.2. Software Architecture Container Level Diagrams — container level" src="assets/images/chapter02/c4-container-tb2.png" width="1000"/>
 La [Figura 54](#figura-54) presenta software architecture container level diagrams — container level.
 
 <p id="figura-54"><strong>Figura 54.</strong> Software Architecture Container Level Diagrams — container level</p>
 
 #### 2.5.3.3. Software Architecture Deployment Diagrams
 
-Este diagrama de despliegue representa la infraestructura física y en la nube donde se ejecuta la aplicación móvil y se conectan sus servidores.
+Este diagrama de despliegue muestra dónde se ejecuta cada parte de Muyu: las aplicaciones en el dispositivo Android del usuario, la Landing Page en Netlify y la Muyu API en un contenedor Docker de Railway con el volumen persistente `/data`, que guarda la base de datos SQLite, las evidencias y las claves de protección.
 
- <img alt="2.5.3.3. Software Architecture Deployment Level Diagrams — deployment level" src="assets/images/chapter02/C4_Deployment.png" width="1000"/>
+ <img alt="2.5.3.3. Software Architecture Deployment Level Diagrams — deployment level" src="assets/images/chapter02/c4-deployment-tb2.png" width="1000"/>
 La [Figura 55](#figura-55) presenta software architecture deployment diagrams — deployment level.
 
 <p id="figura-55"><strong>Figura 55.</strong> Software Architecture Deployment Diagrams — deployment level</p>
 
 
 ## 2.6. Tactical-Level Domain-Driven Design
+
+Los bounded contexts de esta sección se implementaron como módulos de un monolito modular en .NET 8 (`src/BoundedContexts` del repositorio `muyu-backend`). Cada módulo separa las capas de Dominio, Aplicación (comandos y consultas CQRS con manejadores propios), Infraestructura y Presentación (controladores ASP.NET Core). Los repositorios implementan interfaces de la capa de Aplicación sobre el `MuyuDbContext` compartido de Entity Framework Core con SQLite, y los módulos se comunican dentro del mismo proceso, sin bus de mensajes. Los componentes que en el diseño inicial dependían de servicios externos (pasarela de pagos, almacenamiento en la nube, validación satelital, notificaciones por WhatsApp o SMS y verificación con RENIEC o SUNAT) se implementaron como adaptadores locales o de desarrollo, como se indica en la capa de Infraestructura de cada bounded context.
 ### 2.6.1. Bounded Context: Gestión y Aprobación de Parcelas Service
 Representa la capacidad del sistema encargada de registrar, validar espacialmente y catalogar las parcelas agrícolas. Su propósito es asegurar que los terrenos cuenten con georreferenciación GPS válida antes de ser publicados en el catálogo público para su financiamiento. La entidad principal es `Parcel`, la cual concentra las reglas de negocio del terreno y sus límites geográficos.
 #### 2.6.1.1. Domain Layer
@@ -4697,8 +4699,8 @@ Coordina los flujos de alta de terrenos y consultas de catálogo.
 
 Gestiona la persistencia espacial y la integración con validadores de mapas.
 
-* **Repositories:** `ParcelRepository` (extiende JpaRepository o similar con soporte espacial), `GPSBoundaryRepository`.
-* **Adapters:** `GeospatialValidationAdapter` (comunicación REST con servicios de mapas satelitales).
+* **Repositories:** `ParcelRepository` (implementa `IParcelRepository` sobre `MuyuDbContext` con Entity Framework Core y SQLite). El `GPSBoundaryRepository` del diseño inicial no se implementó: la ubicación se guarda como latitud y longitud de la parcela.
+* **Adapters:** No se implementó un adaptador de validación satelital. La ubicación proviene del GPS del dispositivo y las aplicaciones muestran el mapa con OpenStreetMap.
 * **Persistencia:** Tablas `parcels` y `parcel_boundaries` con llaves foráneas y restricciones de integridad.
 
 #### 2.6.1.5. Bounded Context Software Architecture Component Level Diagrams
@@ -4766,8 +4768,8 @@ Coordina los flujos de creación, negociación y firma digital de los acuerdos c
 #### 2.6.2.4. Infrastructure Layer
 Gestiona la persistencia de los contratos y la publicación de eventos al bus de mensajes.
 
-* **Repositories:** `AgreementRepository` (extiende JpaRepository), `DisbursementPlanRepository`.
-* **Adapters:** `SignatureValidationAdapter` (Validación de tokens), `EventBusPublisherAdapter` (gRPC / RabbitMQ para notificar a otros Bounded Contexts).
+* **Repositories:** `AgreementRepository` (implementa `IAgreementRepository` sobre `MuyuDbContext`; el plan de desembolsos se guarda en la tabla `agreements_disbursement_plans`).
+* **Adapters:** Los módulos se comunican dentro del monolito modular mediante llamadas en proceso; no se implementó un bus de eventos con gRPC o RabbitMQ ni una validación externa de firmas.
 * **Persistencia:** Tablas `agreements` y `disbursement_plans` con llaves foráneas y restricciones de integridad.
 
 #### 2.6.2.5. Bounded Context Software Architecture Component Level Diagrams
@@ -4827,15 +4829,15 @@ Contiene los controladores que exponen los servicios de pagos y custodia al fron
 #### 2.6.3.3. Application Layer
 Coordina los flujos de ingreso de capital y las órdenes de desembolso progresivo.
 
-* **Command Services:** `EscrowCommandServiceImpl` (Interactúa con la pasarela para inmovilizar o transferir fondos y actualiza la bóveda).
+* **Command Services:** Manejadores CQRS del módulo Escrow (`FundEscrowCommand` y `ReleasePayoutCommand`) que actualizan la cuenta de custodia y registran cada desembolso.
 * **Query Services:** `EscrowQueryServiceImpl`.
-* **Flujo principal:** Al recibir confirmación del depósito inicial desde la pasarela externa, se actualiza el estado a "FUNDED". Posteriormente, al recibir el evento de un hito aprobado desde el bus de mensajes, el servicio invoca a la pasarela bancaria para realizar la transferencia al agricultor y registra un `PayoutRecord`.
+* **Flujo principal:** El comerciante registra el depósito y la API marca la cuenta de custodia como financiada sin mover dinero real. Al liberar un pago, el módulo invoca `IPaymentGateway`, cuya implementación actual (`PaymentGateway`) es un adaptador de desarrollo que siempre confirma la operación y genera una referencia `MUYU-…`. No existe integración con un banco ni con un proveedor de pagos.
 
 #### 2.6.3.4. Infrastructure Layer
 Gestiona la persistencia de los registros financieros y la integración con entidades bancarias externas.
 
-* **Repositories:** `EscrowAccountRepository` (extiende JpaRepository o similar), `PayoutRecordRepository`.
-* **Adapters:** `EscrowPaymentGatewayAdapter` (comunicación REST con la pasarela de pagos), `EventBusSubscriberAdapter` (escucha eventos de otros contextos).
+* **Repositories:** `EscrowRepository` (implementa `IEscrowRepository` sobre `MuyuDbContext`; tablas `escrow_accounts` y `escrow_payout_records`).
+* **Adapters:** `PaymentGateway` (adaptador de desarrollo de `IPaymentGateway` que simula la transferencia). La integración con un proveedor de pagos real queda fuera del alcance de esta versión.
 * **Persistencia:** Tablas `escrow_accounts` y `payout_records` con llaves foráneas y restricciones de integridad.
 
 #### 2.6.3.5. Bounded Context Software Architecture Component Level Diagrams
@@ -4893,15 +4895,15 @@ Contiene los controladores que exponen los servicios de carga de pruebas y audit
 #### 2.6.4.3. Application Layer
 Coordina los flujos de recepción de imágenes y el proceso de revisión por parte del comprador.
 
-* **Command Services:** `MilestoneCommandServiceImpl`, `EvidenceCommandServiceImpl` (Valida los metadatos espaciales y orquesta la subida del archivo al almacenamiento en la nube).
+* **Command Services:** Manejadores CQRS del módulo Tracking para crear hitos, registrar evidencias, enviarlas a revisión y aprobarlas o rechazarlas.
 * **Query Services:** `MilestoneQueryServiceImpl`.
-* **Flujo principal:** El agricultor captura y sincroniza la evidencia. El servicio valida los metadatos GPS, almacena la imagen en el cloud y cambia el estado del hito a "IN_REVIEW". Tras la revisión del comerciante, si este aprueba, se emite el evento `MilestoneApprovedEvent` que instruye al servicio de Escrow a liberar los fondos.
+* **Flujo principal:** El agricultor captura y sincroniza la evidencia. El servicio valida los metadatos GPS, guarda la imagen en el volumen persistente del servidor y cambia el estado del hito a "IN_REVIEW". Tras la revisión del comerciante, si este aprueba, se emite el evento `MilestoneApprovedEvent` que instruye al servicio de Escrow a liberar los fondos.
 
 #### 2.6.4.4. Infrastructure Layer
 Gestiona la persistencia de las etapas, el almacenamiento de objetos binarios (imágenes) y la validación cruzada.
 
-* **Repositories:** `MilestoneRepository` (extiende JpaRepository o similar), `EvidenceRepository`.
-* **Adapters:** `CloudStorageAdapter` (comunicación con AWS S3 / Firebase Storage para guardar imágenes en alta resolución), `SpatialValidationAdapter`.
+* **Repositories:** `MilestoneRepository` (implementa `IMilestoneRepository` sobre `MuyuDbContext`; también guarda las evidencias del hito).
+* **Adapters:** `CloudStorage` (implementa `ICloudStorage` y guarda las imágenes en la ruta configurada en `Storage:EvidencePath`, que en Railway es `/data/evidences`). No se utiliza AWS S3 ni Firebase Storage.
 * **Persistencia:** Tablas `milestones` y `evidences` con llaves foráneas y restricciones de integridad.
 
 #### 2.6.4.5. Bounded Context Software Architecture Component Level Diagrams
@@ -4964,8 +4966,8 @@ Coordina el flujo asíncrono de evaluación de datos meteorológicos masivos.
 #### 2.6.5.4. Infrastructure Layer
 Gestiona la persistencia del historial de alertas y la integración con proveedores de clima y mensajería.
 
-* **Repositories:** `AlertHistoryRepository` (extiende JpaRepository o similar).
-* **Adapters:** `OpenWeatherApiAdapter` (comunicación HTTP con el proveedor externo), `NotificationDispatcherAdapter` (integración con Twilio/WhatsApp API).
+* **Repositories:** `AlertRepository` (implementa `IAlertRepository` sobre `MuyuDbContext`).
+* **Adapters:** `OpenWeatherAdapter` (comunicación HTTP con OpenWeather). No se implementó un despachador de notificaciones: las aplicaciones muestran las alertas dentro de la interfaz y consultan el pronóstico directamente en Open-Meteo.
 * **Persistencia:** Tabla `climate_alerts_history`.
 
 #### 2.6.5.5. Bounded Context Software Architecture Component Level Diagrams
@@ -5032,8 +5034,8 @@ Coordina los flujos de creación de cuentas, validación externa y generación d
 #### 2.6.6.4. Infrastructure Layer
 Gestiona la persistencia segura de las credenciales y las integraciones con servicios de seguridad.
 
-- **Repositories:** `UserRepository` (extiende JpaRepository o similar con soporte para búsquedas exactas por email), `RoleRepository`.
-- **Adapters:** `JwtProviderAdapter` (Generación y firma de tokens JWT), `PasswordHasherAdapter` (Implementación de encriptación con BCrypt/Argon2), `IdentityProviderAdapter` (Conexión con servicios de RENIEC/SUNAT).
+- **Repositories:** `UserRepository` y `RoleRepository` (implementan `IUserRepository` e `IRoleRepository` sobre `MuyuDbContext`, con búsqueda por correo normalizado).
+- **Adapters:** `JwtProvider` (genera y firma los tokens JWT), `PasswordHasher<User>` de ASP.NET Core Identity (hash de contraseñas) y `LocalIdentityVerificationProvider` (adaptador de demostración que valida el formato del DNI y del RUC; no consulta RENIEC ni SUNAT).
 - **Persistencia:** Tablas `users`, `roles` y la tabla intermedia `user_roles` con restricciones de unicidad en la columna de correo.
 
 #### 2.6.6.5. Bounded Context Software Architecture Component Level Diagrams
