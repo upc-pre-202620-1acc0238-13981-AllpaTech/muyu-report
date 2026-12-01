@@ -454,6 +454,7 @@ Cada plan plantea dos metas posteriores a la graduación: una para mantener la a
       * [4.2.3.7. Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review)
       * [4.2.3.8. Software Deployment Evidence for Sprint Review](#4238-software-deployment-evidence-for-sprint-review)
       * [4.2.3.9. Team Collaboration Insights during Sprint](#4239-team-collaboration-insights-during-sprint)
+    * [4.2.4. Feature de aprendizaje autónomo](#424-feature-de-aprendizaje-autónomo)
   * [4.3. Validation Interviews](#43-validation-interviews)
     * [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
     * [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
@@ -10630,6 +10631,22 @@ La [Tabla 119](#tabla-119) resume las contribuciones de la iteración.
 | Arroyo Gonzales, Emily Juliette | Modelado y pruebas previas de Home, onboarding, hitos, pagos, clima y recuperación de contraseña en Flutter. |
 | Riveros Vera, Jennifer Yamilet | Correcciones del Home, My Plots, sincronización, traducción de estados y visualización de imágenes procedentes del backend. |
 | Quintanilla Pozo, Gonzalo Samuel | Integración inicial de detalle de parcelas y financiamiento en Flutter; revisión de arquitectura, integración backend, alcance de escrow, trazabilidad de Sprint 3 y correcciones TB2 del informe. |
+
+### 4.2.4. Feature de aprendizaje autónomo
+
+El feature de aprendizaje autónomo de Muyu es la **ubicación de la parcela en un mapa de OpenStreetMap** a partir del GPS del teléfono, con el llenado automático de la región, la provincia y el distrito. El curso no abordó mapas ni servicios de geocodificación, por lo que el equipo investigó, evaluó e integró estas tecnologías por su cuenta en la aplicación Kotlin y en la aplicación Flutter.
+
+**Necesidad.** Los comerciantes necesitan confirmar dónde está la parcela antes de financiarla o solicitar una visita, y los agricultores necesitan registrar su ubicación sin escribir coordenadas. La ubicación también se usa para verificar que las evidencias de cada hito se tomen dentro de la parcela.
+
+**Alternativas evaluadas.**
+
+- *Google Maps SDK*: ofrece mapas interactivos, pero exige crear una clave de API asociada a una cuenta de facturación, lo que no correspondía a un prototipo académico.
+- *Teselas de OpenStreetMap cargadas directamente* (por ejemplo, con flutter_map u osmdroid): no requieren clave, pero la política de uso de los servidores de teselas de OpenStreetMap restringe su uso intensivo desde aplicaciones, y en las pruebas las teselas no se mostraron.
+- *Mapa embebido de OpenStreetMap en un WebView* (`openstreetmap.org/export/embed.html` con un marcador): no requiere clave, respeta la política de uso y funciona igual en Kotlin y en Flutter. Fue la opción elegida.
+
+**Integración.** En Kotlin, `PlotLocationMap` muestra el mapa en un `WebView` de Android dentro de Jetpack Compose. En Flutter, `plot_location_map.dart` usa los paquetes `webview_flutter` y `webview_flutter_android`, obtiene la posición con `geolocator` y completa la región, la provincia y el distrito con el servicio de geocodificación inversa de Open-Meteo y, si este no responde, con Nominatim de OpenStreetMap, enviando un `User-Agent` propio como exige su política de uso. El mapa aparece en el paso 2 de la publicación de la parcela ([Figura 230](#figura-230)), en el detalle de la parcela y en la revisión de evidencias del comerciante.
+
+**Proceso de aprendizaje.** El equipo revisó la documentación de OpenStreetMap sobre la exportación embebida y las políticas de uso de las teselas y de Nominatim, la documentación de los paquetes `webview_flutter` y `geolocator`, y la API de geocodificación de Open-Meteo. Primero se intentó cargar las teselas directamente; al comprobar que no se mostraban, se cambió al mapa embebido, que ya funcionaba en Kotlin, para mantener el mismo comportamiento en ambas plataformas. Este cambio se registró en el commit `aec478a` del repositorio `Muyu-app-flutter` (29/11/2026).
 
 ## 4.3. Validation Interviews
 
